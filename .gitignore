@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+app/src-tauri/target/
+app/src-tauri/gen/
+engine/vendor/
+.idea/
+preview-*.wav
