@@ -13,6 +13,14 @@ const LICENSE_CHOICES = [
   { id: "any", label: "Anything installed", tags: ["free", "credit", "license", "noncommercial"], hint: "Every sound you have, including your own plugins and libraries. Check their terms before you sell." },
 ];
 // Plain-language help for the export choices, so nobody has to know what 24-bit or 48 kHz means.
+// Example paths in the right shape for this computer (the window runs inside the OS's own web view).
+const OPERATING_SYSTEM = /Windows/i.test(navigator.userAgent) ? "windows" : /Mac/i.test(navigator.userAgent) ? "mac" : "linux";
+const EXAMPLE_PATHS = {
+  windows: { claude: "C:\\Users\\you\\.local\\bin\\claude.exe", plugins: "C:\\Program Files\\Common Files\\VST3", tracks: "D:\\Music\\Tracks", libraries: "D:\\Tidewell Libraries", own: "D:\\Samples\\My Oud" },
+  mac: { claude: "/Users/you/.local/bin/claude", plugins: "/Library/Audio/Plug-Ins", tracks: "/Users/you/Music/Tracks", libraries: "/Volumes/External/Tidewell Libraries", own: "/Users/you/Samples/My Oud" },
+  linux: { claude: "/home/you/.local/bin/claude", plugins: "/home/you/.vst3", tracks: "/home/you/Music/Tracks", libraries: "/mnt/data/Tidewell Libraries", own: "/home/you/Samples/My Oud" },
+}[OPERATING_SYSTEM];
+
 const EXPORT_HELP = {
   formats: "WAV: the best quality, the biggest files. FLAC: exactly the same quality as WAV at about half the size (not every video editor opens it). MP3 320: small files that sound nearly the same, for sharing and uploading.",
   sampleRate: {
@@ -463,7 +471,7 @@ function renderNew(view) {
   const form = state.form;
   const instrumentById = new Map(INSTRUMENTS.map((instrument) => [instrument.id, instrument]));
   const licenseChoice = LICENSE_CHOICES.find((choice) => choice.id === form.license) || LICENSE_CHOICES[0];
-  const allowed = (instrument) => licenseChoice.tags.includes(instrument.tag || "free");
+  const allowed = (instrument) => !instrument.unusable && licenseChoice.tags.includes(instrument.tag || "free");
   const notAllowed = form.instruments.filter((id) => instrumentById.has(id) && !allowed(instrumentById.get(id)));
   const realisticCount = INSTRUMENTS.filter((instrument) => instrument.kind === "sfz" && allowed(instrument)).length;
   const seenTitles = new Set();
@@ -1290,7 +1298,7 @@ async function renderSettings(view) {
     <p class="muted small" style="margin:-8px 0 0">Changes save as you make them.</p>
     ${panel("claude", `<section class="card"><h2>Claude</h2>
       <div class="setting-line"><span><strong>Claude Code CLI</strong><br><span class="muted small" id="claude-detail">Checking…</span></span><button type="button" class="button" id="check">Check again</button></div>
-      <label class="field" style="margin-top:14px">Path to the claude command (leave empty to find it on PATH)<input type="text" id="claude_command" value="${escapeHtml(settings.claude_command)}" placeholder="e.g. C:\\Users\\you\\.local\\bin\\claude.exe"></label>
+      <label class="field" style="margin-top:14px">Path to the claude command (leave empty to find it on PATH)<input type="text" id="claude_command" value="${escapeHtml(settings.claude_command)}" placeholder="e.g. ${escapeHtml(EXAMPLE_PATHS.claude)}"></label>
     </section>`)}
     ${panel("agents", `<section class="card"><h2 style="margin-bottom:4px">Agents</h2><p class="muted small" style="margin:0 0 14px">The model the agents run on.</p>
       <label class="field">Model for all agents${select("model-all", sameModel ? modelValues[0] : "", [...(sameModel ? [] : [["", "Different per agent"]]), ...models])}</label>
@@ -1307,14 +1315,16 @@ async function renderSettings(view) {
     </section>`)}
     ${panel("sound", `<section class="card"><h2>Sound and export</h2><div class="grid-two">
       <label class="field">Instrument sounds${select("instrument_sounds", settings.instrument_sounds, [["builtin", "Built-in sounds"], ["plugins", "Built-in + my plugins (VST3 / AU)"]])}</label>
-      <label class="field">Plugin folder<div class="folder-row"><input type="text" id="plugin_folder" value="${escapeHtml(settings.plugin_folder)}" placeholder="e.g. C:\\Program Files\\Common Files\\VST3"><button type="button" class="button" data-browse="plugin_folder">Browse…</button></div></label>
+      <label class="field">Plugin folder<div class="folder-row"><input type="text" id="plugin_folder" value="${escapeHtml(settings.plugin_folder)}" placeholder="e.g. ${escapeHtml(EXAMPLE_PATHS.plugins)}"><button type="button" class="button" data-browse="plugin_folder">Browse…</button></div></label>
       <div class="field">Files for new tracks<div class="chips" id="export_formats">${["wav", "flac", "mp3"].map((format) => `<button type="button" class="chip" data-export-format="${format}" aria-pressed="${(settings.export_formats || []).includes(format)}">${format.toUpperCase()}${format === "mp3" ? " 320" : ""}</button>`).join("")}</div><span class="help">${EXPORT_HELP.formats}</span></div>
       <label class="field">Sample rate${select("sample_rate", settings.sample_rate, [["48000", "48 kHz (recommended)"], ["44100", "44.1 kHz"]])}<span class="help" id="sample_rate-help">${EXPORT_HELP.sampleRate[settings.sample_rate] || ""}</span></label>
       <label class="field">Bit depth (WAV and FLAC)${select("bit_depth", settings.bit_depth, [["24", "24-bit (recommended)"], ["16", "16-bit"]])}<span class="help" id="bit_depth-help">${EXPORT_HELP.bitDepth[settings.bit_depth] || ""}</span></label>
       <label class="field">Loudness${select("loudness_lufs", settings.loudness_lufs, [["-14", "YouTube (−14 LUFS)"], ["-18", "Quiet background (−18 LUFS)"]])}</label>
-      <label class="field" style="grid-column:1 / -1">Save tracks to (leave empty for Tidewell/Tracks in your home folder)<div class="folder-row"><input type="text" id="save_folder" value="${escapeHtml(settings.save_folder)}" placeholder="e.g. D:\\Music\\Tracks"><button type="button" class="button" data-browse="save_folder">Browse…</button></div></label>
+      <label class="field" style="grid-column:1 / -1">Save tracks to (leave empty for Tidewell/Tracks in your home folder)<div class="folder-row"><input type="text" id="save_folder" value="${escapeHtml(settings.save_folder)}" placeholder="e.g. ${escapeHtml(EXAMPLE_PATHS.tracks)}"><button type="button" class="button" data-browse="save_folder">Browse…</button></div></label>
     </div></section>
-    ${settings.instrument_sounds === "plugins" ? `<section class="card"><h2 style="margin-bottom:4px">Your plugins' licenses</h2><p class="muted small" style="margin:0 0 14px">Tag each plugin with what its license lets you do with the music. Untagged plugins count as “Needs license”, and New track's license choice uses these tags.</p><div class="stack" id="plugin-tags">${INSTRUMENTS.filter((instrument) => instrument.kind === "plugin").map((instrument) => `<div class="setting-line"><span>${escapeHtml(instrument.label)}</span><span style="width:220px">${select(`plugin-tag-${instrument.id}`, (settings.plugin_tags || {})[instrument.id] || "license", Object.entries(TAG_LABELS), `License of ${instrument.label}`)}</span></div>`).join("") || `<p class="muted small">No plugins found in the plugin folder.</p>`}</div></section>` : ""}`)}
+    ${settings.instrument_sounds === "plugins" ? `<section class="card"><h2 style="margin-bottom:4px">Your plugins' licenses</h2><p class="muted small" style="margin:0 0 14px">Tag each plugin with what its license lets you do with the music. Untagged plugins count as “Needs license”, and New track's license choice uses these tags.</p><div class="stack" id="plugin-tags">${INSTRUMENTS.filter((instrument) => instrument.kind === "plugin").map((instrument) => instrument.unusable
+        ? `<div class="setting-line"><span>${escapeHtml(instrument.label)}<br><span class="muted small">${escapeHtml(instrument.unusable)}</span></span><span class="status bad">Can't load</span></div>`
+        : `<div class="setting-line"><span>${escapeHtml(instrument.label)}</span><span style="width:220px">${select(`plugin-tag-${instrument.id}`, (settings.plugin_tags || {})[instrument.id] || "license", Object.entries(TAG_LABELS), `License of ${instrument.label}`)}</span></div>`).join("") || `<p class="muted small">No plugins found in the plugin folder.</p>`}</div></section>` : ""}`)}
     ${panel("libraries", `<section class="card" id="libraries-card"><h2 style="margin-bottom:4px">Sound libraries</h2><p class="muted small" style="margin:0">Loading…</p></section>`)}
   </div>`;
   view.querySelectorAll("[data-tab]").forEach((button) => button.addEventListener("click", () => { state.settingsTab = button.dataset.tab; renderSettings(view); }));
@@ -1461,7 +1471,7 @@ function drawLibraries() {
     <h2 style="margin-bottom:4px">Sound libraries</h2>
     <p class="muted small" style="margin:0 0 14px">Optional realistic instruments, played by the free sfizz player (fetched with your first one). Tidewell's built-in sounds always work without them. Download only what you need; each can be removed again.</p>
     <label class="field">Folder for libraries (pick one outside Tidewell's folder, ideally not on your system drive)
-      <div class="folder-row"><input type="text" id="library-folder" value="${escapeHtml(overview.folder)}" placeholder="e.g. D:\\Tidewell Libraries"><button type="button" class="button" data-browse="library-folder">Browse…</button><button type="button" class="button text" id="use-folder">Use this folder</button></div></label>
+      <div class="folder-row"><input type="text" id="library-folder" value="${escapeHtml(overview.folder)}" placeholder="e.g. ${escapeHtml(EXAMPLE_PATHS.libraries)}"><button type="button" class="button" data-browse="library-folder">Browse…</button><button type="button" class="button text" id="use-folder">Use this folder</button></div></label>
     ${check && !check.ok ? `<p class="notice error">${escapeHtml(check.problem)}</p>` : ""}
     ${check?.warning ? `<p class="notice warn">${escapeHtml(check.warning)}</p>` : ""}
     <div class="row" style="align-items:center;justify-content:space-between;margin-top:10px">
@@ -1551,7 +1561,7 @@ function openAddLibrary() {
     <h1 id="add-library-title" style="font-size:24px;margin-bottom:6px">Add your own library</h1>
     <p class="muted small" style="margin:0">A folder of SFZ instruments you have. You decide its license tag; you are responsible for what its license allows.</p>
     <div class="grid-two">
-      <label class="field" style="grid-column:1 / -1">Folder<div class="folder-row"><input type="text" id="own-folder" placeholder="e.g. D:\\Samples\\My Oud"><button type="button" class="button" id="own-browse">Browse…</button></div></label>
+      <label class="field" style="grid-column:1 / -1">Folder<div class="folder-row"><input type="text" id="own-folder" placeholder="e.g. ${escapeHtml(EXAMPLE_PATHS.own)}"><button type="button" class="button" id="own-browse">Browse…</button></div></label>
       <label class="field">Name<input type="text" id="own-name" placeholder="e.g. My Oud"></label>
       <label class="field">License tag<select id="own-tag">${Object.entries(TAG_LABELS).map(([key, label]) => `<option value="${key}" ${key === "license" ? "selected" : ""}>${label}</option>`).join("")}</select></label>
       <label class="field" style="grid-column:1 / -1">Credit line (only if its license asks for one)<input type="text" id="own-credit" placeholder="e.g. Oud samples by …"></label>

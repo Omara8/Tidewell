@@ -145,6 +145,16 @@ since a pitch bend moves every sounding note. `sfizz.dll` comes from the officia
 Apple Silicon (sfizz's macOS build is Intel-only, and an Intel library can't load into an ARM Python) the library
 is built from the checked release source with at most four compile jobs (unlimited jobs run out of memory).
 sfizz goes into the library folder's `sfizz` folder, or into Tidewell's own folder when no library folder is picked.
+On an Apple Silicon Mac, `run.py` builds it during setup (`prepare_sfizz` → `sound_libraries.prepare_at_setup`),
+offering `brew install cmake` first, so the first realistic track doesn't wait; a failed or skipped build never stops
+Tidewell from opening.
+
+**Apple Silicon.** Every part must be ARM: `run.py` (`check_mac_processor`) stops when Python is an Intel build under
+Rosetta (`sysctl hw.optional.arm64` says the Mac is ARM while `platform.machine()` says `x86_64`) or when the only
+Homebrew is the Intel one in `/usr/local`, remakes an `engine/.venv` an Intel Python made, and looks for FluidSynth in
+`/opt/homebrew` only. Plugins are checked by their Mach-O header (`render/instruments.mac_architectures`): an
+Intel-only VST3 or AU is kept out of the catalog and listed in Settings with `unusable` set. `tests/test_launcher_mac.py`
+simulates the Mac for all of this.
 
 Small realistic sounds can ship inside Tidewell instead (`engine/assets/sfz/`, `render/instruments.builtin_sfz_instruments`):
 they are always in the catalog, `BUILTIN_STAND_INS` maps the standard sound each one plays on a Realistic track, and

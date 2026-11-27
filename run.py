@@ -86,7 +86,39 @@ def check_python() -> None:
         )
 
 
+# ---------------- Apple Silicon ----------------
+def apple_silicon() -> bool:
+    """True on an Apple Silicon Mac, even when this Python is an Intel one running through Rosetta."""
+    if not IS_MAC:
+        return False
+    answer = subprocess.run(["sysctl", "-n", "hw.optional.arm64"], capture_output=True, text=True)
+    return answer.returncode == 0 and answer.stdout.strip() == "1"
+
+
+def check_mac_processor() -> None:
+    """On an Apple Silicon Mac every part (Python, its packages, FluidSynth, sfizz) must be built for ARM: an Intel
+    piece running through Rosetta can't load the others. Stops with the exact fix when Python or Homebrew is Intel."""
+    if not apple_silicon():
+        return
+    if platform.machine() != "arm64":
+        stop("This Python is an Intel build running through Rosetta, so it can't load Tidewell's Apple Silicon parts.\n"
+             "Use an Apple Silicon Python: install it with `brew install python@3.13` (Apple Silicon Homebrew, in /opt/homebrew)\n"
+             "or the macOS installer from https://www.python.org/downloads/, then run: python3 run.py\n"
+             f"(This one is {sys.executable}.)")
+    brew = shutil.which("brew")
+    if brew and Path(brew).resolve().is_relative_to(Path("/usr/local")) and not Path("/opt/homebrew/bin/brew").exists():
+        stop("The Homebrew found is the Intel one (in /usr/local), so the FluidSynth it installs can't load on this Apple Silicon Mac.\n"
+             "Install Apple Silicon Homebrew from https://brew.sh (it goes in /opt/homebrew), run the two lines it prints at the end,\n"
+             "then run this again.")
+
+
 def prepare_python_environment() -> None:
+    if environment_python().exists() and apple_silicon():
+        # an environment made earlier by an Intel Python (through Rosetta) holds Intel packages: make it again
+        machine = subprocess.run([str(environment_python()), "-c", "import platform; print(platform.machine())"], capture_output=True, text=True)
+        if machine.stdout.strip() != "arm64":
+            say("The Python environment in engine/.venv was made by an Intel Python; making it again for Apple Silicon …")
+            shutil.rmtree(VIRTUAL_ENVIRONMENT)
     if not environment_python().exists():
         say("Creating the Python environment in engine/.venv …")
         run([sys.executable, "-m", "venv", str(VIRTUAL_ENVIRONMENT)])
@@ -126,7 +158,9 @@ def install_windows_fluidsynth() -> Path:
 
 
 def mac_fluidsynth_present() -> bool:
-    return any(Path(prefix, "lib", "libfluidsynth.dylib").exists() for prefix in ("/opt/homebrew", "/usr/local"))
+    # Apple Silicon Homebrew lives in /opt/homebrew; /usr/local is Intel Homebrew, whose FluidSynth only an Intel Mac can load.
+    prefixes = ("/opt/homebrew",) if apple_silicon() else ("/opt/homebrew", "/usr/local")
+    return any(Path(prefix, "lib", "libfluidsynth.dylib").exists() for prefix in prefixes)
 
 
 def prepare_fluidsynth(assume_yes: bool) -> dict[str, str]:
@@ -159,6 +193,41 @@ def prepare_fluidsynth(assume_yes: bool) -> dict[str, str]:
         stop("FluidSynth is installed but Python cannot load it:\n" + (check.stderr or check.stdout).strip())
     say("FluidSynth is ready.")
     return extra
+
+
+# ---------------- sfizz on Apple Silicon ----------------
+def prepare_sfizz(assume_yes: bool) -> None:
+    """Apple Silicon Macs: sfizz (the player for realistic sounds) has no official ARM build, so it is built from
+    source once here, rather than in the middle of the first realistic track. Needs cmake and Xcode's command line
+    tools; without them Tidewell still opens and its standard sounds work."""
+    if not (IS_MAC and platform.machine() == "arm64"):
+        return
+    ready = subprocess.run([str(environment_python()), "-c", "import sys; sys.path.insert(0, '.'); "
+                            "from tidewell import sound_libraries; print(sound_libraries.ready_at_setup())"],
+                           cwd=ENGINE, capture_output=True, text=True)
+    if ready.returncode == 0 and ready.stdout.strip() == "True":
+        say("The sfizz player is ready.")
+        return
+    if not shutil.which("cmake"):
+        if not shutil.which("brew"):
+            say("Realistic sounds need cmake to build the sfizz player. Install Homebrew (https://brew.sh), then run: "
+                "brew install cmake. Tidewell opens anyway; standard sounds work without it.")
+            return
+        if not ask("Realistic sounds need cmake to build the sfizz player once (about 2 minutes). Install it now with `brew install cmake`?", assume_yes):
+            say("Skipped. Realistic sounds will ask again; standard sounds work without them.")
+            return
+        run(["brew", "install", "cmake"])
+    if not (shutil.which("clang++") or shutil.which("c++")):
+        say("Realistic sounds need Xcode's command line tools to build the sfizz player. Run: xcode-select --install, "
+            "then run this again. Tidewell opens anyway; standard sounds work without it.")
+        return
+    say("Building the sfizz player for realistic sounds (once, about 2 minutes) …")
+    built = subprocess.run([str(environment_python()), "-c", "import sys; sys.path.insert(0, '.'); "
+                            "from tidewell import sound_libraries; print(sound_libraries.prepare_at_setup(lambda text: print('[tidewell] ' + text, flush=True)))"],
+                           cwd=ENGINE)
+    if built.returncode != 0:
+        say("Building the sfizz player failed (the lines above say why). Tidewell opens anyway: standard sounds work, "
+            "and realistic sounds try again when a track needs them.")
 
 
 # ---------------- Rust, WebView, Claude Code ----------------
@@ -203,8 +272,10 @@ def main() -> None:
     arguments = parser.parse_args()
 
     check_python()
+    check_mac_processor()
     prepare_python_environment()
     extra_environment = prepare_fluidsynth(arguments.yes)
+    prepare_sfizz(arguments.yes)
     check_rust()
     check_linux_webview()
     check_claude_code()

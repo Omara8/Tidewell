@@ -324,6 +324,29 @@ def _build_from_source(temporary: Path, target: Path, progress) -> None:
     shutil.copyfile(built[0], target / SFIZZ_LIBRARY_NAME)
 
 
+def prepare_at_setup(progress=print) -> str:
+    """run.py's setup step on an Apple Silicon Mac: builds the sfizz player once, so realistic sounds (the built-in
+    ones too) play from the first track instead of stopping the first render for two minutes. Uses the saved
+    settings, so a player already in the library folder is found. Returns what happened, in plain words."""
+    settings = _saved_settings()
+    if sfizz_path(settings):
+        return "The sfizz player is ready."
+    install_sfizz(settings, progress)
+    return "The sfizz player is built and ready."
+
+
+def ready_at_setup() -> bool:
+    """run.py asks this before offering to build: is a sfizz player already there (library folder, Tidewell's
+    folder or the system)?"""
+    return sfizz_path(_saved_settings()) is not None
+
+
+def _saved_settings() -> dict:
+    from .database import Database
+
+    return Database().load_settings() if paths.database_path().exists() else {}
+
+
 def install_sfizz(settings: dict, progress=lambda text: None) -> Path:
     """Gets the sfizz library into <library folder>/sfizz: from the official Windows or Intel Mac download (checked
     against its SHA-256), or built from the official source on Linux and Apple Silicon."""

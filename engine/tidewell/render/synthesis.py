@@ -36,7 +36,10 @@ def _prepare_fluidsynth_library() -> None:
     """Windows: find the FluidSynth DLL that run.py downloaded, wherever Tidewell was started from (the app,
     the command line, IntelliJ). Apple Silicon Macs: a non-Homebrew Python needs HOMEBREW_PREFIX for Homebrew's FluidSynth."""
     if sys.platform == "darwin" and not os.environ.get("HOMEBREW_PREFIX"):
-        for prefix in ("/opt/homebrew", "/usr/local"):
+        # Apple Silicon Python loads only Apple Silicon Homebrew's FluidSynth (/opt/homebrew); /usr/local is Intel Homebrew.
+        import platform
+
+        for prefix in ("/opt/homebrew",) if platform.machine() == "arm64" else ("/opt/homebrew", "/usr/local"):
             if Path(prefix, "lib", "libfluidsynth.dylib").exists():
                 os.environ["HOMEBREW_PREFIX"] = prefix
                 break

@@ -168,9 +168,20 @@ class Engine:
                 "kind": instrument.kind,
                 "tag": instrument.tag,
                 "tag_label": libraries.TAGS.get(instrument.tag, instrument.tag),
+                "unusable": instrument.unusable,
             }
-            for instrument in instruments.catalog(self.settings(), license_filter).values()
+            for instrument in list(instruments.catalog(self.settings(), license_filter).values()) + self._unusable_plugins()
         ]
+
+    def _unusable_plugins(self) -> list:
+        """Plugins in the plugin folder that can't load on this computer (Intel-only on Apple Silicon): never offered
+        to the agents, but listed so Settings can say why they're missing."""
+        from .render import instruments
+
+        settings = self.settings()
+        if settings.get("instrument_sounds") != "plugins":
+            return []
+        return [plugin for plugin in instruments.find_plugin_instruments(settings.get("plugin_folder", ""), settings.get("plugin_tags")) if plugin.unusable]
 
     # ---------- sound libraries ----------
     def library_overview(self) -> dict:

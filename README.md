@@ -55,10 +55,10 @@ Do the steps for your computer, in order. Each ends with a check you can run in 
 
 1. **Claude Code:** install it from [code.claude.com](https://code.claude.com/docs/en/overview), then run `claude` once in Terminal and sign in. Check: `claude --version`.
 2. **Xcode command line tools:** run `xcode-select --install` and click Install. Check: `xcode-select -p`.
-3. **Homebrew:** install it from [brew.sh](https://brew.sh) (one command), and run the two lines it prints at the end so `brew` works. Check: `brew --version`.
-4. **Python:** `brew install python@3.13`, or the installer from [python.org](https://www.python.org/downloads/). Check: `python3 --version`.
+3. **Homebrew:** install it from [brew.sh](https://brew.sh) (one command), and run the two lines it prints at the end so `brew` works. Check: `brew --version`. On an Apple Silicon Mac, `which brew` should print `/opt/homebrew/bin/brew` (the Intel Homebrew in `/usr/local` can't be used there).
+4. **Python:** `brew install python@3.13`, or the installer from [python.org](https://www.python.org/downloads/). Check: `python3 --version`, and on an Apple Silicon Mac `python3 -c "import platform; print(platform.machine())"` should print `arm64`.
 5. **Rust:** run `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh` and press Enter for the default install. Check, in a new Terminal window: `cargo --version`.
-6. **Apple Silicon Macs only, for realistic sounds:** `brew install cmake`. Tidewell builds the sfizz player (which plays realistic instruments) the first time you use one, and that needs cmake. Without it the built-in sounds still work.
+6. **Apple Silicon Macs, for realistic sounds:** nothing to do now. The sfizz player (which plays realistic instruments) has no ready-made Apple Silicon build, so on the first run `run.py` offers to install `cmake` with Homebrew and builds it once (about 2 minutes). If you skip it, Tidewell still opens and its standard sounds work.
 
 ### Linux (Debian or Ubuntu; other distributions use their own package names)
 
@@ -102,7 +102,8 @@ Nothing is installed into your system without telling you, and everything stays 
 | Your tracks, library and settings | A **Tidewell** folder in your home folder | Where your music lives (you can choose another folder in Settings) |
 
 The built-in instrument sounds come with Tidewell, including one realistic sound that needs no download: a Martin HD28
-steel-string acoustic guitar (CC0, 3 MB). The sfizz player it needs is fetched the first time it plays. Realistic sound
+steel-string acoustic guitar (CC0, 3 MB). The sfizz player it needs is fetched the first time it plays (on an Apple
+Silicon Mac, `run.py` builds it during setup). Realistic sound
 libraries are optional: nothing is downloaded until you pick instruments in **Settings › Sound libraries**, and they go
 into a folder you choose (see below).
 
@@ -157,7 +158,7 @@ Realistic instruments recorded by real players, played by the free [sfizz](https
 
 1. In **Settings › Sound libraries**, press **Browse…** and pick a folder for them (or type its path and press **Use this folder**). Pick one outside the Tidewell folder, and preferably not on your system drive (C: on Windows): libraries can take a few GB. Tidewell never picks one for you.
 2. Each library has one button: **Download** (or **Download all N**), or **Remove** once it's downloaded. **Show the instruments** lists them, each with its own **Download** or **Remove** (2 MB to about 750 MB each). To pick from several libraries at once, press **Select several**, tick the instruments (or **Select all**) and press **Download N selected**. They download one after another; you can cancel and resume.
-3. The first download also fetches sfizz (Windows and Intel Macs), or builds it on Linux and Apple Silicon Macs (needs `cmake` and a C++ compiler, about two minutes; on Linux you can also install your distribution's `sfizz` package). Realistic instruments play in full 32-bit float, like the rest of the mix.
+3. The first download also fetches sfizz (Windows and Intel Macs), or builds it on Linux (needs `cmake` and a C++ compiler, about two minutes; you can also install your distribution's `sfizz` package). On an Apple Silicon Mac, `run.py` already built it during setup. Realistic instruments play in full 32-bit float, like the rest of the mix.
 
 Then choose **Realistic** on New track: every part with a downloaded instrument that covers its sound plays the realistic
 one, and the rest keep the standard sound.
@@ -229,7 +230,10 @@ track sellable with no strings attached.
 | `cargo` not found | Install Rust from [rustup.rs](https://rustup.rs), open a new terminal, and run Tidewell again |
 | Linux: the window won't build | Install WebKitGTK 4.1 (`run.py` prints the exact package for your system) |
 | A track failed | Open **Details for troubleshooting** in the red panel and include that text if you report an issue |
-| "Realistic sounds need the sfizz player" | Open **Settings › Sound libraries** and download any instrument; sfizz comes with it. On Linux, install `cmake` and a C++ compiler, or your distribution's `sfizz` package. On Apple Silicon Macs, run `brew install cmake` and `xcode-select --install` |
+| "Realistic sounds need the sfizz player" | Open **Settings › Sound libraries** and download any instrument; sfizz comes with it. On Linux, install `cmake` and a C++ compiler, or your distribution's `sfizz` package. On Apple Silicon Macs, run `brew install cmake` and `xcode-select --install`, then `python3 run.py --setup` to build it |
+| Mac: "This Python is an Intel build running through Rosetta" | Install an Apple Silicon Python (`brew install python@3.13` from Apple Silicon Homebrew, or python.org's macOS installer) and run `python3 run.py` with it. `run.py` remakes Tidewell's Python environment by itself |
+| Mac: "The Homebrew found is the Intel one" | Install Apple Silicon Homebrew from [brew.sh](https://brew.sh) (it goes in `/opt/homebrew`), run the two lines it prints, then run Tidewell again |
+| Mac: a plugin says "Can't load" in Settings | It's Intel-only. Get the Universal or Apple Silicon version from its maker; Tidewell can't load Intel-only plugins on Apple Silicon |
 | A library download stopped | Press **Download** again: finished files are kept and it picks up where it stopped |
 
 ## Uninstall

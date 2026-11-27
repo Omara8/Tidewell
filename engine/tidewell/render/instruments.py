@@ -27,6 +27,7 @@ class Instrument:
     group: str = ""  # picker group for library instruments
     library: str = ""  # library id for kind "sfz"
     transpose: int = 0  # for kind "sfz": semitones added to every note, for a program mapped in another octave
+    unusable: str = ""  # for kind "plugin": why it can't load on this computer (e.g. Intel-only on Apple Silicon)
 
 
 # Every General MIDI instrument (bank 0), then GeneralUser GS's variation sounds (other banks), then its drum kits.
@@ -349,9 +350,52 @@ BUILTIN_STAND_INS = {"steel_guitar": "martin_acoustic_guitar"}
 BUILTIN_FALLBACKS = {"martin_acoustic_guitar": "steel_guitar"}
 
 
+# Mach-O processor types (mach/machine.h): what a macOS plugin's program was built for.
+MACH_PROCESSORS = {0x01000007: "x86_64", 0x0100000C: "arm64", 0x07: "i386"}
+
+
+def mac_architectures(bundle: Path) -> set[str]:
+    """The processors a macOS plugin bundle's program was built for (a universal one has several), read from its
+    Mach-O header. Empty when the bundle has no readable program (then nothing is assumed)."""
+    import struct
+
+    programs = sorted((bundle / "Contents" / "MacOS").glob("*")) if (bundle / "Contents" / "MacOS").is_dir() else []
+    for program in programs:
+        try:
+            header = program.read_bytes()[:4096]
+        except OSError:
+            continue
+        if len(header) < 8:
+            continue
+        magic = struct.unpack(">I", header[:4])[0]
+        if magic in (0xCAFEBABE, 0xCAFEBABF):  # universal: a list of (processor, …) entries
+            count = struct.unpack(">I", header[4:8])[0]
+            size = 32 if magic == 0xCAFEBABF else 20
+            return {MACH_PROCESSORS.get(struct.unpack(">I", header[8 + index * size:12 + index * size])[0], "other") for index in range(min(count, 16)) if 12 + index * size <= len(header)}
+        if magic in (0xCFFAEDFE, 0xCEFAEDFE):  # a single-processor program (little-endian header)
+            return {MACH_PROCESSORS.get(struct.unpack("<I", header[4:8])[0], "other")}
+    return set()
+
+
+def plugin_problem(path: Path) -> str:
+    """Why a plugin can't load here, in plain words, or "" when it can. On an Apple Silicon Mac, Tidewell's Python is
+    an ARM program and can only load plugins built for Apple Silicon (an Intel-only plugin needs Rosetta, which a
+    plugin inside an ARM program can't use)."""
+    import platform
+    import sys
+
+    if sys.platform != "darwin" or platform.machine() != "arm64":
+        return ""
+    found = mac_architectures(path)
+    if found and "arm64" not in found:
+        return "Intel-only: this plugin has no Apple Silicon version, so it can't load on this Mac. Check its maker's site for a Universal or Apple Silicon build."
+    return ""
+
+
 def find_plugin_instruments(folder: str, tags: dict | None = None) -> list[Instrument]:
     """VST3 instruments in the user's plugin folder (AU components too on macOS). Their license tag is whatever the
-    listener set in Settings; untagged plugins count as needing a license."""
+    listener set in Settings; untagged plugins count as needing a license. A plugin that can't load on this computer
+    (Intel-only on an Apple Silicon Mac) is listed with the reason in `unusable`, and kept out of the catalog."""
     if not folder:
         return []
     root = Path(folder).expanduser()
@@ -360,7 +404,8 @@ def find_plugin_instruments(folder: str, tags: dict | None = None) -> list[Instr
     found = []
     for path in sorted(list(root.rglob("*.vst3")) + list(root.rglob("*.component"))):
         identifier = "plugin_" + "".join(character.lower() if character.isalnum() else "_" for character in path.stem)
-        found.append(Instrument(identifier, f"{path.stem} (your plugin)", "plugin", plugin_path=str(path), tag=(tags or {}).get(identifier, "license")))
+        found.append(Instrument(identifier, f"{path.stem} (your plugin)", "plugin", plugin_path=str(path), tag=(tags or {}).get(identifier, "license"),
+                                unusable=plugin_problem(path)))
     return found
 
 
@@ -393,7 +438,7 @@ def catalog(settings: dict, license_filter: str | None = None) -> dict[str, Inst
 
     instruments = SOUNDFONT_INSTRUMENTS + TEXTURE_INSTRUMENTS + builtin_sfz_instruments() + library_instruments(settings)
     if settings.get("instrument_sounds") == "plugins":
-        instruments = instruments + find_plugin_instruments(settings.get("plugin_folder", ""), settings.get("plugin_tags"))
+        instruments = instruments + [plugin for plugin in find_plugin_instruments(settings.get("plugin_folder", ""), settings.get("plugin_tags")) if not plugin.unusable]
     allowed = libraries.FILTERS.get(license_filter or "any", libraries.FILTERS["any"])
     return {instrument.identifier: instrument for instrument in instruments if instrument.tag in allowed}
 
