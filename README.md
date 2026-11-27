@@ -1,6 +1,6 @@
 <p align="center"><img src="art/tidewell-hero.svg" alt="Tidewell: Claude produces the music. Every track is yours." width="100%"></p>
 
-<p align="center"><b>Free and open source</b> · Windows · macOS · Linux · 86 genres · <a href="#your-music-is-yours">Every track you make is yours</a> · <a href="#support-tidewell">Support Tidewell</a></p>
+<p align="center"><b>Free and open source</b> · Windows · macOS · Linux · 86 genres · <a href="#your-music-is-yours">Every track you make is yours</a></p>
 
 # Tidewell
 
@@ -29,19 +29,57 @@ No vocals, no stock loops, no subscription to Tidewell itself. It runs on your o
 
 ## What you need
 
-| | Why | Get it |
-| --- | --- | --- |
-| A Claude plan with Claude Code, signed in | Claude produces every track on your own plan; no API key needed | [Claude Code](https://code.claude.com/docs/en/overview) |
-| Python 3.11 or newer (3.13 recommended) | Runs Tidewell's sound engine | [python.org](https://www.python.org/downloads/) |
-| Rust | Builds the Tidewell window the first time | [rustup.rs](https://rustup.rs) |
+Tidewell runs from its source code for now, so the first time you set up a few free tools. It takes about 15 minutes
+and needs about 4 GB of free disk space (most of it for building the app window once).
 
-Windows 10/11, macOS (Apple Silicon or Intel) or Linux. On Windows, Rust also needs the Visual Studio C++ Build Tools
-(the Rust installer offers them). On macOS, run `xcode-select --install` once if you never have.
+| | What it's for | Needed on |
+| --- | --- | --- |
+| A Claude plan with **Claude Code**, signed in | Claude produces every track on your own plan; no API key needed | Every computer |
+| **Python** 3.11 or newer (3.13 recommended) | Runs Tidewell's sound engine | Every computer |
+| **Rust** | Builds the Tidewell window the first time you open it | Every computer |
+| Visual Studio C++ Build Tools | Lets Rust build on Windows | Windows 10 or 11 |
+| Xcode command line tools and **Homebrew** | Let Rust build on a Mac, and install FluidSynth (the built-in instruments' player) | macOS (Apple Silicon or Intel) |
+| WebKitGTK and FluidSynth | The window's web view and the built-in instruments' player | Linux |
+
+## Before you start (one time)
+
+Do the steps for your computer, in order. Each ends with a check you can run in a new terminal window.
+
+### Windows
+
+1. **Claude Code:** install it from [code.claude.com](https://code.claude.com/docs/en/overview), then run `claude` once in a terminal and sign in. Check: `claude --version`.
+2. **Python:** download Python 3.13 from [python.org](https://www.python.org/downloads/) and run the installer. Tick **Add python.exe to PATH** on its first screen. Check: `py --version`.
+3. **Rust:** download `rustup-init.exe` from [rustup.rs](https://rustup.rs) and run it. When it says the Visual Studio C++ Build Tools are missing, let it install them (it opens the Visual Studio Installer: keep **Desktop development with C++** ticked and press Install). Then press Enter for the default Rust install. Check, in a new terminal: `cargo --version`.
+
+### macOS (Apple Silicon or Intel)
+
+1. **Claude Code:** install it from [code.claude.com](https://code.claude.com/docs/en/overview), then run `claude` once in Terminal and sign in. Check: `claude --version`.
+2. **Xcode command line tools:** run `xcode-select --install` and click Install. Check: `xcode-select -p`.
+3. **Homebrew:** install it from [brew.sh](https://brew.sh) (one command), and run the two lines it prints at the end so `brew` works. Check: `brew --version`.
+4. **Python:** `brew install python@3.13`, or the installer from [python.org](https://www.python.org/downloads/). Check: `python3 --version`.
+5. **Rust:** run `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh` and press Enter for the default install. Check, in a new Terminal window: `cargo --version`.
+6. **Apple Silicon Macs only, for realistic sounds:** `brew install cmake`. Tidewell builds the sfizz player (which plays realistic instruments) the first time you use one, and that needs cmake. Without it the built-in sounds still work.
+
+### Linux (Debian or Ubuntu; other distributions use their own package names)
+
+1. **Claude Code:** install it from [code.claude.com](https://code.claude.com/docs/en/overview), then run `claude` once and sign in. Check: `claude --version`.
+2. **System packages** (Python, the window's web view, FluidSynth and build tools):
+
+   ```
+   sudo apt install python3 python3-venv libwebkit2gtk-4.1-dev librsvg2-dev libayatana-appindicator3-dev libfluidsynth3 build-essential pkg-config cmake
+   ```
+
+   Check: `python3 --version` (3.11 or newer).
+3. **Rust:** run `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh` and press Enter for the default install. Check, in a new terminal: `cargo --version`.
+
+Other distributions: see [Tauri's prerequisites](https://v2.tauri.app/start/prerequisites/) for the web view packages,
+and install FluidSynth (`fluidsynth-libs` on Fedora, `fluidsynth` on Arch).
 
 ## Install and open
 
-1. Download Tidewell: the green **Code** button on GitHub › **Download ZIP** (then unzip it), or `git clone` the repository.
-2. Open a terminal in the Tidewell folder and run:
+1. **Download Tidewell:** the green **Code** button on GitHub › **Download ZIP**, then unzip it. Or `git clone` the repository.
+2. **Open a terminal in the Tidewell folder** (Windows: open the folder in File Explorer, click the address bar, type `cmd` and press Enter. macOS: right-click the folder in Finder › **Services** › **New Terminal at Folder**).
+3. **Run Tidewell:**
 
 | Your computer | Command | If that command isn't found |
 | --- | --- | --- |
@@ -49,7 +87,8 @@ Windows 10/11, macOS (Apple Silicon or Intel) or Linux. On Windows, Rust also ne
 | macOS | `python3 run.py` | `python run.py` |
 | Linux | `python3 run.py` | `python run.py` |
 
-The first time takes a few minutes while Tidewell sets itself up; after that the same command opens it straight away.
+The first run sets everything up and builds the window, which takes 5 to 10 minutes. After that, the same command opens
+Tidewell in a few seconds. If a tool is missing, `run.py` stops and tells you exactly which one and how to get it.
 
 ### What Tidewell sets up on the first run
 
