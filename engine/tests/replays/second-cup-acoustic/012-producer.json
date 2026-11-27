@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "A",
+    "message": "Check the tune sings and the phrases answer each other.",
+    "reason": "A needs review."
+  }
+}

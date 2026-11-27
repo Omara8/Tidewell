@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "Outro",
+    "message": "Check it ends warmly and resolved.",
+    "reason": "Outro needs review."
+  }
+}

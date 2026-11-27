@@ -1,0 +1,82 @@
+{
+  "agent": "structure",
+  "reply": {
+    "sections": [
+      {
+        "name": "Intro",
+        "bars": 8,
+        "energy": "low",
+        "parts": [
+          "guitar",
+          "cello"
+        ],
+        "description": "Fingerpicked guitar alone; the cello hints at the tune in bars 5-8.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "A",
+        "bars": 16,
+        "energy": "medium",
+        "parts": [
+          "guitar",
+          "cello",
+          "bass"
+        ],
+        "description": "The cello tune over G-Cadd9-Em7-Dsus4 D, bass enters.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "B",
+        "bars": 16,
+        "energy": "medium",
+        "parts": [
+          "guitar",
+          "cello",
+          "piano",
+          "bass",
+          "shaker"
+        ],
+        "description": "Piano takes the melody over C-G/B-Am7-D, the cello under it, a light shaker; the cello takes the second half.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "A2",
+        "bars": 16,
+        "energy": "medium",
+        "parts": [
+          "guitar",
+          "cello",
+          "bass"
+        ],
+        "description": "The tune returns.",
+        "repeat_of": "A",
+        "variation": {
+          "drop_parts": [],
+          "volume_db": {
+            "cello": 1.0,
+            "guitar": -0.5
+          },
+          "transpose": 0,
+          "note": "the cello a little more present on the return"
+        }
+      },
+      {
+        "name": "Outro",
+        "bars": 8,
+        "energy": "low",
+        "parts": [
+          "guitar",
+          "cello",
+          "piano",
+          "bass"
+        ],
+        "description": "One last phrase, then the guitar slows to a held G.",
+        "repeat_of": null,
+        "variation": null
+      }
+    ]
+  }
+}

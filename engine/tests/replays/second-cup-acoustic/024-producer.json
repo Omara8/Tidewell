@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "Outro",
+    "message": "One last cello phrase, a soft piano echo, and the guitar slowing into a held G chord.",
+    "reason": "Last unique section (A2 repeats A)."
+  }
+}

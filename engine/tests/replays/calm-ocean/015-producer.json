@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "B",
+    "message": "The lift. Strings enter softly on G and grow to a peak around bars 7-8 (Bm7), then settle on A sus. Keep it calm: this is a swell, not a climax. Piano answers in longer notes.",
+    "reason": "Next unique section."
+  }
+}

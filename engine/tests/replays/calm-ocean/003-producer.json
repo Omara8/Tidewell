@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "structure",
+    "section": null,
+    "message": "Budget is 60 bars. Aim for: waves-led intro, the theme, a gentle lift with strings, the theme again lighter, and a long fade back to the sea. Reuse the theme as a repeat.",
+    "reason": "The concept is set; the bar budget must be split into sections."
+  }
+}

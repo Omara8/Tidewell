@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "accept",
+    "section": "Bridge",
+    "message": "",
+    "reason": "The Critic accepts the Bridge."
+  }
+}

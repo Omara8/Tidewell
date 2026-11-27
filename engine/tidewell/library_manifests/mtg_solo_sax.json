@@ -1,0 +1,3170 @@
+{
+ "library": "mtg_solo_sax",
+ "commit": "b494d256549b3d088fdec176ce82867f8a1f58b2",
+ "instruments": {
+  "mtg_soprano_sax": {
+   "files": [
+    [
+     "MTG Solo Saxophones/MTG Soprano Sax.sfz",
+     2288
+    ],
+    [
+     "MTG Solo Saxophones/Data/xtension.txt",
+     17
+    ],
+    [
+     "MTG Solo Saxophones/Data/volpan.txt",
+     103
+    ],
+    [
+     "MTG Solo Saxophones/Data/group_sop.txt",
+     244
+    ],
+    [
+     "MTG Solo Saxophones/Data/sop_p_rr1.txt",
+     2813
+    ],
+    [
+     "MTG Solo Saxophones/Data/sop_p_rr2.txt",
+     3439
+    ],
+    [
+     "MTG Solo Saxophones/Data/sop_p_rr3.txt",
+     3438
+    ],
+    [
+     "MTG Solo Saxophones/Data/sop_f_rr1.txt",
+     2832
+    ],
+    [
+     "MTG Solo Saxophones/Data/sop_f_rr2.txt",
+     3449
+    ],
+    [
+     "MTG Solo Saxophones/Data/sop_f_rr3.txt",
+     3471
+    ],
+    [
+     "MTG Solo Saxophones/Data/noise_sop.txt",
+     7899
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_01.flac",
+     361970
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_02.flac",
+     405893
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_03.flac",
+     414997
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_04.flac",
+     443778
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_05.flac",
+     433906
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_06.flac",
+     434413
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_07.flac",
+     332498
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_08.flac",
+     432048
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_09.flac",
+     340781
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_10.flac",
+     455693
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_11.flac",
+     332613
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_12.flac",
+     335892
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_13.flac",
+     294196
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_14.flac",
+     290169
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_15.flac",
+     279185
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_16.flac",
+     276682
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_17.flac",
+     325903
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_18.flac",
+     343625
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_19.flac",
+     283443
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_20.flac",
+     272437
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_21.flac",
+     271914
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_22.flac",
+     287109
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_23.flac",
+     285354
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_24.flac",
+     283235
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_25.flac",
+     338287
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_26.flac",
+     306722
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_27.flac",
+     317345
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_28.flac",
+     287404
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_29.flac",
+     271934
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_30.flac",
+     290617
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_31.flac",
+     277486
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_32.flac",
+     305090
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_p_33.flac",
+     296974
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_01.flac",
+     348522
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_02.flac",
+     351852
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_03.flac",
+     314785
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_04.flac",
+     333524
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_05.flac",
+     315281
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_06.flac",
+     295013
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_07.flac",
+     429953
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_08.flac",
+     335092
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_09.flac",
+     433076
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_10.flac",
+     338482
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_11.flac",
+     447335
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_12.flac",
+     435214
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_13.flac",
+     430959
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_14.flac",
+     416583
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_15.flac",
+     406130
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_16.flac",
+     375639
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_17.flac",
+     272744
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_18.flac",
+     277155
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_19.flac",
+     348546
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_20.flac",
+     335086
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_21.flac",
+     352232
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_22.flac",
+     385330
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_23.flac",
+     386736
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_24.flac",
+     385399
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_25.flac",
+     333896
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_26.flac",
+     381200
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_27.flac",
+     365558
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_28.flac",
+     391246
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_29.flac",
+     410612
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_30.flac",
+     345175
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_31.flac",
+     331772
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_32.flac",
+     322951
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_f_33.flac",
+     312130
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_01.flac",
+     58835
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_02.flac",
+     60064
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_03.flac",
+     70353
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_04.flac",
+     53101
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_05.flac",
+     38665
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_06.flac",
+     110024
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_07.flac",
+     65617
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_08.flac",
+     53608
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_09.flac",
+     37784
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_10.flac",
+     56306
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_11.flac",
+     45940
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_12.flac",
+     46754
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_13.flac",
+     36129
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_14.flac",
+     30436
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_15.flac",
+     40461
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_16.flac",
+     61059
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_17.flac",
+     29934
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_18.flac",
+     48512
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_19.flac",
+     33540
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_20.flac",
+     61946
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_21.flac",
+     45359
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_22.flac",
+     32203
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_23.flac",
+     37835
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_24.flac",
+     38239
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_25.flac",
+     31641
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_26.flac",
+     47791
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_27.flac",
+     44874
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_28.flac",
+     43046
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_29.flac",
+     25024
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_30.flac",
+     35990
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_31.flac",
+     40926
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_32.flac",
+     52672
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_33.flac",
+     60464
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_34.flac",
+     61760
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_35.flac",
+     27475
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_36.flac",
+     45884
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_37.flac",
+     38523
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_38.flac",
+     53613
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_39.flac",
+     65353
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_40.flac",
+     54623
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_41.flac",
+     56096
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_42.flac",
+     23467
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_43.flac",
+     46571
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_44.flac",
+     51356
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_45.flac",
+     75487
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_46.flac",
+     66819
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_47.flac",
+     37835
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_48.flac",
+     56354
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_49.flac",
+     60092
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_50.flac",
+     57045
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_51.flac",
+     55014
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_52.flac",
+     58228
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_53.flac",
+     56423
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_54.flac",
+     51562
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_55.flac",
+     46442
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_56.flac",
+     40159
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_57.flac",
+     53777
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_58.flac",
+     39137
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_59.flac",
+     42963
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_60.flac",
+     26208
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_61.flac",
+     48753
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_62.flac",
+     44226
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_63.flac",
+     32558
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_64.flac",
+     26749
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_65.flac",
+     37459
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_66.flac",
+     38994
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_67.flac",
+     58402
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_68.flac",
+     33740
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_69.flac",
+     32466
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_70.flac",
+     44758
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_71.flac",
+     69227
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_72.flac",
+     52878
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_73.flac",
+     38591
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_74.flac",
+     51817
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_75.flac",
+     42641
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_76.flac",
+     49996
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_77.flac",
+     38786
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_78.flac",
+     51902
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_79.flac",
+     36414
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_b_80.flac",
+     51566
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_01.flac",
+     35489
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_02.flac",
+     27299
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_03.flac",
+     40312
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_04.flac",
+     33936
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_05.flac",
+     15181
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_06.flac",
+     17207
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_07.flac",
+     12940
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_08.flac",
+     14132
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_09.flac",
+     13005
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_10.flac",
+     17379
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_11.flac",
+     13658
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_12.flac",
+     26459
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_13.flac",
+     38882
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_14.flac",
+     44869
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_15.flac",
+     12408
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_16.flac",
+     15908
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_17.flac",
+     26127
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_18.flac",
+     20443
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_19.flac",
+     33354
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_20.flac",
+     17840
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_21.flac",
+     24670
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_22.flac",
+     12182
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_23.flac",
+     19838
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_24.flac",
+     15418
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_25.flac",
+     34745
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_26.flac",
+     23351
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_27.flac",
+     35977
+    ],
+    [
+     "MTG Solo Saxophones/Samples/sop_k_28.flac",
+     13272
+    ]
+   ],
+   "bytes": 27346396,
+   "low_key": 51,
+   "high_key": 88
+  },
+  "mtg_alto_sax": {
+   "files": [
+    [
+     "MTG Solo Saxophones/MTG Alto Sax.sfz",
+     2285
+    ],
+    [
+     "MTG Solo Saxophones/Data/xtension.txt",
+     17
+    ],
+    [
+     "MTG Solo Saxophones/Data/volpan.txt",
+     103
+    ],
+    [
+     "MTG Solo Saxophones/Data/group_alt.txt",
+     244
+    ],
+    [
+     "MTG Solo Saxophones/Data/alt_p_rr1.txt",
+     2809
+    ],
+    [
+     "MTG Solo Saxophones/Data/alt_p_rr2.txt",
+     3424
+    ],
+    [
+     "MTG Solo Saxophones/Data/alt_p_rr3.txt",
+     3434
+    ],
+    [
+     "MTG Solo Saxophones/Data/alt_f_rr1.txt",
+     2860
+    ],
+    [
+     "MTG Solo Saxophones/Data/alt_f_rr2.txt",
+     3487
+    ],
+    [
+     "MTG Solo Saxophones/Data/alt_f_rr3.txt",
+     3484
+    ],
+    [
+     "MTG Solo Saxophones/Data/noise_alt.txt",
+     7819
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_01.flac",
+     350383
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_02.flac",
+     364858
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_03.flac",
+     312740
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_04.flac",
+     323576
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_05.flac",
+     335486
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_06.flac",
+     335283
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_07.flac",
+     338613
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_08.flac",
+     348381
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_09.flac",
+     373436
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_10.flac",
+     369143
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_11.flac",
+     392272
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_12.flac",
+     401691
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_13.flac",
+     382563
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_14.flac",
+     353040
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_15.flac",
+     344403
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_16.flac",
+     353900
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_17.flac",
+     344309
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_18.flac",
+     345407
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_19.flac",
+     343147
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_20.flac",
+     320080
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_21.flac",
+     328679
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_22.flac",
+     348369
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_23.flac",
+     359199
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_24.flac",
+     390288
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_25.flac",
+     412720
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_26.flac",
+     392630
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_27.flac",
+     345735
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_28.flac",
+     368613
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_29.flac",
+     357470
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_30.flac",
+     363786
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_31.flac",
+     370291
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_32.flac",
+     361070
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_p_33.flac",
+     353922
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_01.flac",
+     354846
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_02.flac",
+     433665
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_03.flac",
+     376024
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_04.flac",
+     414794
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_05.flac",
+     344738
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_06.flac",
+     380586
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_07.flac",
+     445522
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_08.flac",
+     409020
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_09.flac",
+     401498
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_10.flac",
+     395711
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_11.flac",
+     356456
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_12.flac",
+     375130
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_13.flac",
+     366530
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_14.flac",
+     381082
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_15.flac",
+     362587
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_16.flac",
+     365893
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_17.flac",
+     338184
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_18.flac",
+     384823
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_19.flac",
+     372489
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_20.flac",
+     356883
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_21.flac",
+     384678
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_22.flac",
+     395348
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_23.flac",
+     427067
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_24.flac",
+     398800
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_25.flac",
+     377680
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_26.flac",
+     392103
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_27.flac",
+     359702
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_28.flac",
+     365808
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_29.flac",
+     383792
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_30.flac",
+     395647
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_31.flac",
+     412058
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_32.flac",
+     395555
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_f_33.flac",
+     368193
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_01.flac",
+     28293
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_02.flac",
+     72616
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_03.flac",
+     83240
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_04.flac",
+     85970
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_05.flac",
+     79690
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_06.flac",
+     75165
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_07.flac",
+     75874
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_08.flac",
+     85269
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_09.flac",
+     72562
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_10.flac",
+     75902
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_11.flac",
+     69854
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_12.flac",
+     63958
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_13.flac",
+     59391
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_14.flac",
+     61919
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_15.flac",
+     67585
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_16.flac",
+     65219
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_17.flac",
+     77555
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_18.flac",
+     52433
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_19.flac",
+     63674
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_20.flac",
+     52581
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_21.flac",
+     55491
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_22.flac",
+     55041
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_23.flac",
+     69858
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_24.flac",
+     59587
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_25.flac",
+     49581
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_26.flac",
+     59144
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_27.flac",
+     48824
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_28.flac",
+     49246
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_29.flac",
+     48836
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_30.flac",
+     49386
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_31.flac",
+     63675
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_32.flac",
+     49600
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_33.flac",
+     54984
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_34.flac",
+     51879
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_35.flac",
+     36367
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_36.flac",
+     52733
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_37.flac",
+     65179
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_38.flac",
+     82299
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_39.flac",
+     69448
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_40.flac",
+     68265
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_41.flac",
+     69512
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_42.flac",
+     60212
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_43.flac",
+     54999
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_44.flac",
+     55256
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_45.flac",
+     53074
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_46.flac",
+     52164
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_47.flac",
+     56270
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_48.flac",
+     52659
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_49.flac",
+     62386
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_50.flac",
+     56608
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_51.flac",
+     33954
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_52.flac",
+     39844
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_53.flac",
+     30534
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_54.flac",
+     25404
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_55.flac",
+     17574
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_56.flac",
+     34863
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_57.flac",
+     40113
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_58.flac",
+     24750
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_59.flac",
+     43511
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_60.flac",
+     41732
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_61.flac",
+     37954
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_62.flac",
+     39122
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_63.flac",
+     37782
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_64.flac",
+     39025
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_65.flac",
+     33536
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_66.flac",
+     27261
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_67.flac",
+     38622
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_b_68.flac",
+     47948
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_01.flac",
+     23522
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_02.flac",
+     29570
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_03.flac",
+     14743
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_04.flac",
+     24791
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_05.flac",
+     25592
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_06.flac",
+     24926
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_07.flac",
+     17280
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_08.flac",
+     25328
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_09.flac",
+     19433
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_10.flac",
+     28975
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_11.flac",
+     27154
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_12.flac",
+     33513
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_13.flac",
+     13723
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_14.flac",
+     20711
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_15.flac",
+     16260
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_16.flac",
+     16606
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_17.flac",
+     17653
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_18.flac",
+     15331
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_19.flac",
+     32183
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_20.flac",
+     38554
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_21.flac",
+     35854
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_22.flac",
+     12520
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_23.flac",
+     11126
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_24.flac",
+     25388
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_25.flac",
+     11940
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_26.flac",
+     24091
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_27.flac",
+     22291
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_28.flac",
+     23728
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_29.flac",
+     28869
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_30.flac",
+     22508
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_31.flac",
+     21236
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_32.flac",
+     13523
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_33.flac",
+     17210
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_34.flac",
+     18861
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_35.flac",
+     15610
+    ],
+    [
+     "MTG Solo Saxophones/Samples/alt_k_36.flac",
+     18583
+    ]
+   ],
+   "bytes": 28992369,
+   "low_key": 44,
+   "high_key": 81
+  },
+  "mtg_tenor_sax": {
+   "files": [
+    [
+     "MTG Solo Saxophones/MTG Tenor Sax.sfz",
+     2286
+    ],
+    [
+     "MTG Solo Saxophones/Data/xtension.txt",
+     17
+    ],
+    [
+     "MTG Solo Saxophones/Data/volpan.txt",
+     103
+    ],
+    [
+     "MTG Solo Saxophones/Data/group_ten.txt",
+     244
+    ],
+    [
+     "MTG Solo Saxophones/Data/ten_p_rr1.txt",
+     2780
+    ],
+    [
+     "MTG Solo Saxophones/Data/ten_p_rr2.txt",
+     3404
+    ],
+    [
+     "MTG Solo Saxophones/Data/ten_p_rr3.txt",
+     3408
+    ],
+    [
+     "MTG Solo Saxophones/Data/ten_f_rr1.txt",
+     2918
+    ],
+    [
+     "MTG Solo Saxophones/Data/ten_f_rr2.txt",
+     3545
+    ],
+    [
+     "MTG Solo Saxophones/Data/ten_f_rr3.txt",
+     3554
+    ],
+    [
+     "MTG Solo Saxophones/Data/noise_ten.txt",
+     7387
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_01.flac",
+     298878
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_02.flac",
+     325072
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_03.flac",
+     317522
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_04.flac",
+     297669
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_05.flac",
+     285970
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_06.flac",
+     305058
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_07.flac",
+     336858
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_08.flac",
+     320222
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_09.flac",
+     313226
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_10.flac",
+     319332
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_11.flac",
+     354689
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_12.flac",
+     341826
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_13.flac",
+     346918
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_14.flac",
+     356574
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_15.flac",
+     353125
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_16.flac",
+     332864
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_17.flac",
+     333273
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_18.flac",
+     344161
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_19.flac",
+     352422
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_20.flac",
+     324746
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_21.flac",
+     329696
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_22.flac",
+     361975
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_23.flac",
+     363032
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_24.flac",
+     380979
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_25.flac",
+     416785
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_26.flac",
+     395150
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_27.flac",
+     372122
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_28.flac",
+     358053
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_29.flac",
+     374245
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_30.flac",
+     348058
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_31.flac",
+     328427
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_32.flac",
+     348052
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_p_33.flac",
+     333459
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_01.flac",
+     357574
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_02.flac",
+     393964
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_03.flac",
+     378448
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_04.flac",
+     357623
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_05.flac",
+     336725
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_06.flac",
+     342789
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_07.flac",
+     359437
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_08.flac",
+     384402
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_09.flac",
+     344442
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_10.flac",
+     367401
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_11.flac",
+     385016
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_12.flac",
+     360864
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_13.flac",
+     352018
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_14.flac",
+     369792
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_15.flac",
+     338154
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_16.flac",
+     342801
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_17.flac",
+     328169
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_18.flac",
+     354459
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_19.flac",
+     358117
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_20.flac",
+     379943
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_21.flac",
+     347289
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_22.flac",
+     338711
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_23.flac",
+     372060
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_24.flac",
+     396955
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_25.flac",
+     377478
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_26.flac",
+     361058
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_27.flac",
+     368934
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_28.flac",
+     346990
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_29.flac",
+     357363
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_30.flac",
+     360309
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_31.flac",
+     332628
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_32.flac",
+     347528
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_f_33.flac",
+     332031
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_01.flac",
+     31376
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_02.flac",
+     67096
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_03.flac",
+     84794
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_04.flac",
+     79516
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_05.flac",
+     73721
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_06.flac",
+     74763
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_07.flac",
+     75405
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_08.flac",
+     83219
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_09.flac",
+     57612
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_10.flac",
+     76979
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_11.flac",
+     59680
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_12.flac",
+     77033
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_13.flac",
+     62651
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_14.flac",
+     83773
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_15.flac",
+     77910
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_16.flac",
+     62754
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_17.flac",
+     72507
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_18.flac",
+     75479
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_19.flac",
+     74670
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_20.flac",
+     69829
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_21.flac",
+     68188
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_22.flac",
+     80665
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_23.flac",
+     67508
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_24.flac",
+     65781
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_25.flac",
+     71963
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_26.flac",
+     62247
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_27.flac",
+     83967
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_28.flac",
+     69660
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_29.flac",
+     76181
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_30.flac",
+     72131
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_31.flac",
+     53120
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_32.flac",
+     71210
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_33.flac",
+     24944
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_34.flac",
+     59771
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_35.flac",
+     77726
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_36.flac",
+     34296
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_37.flac",
+     70321
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_38.flac",
+     67621
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_39.flac",
+     73922
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_40.flac",
+     76427
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_41.flac",
+     71160
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_42.flac",
+     72989
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_43.flac",
+     36050
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_44.flac",
+     66989
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_45.flac",
+     70039
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_46.flac",
+     72906
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_47.flac",
+     70507
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_48.flac",
+     63958
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_49.flac",
+     68347
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_50.flac",
+     75213
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_51.flac",
+     88677
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_52.flac",
+     72228
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_53.flac",
+     64919
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_54.flac",
+     62245
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_55.flac",
+     73715
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_56.flac",
+     45912
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_57.flac",
+     76069
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_58.flac",
+     82285
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_59.flac",
+     66812
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_60.flac",
+     69121
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_61.flac",
+     74997
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_62.flac",
+     77572
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_63.flac",
+     40718
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_b_64.flac",
+     52220
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_01.flac",
+     29693
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_02.flac",
+     15908
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_03.flac",
+     33646
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_04.flac",
+     18569
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_05.flac",
+     18827
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_06.flac",
+     20315
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_07.flac",
+     20251
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_08.flac",
+     12260
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_09.flac",
+     29866
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_10.flac",
+     29421
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_11.flac",
+     37105
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_12.flac",
+     67714
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_13.flac",
+     36798
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_14.flac",
+     35828
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_15.flac",
+     22559
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_16.flac",
+     19331
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_17.flac",
+     20136
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_18.flac",
+     14620
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_19.flac",
+     31288
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_20.flac",
+     20903
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_21.flac",
+     49441
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_22.flac",
+     59962
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_23.flac",
+     24046
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_24.flac",
+     15414
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_25.flac",
+     25931
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_26.flac",
+     28978
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_27.flac",
+     17678
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_28.flac",
+     19289
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_29.flac",
+     18928
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_30.flac",
+     17191
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_31.flac",
+     27612
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_32.flac",
+     20090
+    ],
+    [
+     "MTG Solo Saxophones/Samples/ten_k_33.flac",
+     15015
+    ]
+   ],
+   "bytes": 28370233,
+   "low_key": 39,
+   "high_key": 76
+  },
+  "mtg_baritone_sax": {
+   "files": [
+    [
+     "MTG Solo Saxophones/MTG Baritone Sax.sfz",
+     2303
+    ],
+    [
+     "MTG Solo Saxophones/Data/xtension.txt",
+     17
+    ],
+    [
+     "MTG Solo Saxophones/Data/volpan.txt",
+     103
+    ],
+    [
+     "MTG Solo Saxophones/Data/group_bar.txt",
+     375
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_p_rr1.txt",
+     2876
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_p_rr2.txt",
+     3531
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_p_rr3.txt",
+     3533
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_m_rr1.txt",
+     2828
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_m_rr2.txt",
+     3474
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_m_rr3.txt",
+     3472
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_f_rr1.txt",
+     2821
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_f_rr2.txt",
+     3478
+    ],
+    [
+     "MTG Solo Saxophones/Data/bar_f_rr3.txt",
+     3455
+    ],
+    [
+     "MTG Solo Saxophones/Data/noise_bar.txt",
+     9291
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_02.flac",
+     151502
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_04.flac",
+     263793
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_05.flac",
+     202240
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_06.flac",
+     190673
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_07.flac",
+     203150
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_08.flac",
+     202096
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_09.flac",
+     204057
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_10.flac",
+     183970
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_11.flac",
+     192065
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_12.flac",
+     199206
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_13.flac",
+     189826
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_14.flac",
+     189958
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_15.flac",
+     236344
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_16.flac",
+     198392
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_17.flac",
+     187544
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_18.flac",
+     206556
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_19.flac",
+     194709
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_20.flac",
+     182640
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_21.flac",
+     185648
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_22.flac",
+     185442
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_23.flac",
+     189634
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_24.flac",
+     186943
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_25.flac",
+     172283
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_26.flac",
+     207558
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_27.flac",
+     190636
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_28.flac",
+     187348
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_29.flac",
+     173937
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_30.flac",
+     187084
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_31.flac",
+     171353
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_32.flac",
+     190399
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_33.flac",
+     188541
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_p_34.flac",
+     193132
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_01.flac",
+     209978
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_02.flac",
+     181554
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_03.flac",
+     185493
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_04.flac",
+     190314
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_05.flac",
+     210329
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_06.flac",
+     200642
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_07.flac",
+     191601
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_08.flac",
+     190001
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_09.flac",
+     179747
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_10.flac",
+     223666
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_11.flac",
+     213529
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_12.flac",
+     190646
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_13.flac",
+     193236
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_14.flac",
+     181696
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_15.flac",
+     224938
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_16.flac",
+     236879
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_17.flac",
+     211893
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_18.flac",
+     237962
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_19.flac",
+     205190
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_20.flac",
+     239393
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_21.flac",
+     181947
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_22.flac",
+     186083
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_23.flac",
+     183707
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_24.flac",
+     172046
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_25.flac",
+     167028
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_26.flac",
+     209807
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_27.flac",
+     214207
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_28.flac",
+     195020
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_29.flac",
+     188906
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_30.flac",
+     193972
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_31.flac",
+     228503
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_32.flac",
+     215324
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_33.flac",
+     197927
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_m_34.flac",
+     217204
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_01.flac",
+     346319
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_02.flac",
+     292141
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_03.flac",
+     294035
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_04.flac",
+     320969
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_05.flac",
+     295952
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_06.flac",
+     288763
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_07.flac",
+     289684
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_08.flac",
+     277945
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_09.flac",
+     288549
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_10.flac",
+     285855
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_11.flac",
+     297519
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_12.flac",
+     306446
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_13.flac",
+     188554
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_14.flac",
+     199633
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_15.flac",
+     187117
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_16.flac",
+     168808
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_17.flac",
+     166523
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_18.flac",
+     184270
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_19.flac",
+     180824
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_20.flac",
+     178379
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_21.flac",
+     177462
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_22.flac",
+     202785
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_23.flac",
+     178469
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_24.flac",
+     160779
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_25.flac",
+     161425
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_26.flac",
+     150926
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_27.flac",
+     151537
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_28.flac",
+     159971
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_29.flac",
+     157182
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_30.flac",
+     163823
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_31.flac",
+     159050
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_32.flac",
+     156753
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_33.flac",
+     151178
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_f_34.flac",
+     150011
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_01.flac",
+     58680
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_02.flac",
+     62270
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_03.flac",
+     64819
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_04.flac",
+     56010
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_05.flac",
+     56519
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_06.flac",
+     54323
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_07.flac",
+     56780
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_08.flac",
+     45123
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_09.flac",
+     60273
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_10.flac",
+     40151
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_11.flac",
+     50671
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_12.flac",
+     43123
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_13.flac",
+     49331
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_14.flac",
+     33338
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_15.flac",
+     37820
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_16.flac",
+     36404
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_17.flac",
+     39286
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_18.flac",
+     56876
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_19.flac",
+     23776
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_20.flac",
+     38069
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_21.flac",
+     47656
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_22.flac",
+     59255
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_23.flac",
+     69098
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_24.flac",
+     66448
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_25.flac",
+     58587
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_26.flac",
+     55464
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_27.flac",
+     63518
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_28.flac",
+     57247
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_29.flac",
+     57736
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_30.flac",
+     44611
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_31.flac",
+     47912
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_32.flac",
+     51944
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_33.flac",
+     50867
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_34.flac",
+     41647
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_35.flac",
+     53787
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_36.flac",
+     49788
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_37.flac",
+     50120
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_38.flac",
+     55109
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_39.flac",
+     50333
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_40.flac",
+     52111
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_41.flac",
+     53445
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_42.flac",
+     44774
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_43.flac",
+     48887
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_44.flac",
+     42654
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_45.flac",
+     48758
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_46.flac",
+     36711
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_47.flac",
+     48035
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_48.flac",
+     46574
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_49.flac",
+     44491
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_50.flac",
+     31603
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_51.flac",
+     43034
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_52.flac",
+     34206
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_53.flac",
+     91642
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_54.flac",
+     52081
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_55.flac",
+     58969
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_56.flac",
+     62275
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_57.flac",
+     63051
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_58.flac",
+     60261
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_59.flac",
+     58122
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_60.flac",
+     58574
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_61.flac",
+     55791
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_62.flac",
+     52265
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_63.flac",
+     59440
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_64.flac",
+     24811
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_65.flac",
+     56209
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_66.flac",
+     47560
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_67.flac",
+     59623
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_68.flac",
+     61029
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_69.flac",
+     46774
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_70.flac",
+     52901
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_71.flac",
+     42296
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_72.flac",
+     33956
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_73.flac",
+     42229
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_74.flac",
+     51781
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_75.flac",
+     73739
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_76.flac",
+     59387
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_77.flac",
+     51163
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_78.flac",
+     46192
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_79.flac",
+     50504
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_80.flac",
+     90309
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_81.flac",
+     31353
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_82.flac",
+     78163
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_83.flac",
+     78755
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_84.flac",
+     72846
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_85.flac",
+     72832
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_86.flac",
+     73184
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_87.flac",
+     74153
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_88.flac",
+     75613
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_89.flac",
+     73409
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_b_90.flac",
+     78300
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_01.flac",
+     33876
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_02.flac",
+     18742
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_03.flac",
+     13826
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_04.flac",
+     18030
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_05.flac",
+     13953
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_06.flac",
+     17477
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_07.flac",
+     17523
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_08.flac",
+     22487
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_09.flac",
+     14987
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_10.flac",
+     18871
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_11.flac",
+     15075
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_12.flac",
+     44115
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_13.flac",
+     43566
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_14.flac",
+     47877
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_15.flac",
+     42927
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_16.flac",
+     37489
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_17.flac",
+     23217
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_18.flac",
+     15996
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_19.flac",
+     22601
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_20.flac",
+     11764
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_21.flac",
+     28633
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_22.flac",
+     18327
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_23.flac",
+     20339
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_24.flac",
+     16693
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_25.flac",
+     24463
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_26.flac",
+     13554
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_27.flac",
+     16672
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_28.flac",
+     14503
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_29.flac",
+     15054
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_30.flac",
+     21999
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_31.flac",
+     27405
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_32.flac",
+     44111
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_33.flac",
+     23283
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_34.flac",
+     54615
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_35.flac",
+     15335
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_36.flac",
+     35616
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_37.flac",
+     13888
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_38.flac",
+     20422
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_39.flac",
+     17573
+    ],
+    [
+     "MTG Solo Saxophones/Samples/bar_k_40.flac",
+     15658
+    ]
+   ],
+   "bytes": 26194356,
+   "low_key": 32,
+   "high_key": 69
+  }
+ }
+}

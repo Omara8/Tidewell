@@ -1,0 +1,13 @@
+{
+  "agent": "arranger",
+  "reply": {
+    "section": "Intro",
+    "parts": {
+      "waves": "swell 0 12 70\nswell 8 13 62\nswell 18 12 68\nswell 27 13 60",
+      "pad": "# Dmaj7\nD3 4 12.5 40\nA3 4 12.5 40\nC#4 4 12.5 38\nF#4 4 12.5 38\n# Gmaj7\nD3 16 8.5 46\nG3 16 8.5 46\nB3 16 8.5 44\nF#4 16 8.5 44\n# Asus4\nE3 24 8.5 48\nA3 24 8.5 48\nD4 24 8.5 46\nE4 24 8.5 46",
+      "piano": "A4 16 2 40\nD5 18 2 44\nF#5 20 4 46\nE5 26 4 42",
+      "crystal": "F#6 10 1 30\nA6 22 1 32"
+    },
+    "summary": "Waves open alone, pad enters on Dmaj7 in bar 2, the piano hints A-D-F#, settling on E over A sus to lead into the theme."
+  }
+}

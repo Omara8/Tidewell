@@ -1,0 +1,9 @@
+{
+  "agent": "mixer",
+  "reply": {
+    "verdict": "keep",
+    "changes": {},
+    "reasons": [],
+    "summary": "The balance is right now: piano in front, pad and waves underneath."
+  }
+}

@@ -1,0 +1,2601 @@
+{
+ "library": "vsco2",
+ "commit": "6dd651d55dde97fd4028699be9d4481f26917891",
+ "instruments": {
+  "vsco_violin_section": {
+   "files": [
+    [
+     "ViolinEnsSusVib.sfz",
+     2538
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav",
+     1979216
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+     1890316
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav",
+     2314360
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav",
+     2056964
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+     2063320
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav",
+     2061808
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav",
+     2116352
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav",
+     2315540
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav",
+     1585612
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav",
+     2341712
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+     2330236
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav",
+     2231504
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+     1671704
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav",
+     2373380
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav",
+     1923744
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav",
+     2017512
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav",
+     2457908
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav",
+     1976276
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav",
+     1702620
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav",
+     1720800
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav",
+     2681324
+    ],
+    [
+     "Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav",
+     2150136
+    ]
+   ],
+   "bytes": 45964882,
+   "low_key": 55,
+   "high_key": 86
+  },
+  "vsco_violin_section_tremolo": {
+   "files": [
+    [
+     "ViolinEnsTrem.sfz",
+     2387
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_A2_v1.wav",
+     2002132
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_A3_v1.wav",
+     1702732
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_B2_v1.wav",
+     1777112
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_B4_v1.wav",
+     1661532
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav",
+     1633776
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav",
+     2316212
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_D5_v1.wav",
+     1404632
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_E4_v1.wav",
+     1555896
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav",
+     1829444
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_G2_v1.wav",
+     1937288
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_G4_v1.wav",
+     1717532
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_A2_v2.wav",
+     1543864
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_A3_v2.wav",
+     1469244
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_B2_v2.wav",
+     1682428
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_B4_v2.wav",
+     1334516
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_C4_v2.wav",
+     1432052
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_D3_v2.wav",
+     1802456
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_D5_v2.wav",
+     1650800
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_E4_v2.wav",
+     1400056
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_G2_v2.wav",
+     1850860
+    ],
+    [
+     "Strings/Violin Section/Trem/VlnEns_Trem_G4_v2.wav",
+     1487868
+    ]
+   ],
+   "bytes": 35194819,
+   "low_key": 55,
+   "high_key": 86
+  },
+  "vsco_violin_section_pizzicato": {
+   "files": [
+    [
+     "ViolinEnsPizz.sfz",
+     5069
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav",
+     220926
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav",
+     163490
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav",
+     124886
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav",
+     88054
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav",
+     105914
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav",
+     280306
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav",
+     122870
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav",
+     109318
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav",
+     197422
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav",
+     409242
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav",
+     148766
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr1.wav",
+     187354
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr1.wav",
+     194010
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr1.wav",
+     180134
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr1.wav",
+     106362
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr1.wav",
+     184590
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr1.wav",
+     391226
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr1.wav",
+     113286
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr1.wav",
+     146742
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr1.wav",
+     157066
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr1.wav",
+     532010
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr1.wav",
+     184102
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr2.wav",
+     247290
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr2.wav",
+     180382
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr2.wav",
+     116098
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr2.wav",
+     92066
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr2.wav",
+     122922
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav",
+     375514
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr2.wav",
+     77634
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr2.wav",
+     150326
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr2.wav",
+     135562
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr2.wav",
+     459646
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr2.wav",
+     82618
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr2.wav",
+     315758
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr2.wav",
+     205482
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr2.wav",
+     292378
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr2.wav",
+     126302
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr2.wav",
+     197238
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr2.wav",
+     410238
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr2.wav",
+     125806
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr2.wav",
+     167882
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr2.wav",
+     176738
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr2.wav",
+     437694
+    ],
+    [
+     "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr2.wav",
+     170178
+    ]
+   ],
+   "bytes": 9018897,
+   "low_key": 55,
+   "high_key": 86
+  },
+  "vsco_viola_section": {
+   "files": [
+    [
+     "ViolaEnsSusVib.sfz",
+     3063
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+     2491352
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+     2861510
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_B4_v1_1.wav",
+     2203118
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_C2_v1_1.wav",
+     2642360
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_C4_v1_1.wav",
+     2289656
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_D2_v1_1.wav",
+     2359898
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+     2789648
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_D5_v1_1.wav",
+     2087798
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_E2_v1_1.wav",
+     2520044
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_E4_v1_1.wav",
+     2044358
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+     2487818
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+     2001644
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_G4_v1_1.wav",
+     2542586
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v2_1.wav",
+     2861282
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_B2_v2_1.wav",
+     3268364
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_B4_v2_1.wav",
+     2893766
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_C2_v2_1.wav",
+     3318188
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_C4_v2_1.wav",
+     2954936
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_D2_v2_1.wav",
+     3049772
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_D3_v2_1.wav",
+     3596756
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_D5_v2_1.wav",
+     2638244
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_E2_v2_1.wav",
+     3027656
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_E4_v2_1.wav",
+     2559086
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_F3_v2_1.wav",
+     3471944
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_G2_v2_1.wav",
+     3637364
+    ],
+    [
+     "Strings/Viola Section/susvib/ViolaEns_susvib_G4_v2_1.wav",
+     3103628
+    ]
+   ],
+   "bytes": 71705839,
+   "low_key": 48,
+   "high_key": 86
+  },
+  "vsco_cello_section": {
+   "files": [
+    [
+     "CelloEnsSusVib.sfz",
+     2933
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+     2336738
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+     2372492
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_B3_v1_1.wav",
+     1690082
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+     2347376
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+     2444174
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+     2550956
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_D4_v1_1.wav",
+     2153228
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_E1_v1_1.wav",
+     2468348
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_E1_v1_2.wav",
+     2439512
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_E3_v1_1.wav",
+     2456672
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+     2186012
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_F4_v1_1.wav",
+     1922948
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+     2161700
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_G3_v1_1.wav",
+     2431598
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+     3082676
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_B1_v3_1.wav",
+     3372962
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_B3_v3_1.wav",
+     2865086
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_C1_v3_1.wav",
+     3335948
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_C3_v3_1.wav",
+     3019394
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+     3291368
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_D4_v3_1.wav",
+     2801210
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_E1_v3_1.wav",
+     3080426
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_E3_v3_1.wav",
+     3278270
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_F2_v3_1.wav",
+     3062696
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_F4_v3_1.wav",
+     2726342
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_G1_v3_1.wav",
+     3370496
+    ],
+    [
+     "Strings/Cello Section/susvib/susvib_G3_v3_1.wav",
+     3335768
+    ]
+   ],
+   "bytes": 72587411,
+   "low_key": 36,
+   "high_key": 77
+  },
+  "vsco_contrabass": {
+   "files": [
+    [
+     "ContrabassSusVB.sfz",
+     3105
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v1_rr1.wav",
+     1336820
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A1_v1_rr1.wav",
+     2131692
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_B2_v1_rr1.wav",
+     1246160
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v1_rr1.wav",
+     1349416
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C1_v1_rr1.wav",
+     1835940
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v1_rr1.wav",
+     3057536
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E1_v1_rr1.wav",
+     2429548
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E2_v1_rr1.wav",
+     1533524
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v1_rr1.wav",
+     1597380
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v1_rr1.wav",
+     1153568
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#1_v1_rr1.wav",
+     1256636
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#2_v1_rr1.wav",
+     1352760
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G0_v1_rr1.wav",
+     1583696
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A#0_v3_rr1.wav",
+     2193316
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_A1_v3_rr1.wav",
+     1975160
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_B2_v3_rr1.wav",
+     1633420
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C#2_v3_rr1.wav",
+     1860096
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_C1_v3_rr1.wav",
+     2479908
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_D1_v3_rr1.wav",
+     2450408
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E1_v3_rr1.wav",
+     2051084
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_E2_v3_rr1.wav",
+     1874324
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#0_v3_rr1.wav",
+     2177272
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_F#1_v3_rr1.wav",
+     1710912
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#1_v3_rr1.wav",
+     1874712
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G#2_v3_rr1.wav",
+     1821888
+    ],
+    [
+     "Strings/Solo Contrabass/SusVib/BKCtbss_SusVib_G0_v3_rr1.wav",
+     1990464
+    ]
+   ],
+   "bytes": 47960745,
+   "low_key": 24,
+   "high_key": 60
+  },
+  "vsco_solo_violin": {
+   "files": [
+    [
+     "SViolinVib.sfz",
+     3366
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav",
+     2911130
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav",
+     2612122
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_p.wav",
+     2562122
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_p.wav",
+     2614110
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_p.wav",
+     3096650
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_p.wav",
+     2498790
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_p.wav",
+     2358906
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_p.wav",
+     2274706
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav",
+     2600174
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_p.wav",
+     2517094
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_p.wav",
+     2514702
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_p.wav",
+     2788822
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_p.wav",
+     2594066
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_p.wav",
+     2596714
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_p.wav",
+     2417222
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav",
+     2864482
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav",
+     2488526
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_f.wav",
+     1986834
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A6_f.wav",
+     2052254
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav",
+     2334170
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav",
+     2497990
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_f.wav",
+     2162774
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_f.wav",
+     2176486
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav",
+     2416566
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav",
+     2365174
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_f.wav",
+     2363554
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav",
+     2936890
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav",
+     2366050
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_f.wav",
+     2222106
+    ],
+    [
+     "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_f.wav",
+     2164026
+    ]
+   ],
+   "bytes": 74358578,
+   "low_key": 55,
+   "high_key": 96
+  },
+  "vsco_harp": {
+   "files": [
+    [
+     "Harp.sfz",
+     2475
+    ],
+    [
+     "Strings/Harp/KSHarp_G1_mp.wav",
+     1189890
+    ],
+    [
+     "Strings/Harp/KSHarp_A2_mf.wav",
+     2007670
+    ],
+    [
+     "Strings/Harp/KSHarp_A4_mf.wav",
+     2143618
+    ],
+    [
+     "Strings/Harp/KSHarp_A6_mf.wav",
+     636870
+    ],
+    [
+     "Strings/Harp/KSHarp_B1_mf.wav",
+     2284022
+    ],
+    [
+     "Strings/Harp/KSHarp_B3_mf.wav",
+     1981130
+    ],
+    [
+     "Strings/Harp/KSHarp_B5_mf.wav",
+     779058
+    ],
+    [
+     "Strings/Harp/KSHarp_B6_mf.wav",
+     483966
+    ],
+    [
+     "Strings/Harp/KSHarp_C3_mf.wav",
+     1586172
+    ],
+    [
+     "Strings/Harp/KSHarp_C5_mf.wav",
+     1237142
+    ],
+    [
+     "Strings/Harp/KSHarp_D2_mf.wav",
+     1741118
+    ],
+    [
+     "Strings/Harp/KSHarp_D4_mf.wav",
+     1921690
+    ],
+    [
+     "Strings/Harp/KSHarp_D6_mf.wav",
+     687750
+    ],
+    [
+     "Strings/Harp/KSHarp_E3_mf.wav",
+     2461138
+    ],
+    [
+     "Strings/Harp/KSHarp_E5_mf.wav",
+     1171586
+    ],
+    [
+     "Strings/Harp/KSHarp_F2_mf.wav",
+     3086590
+    ],
+    [
+     "Strings/Harp/KSHarp_F4_mf.wav",
+     1913498
+    ],
+    [
+     "Strings/Harp/KSHarp_F6_mf.wav",
+     413126
+    ],
+    [
+     "Strings/Harp/KSHarp_G3_mf.wav",
+     1806874
+    ],
+    [
+     "Strings/Harp/KSHarp_G5_mf.wav",
+     1049778
+    ],
+    [
+     "Strings/Harp/KSHarp_D7_f.wav",
+     396134
+    ],
+    [
+     "Strings/Harp/KSHarp_E1_f.wav",
+     4001190
+    ],
+    [
+     "Strings/Harp/KSHarp_F7_f.wav",
+     332482
+    ]
+   ],
+   "bytes": 35314967,
+   "low_key": 28,
+   "high_key": 101
+  },
+  "vsco_trumpet": {
+   "files": [
+    [
+     "TrumpetSusVib.sfz",
+     2808
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v1_rr1.wav",
+     1122252
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A2_v1_rr1.wav",
+     825976
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A4_v1_rr1.wav",
+     1249260
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C3_v1_rr1.wav",
+     811752
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C5_v1_rr1.wav",
+     1094804
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D#3_v1_rr1.wav",
+     1209520
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D4_v1_rr1.wav",
+     994124
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F2_v1_rr1.wav",
+     757128
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F3_v1_rr1.wav",
+     977788
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F4_v1_rr1.wav",
+     1007616
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v1_rr1.wav",
+     1269840
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A#3_v2_rr1.wav",
+     926408
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A2_v2_rr1.wav",
+     764780
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_A4_v2_rr1.wav",
+     960964
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C3_v2_rr1.wav",
+     824692
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C5_v2_rr1.wav",
+     1307068
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D#3_v2_rr1.wav",
+     875568
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D4_v2_rr1.wav",
+     912916
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F2_v2_rr1.wav",
+     1048748
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F3_v2_rr1.wav",
+     805084
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_F4_v2_rr1.wav",
+     990092
+    ],
+    [
+     "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v2_rr1.wav",
+     854568
+    ]
+   ],
+   "bytes": 21593756,
+   "low_key": 52,
+   "high_key": 84
+  },
+  "vsco_muted_trumpet": {
+   "files": [
+    [
+     "TrumpetHarmonMuteSus.sfz",
+     2192
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A#2_v1_rr1.wav",
+     943416
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A#3_v1_rr1.wav",
+     1386848
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A4_v1_rr1.wav",
+     1438656
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_C3_v1_rr1.wav",
+     1132648
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D#3_v1_rr1.wav",
+     953588
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D4_v1_rr1.wav",
+     1608288
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_F4_v1_rr1.wav",
+     1326540
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_G#3_v1_rr1.wav",
+     932212
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A#2_v3_rr1.wav",
+     1054124
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A#3_v3_rr1.wav",
+     1312048
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav",
+     895552
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_C3_v3_rr1.wav",
+     1059092
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D#3_v3_rr1.wav",
+     944328
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D4_v3_rr1.wav",
+     1239300
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_F4_v3_rr1.wav",
+     1222556
+    ],
+    [
+     "Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_G#3_v3_rr1.wav",
+     1047524
+    ]
+   ],
+   "bytes": 18498912,
+   "low_key": 58,
+   "high_key": 84
+  },
+  "vsco_french_horn": {
+   "files": [
+    [
+     "FHornSus.sfz",
+     3250
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_A#1_v1_1.wav",
+     2417592
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_A0_v1_1.wav",
+     947196
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav",
+     2672192
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_C1_v1_1.wav",
+     1093856
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav",
+     2519448
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_D#1_v1_1.wav",
+     1425196
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_D2_v1_1.wav",
+     2500360
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav",
+     1445100
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav",
+     2163124
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_F4_v1_1.wav",
+     1477536
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_G1_v1_1.wav",
+     2038728
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_A#1_v2_1.wav",
+     2740036
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav",
+     2542000
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_C1_v2_1.wav",
+     807756
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav",
+     2240888
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_D#1_v2_1.wav",
+     970468
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav",
+     2583372
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav",
+     2558276
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav",
+     1300556
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_A#1_v3_1.wav",
+     1829064
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav",
+     1305440
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_C1_v3_1.wav",
+     704216
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav",
+     2114316
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_D#1_v3_1.wav",
+     927292
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_D2_v3_1.wav",
+     1746204
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_F2_v3_1.wav",
+     1692688
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_G1_v3_1.wav",
+     941656
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_C3_v4_1.wav",
+     1761688
+    ],
+    [
+     "Brass/F Horn/sus/MOHorn_sus_D2_v4_1.wav",
+     1166236
+    ]
+   ],
+   "bytes": 50635730,
+   "low_key": 33,
+   "high_key": 77
+  },
+  "vsco_trombone": {
+   "files": [
+    [
+     "TromboneSus.sfz",
+     3550
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_A#0_v1_1.wav",
+     847440
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v1_1.wav",
+     3153736
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_C#1_v1_1.wav",
+     1313124
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_C#3_v1_1.wav",
+     3507148
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_C3_v1_1.wav",
+     3920128
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v1_1.wav",
+     2080020
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D#3_v1_1.wav",
+     4283492
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D2_v1_1.wav",
+     2733168
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F1_v1_1.wav",
+     2281664
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F2_v1_1.wav",
+     3612792
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F3_v1_1.wav",
+     4557044
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_A#0_v2_1.wav",
+     735596
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v2_1.wav",
+     1658240
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_C#1_v2_1.wav",
+     790124
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_C#3_v2_1.wav",
+     1899776
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_C3_v2_1.wav",
+     1612016
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v2_1.wav",
+     1166532
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D#3_v2_1.wav",
+     2429760
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D2_v2_1.wav",
+     1733144
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F1_v2_1.wav",
+     1400820
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F2_v2_1.wav",
+     1752628
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F3_v2_1.wav",
+     2127892
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v3_1.wav",
+     930872
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_C#3_v3_1.wav",
+     1373392
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_C3_v3_1.wav",
+     1351140
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D#1_v3_1.wav",
+     881860
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D#3_v3_1.wav",
+     1239208
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_D2_v3_1.wav",
+     1162132
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F1_v3_1.wav",
+     1197948
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F2_v3_1.wav",
+     1107668
+    ],
+    [
+     "Brass/Tenor Trombone/sus/tenortbn_sus_F3_v3_1.wav",
+     1299872
+    ]
+   ],
+   "bytes": 60143926,
+   "low_key": 34,
+   "high_key": 65
+  },
+  "vsco_tuba": {
+   "files": [
+    [
+     "TubaSus.sfz",
+     2737
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#0_v1_rr1_Mid.wav",
+     1416512
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#1_v1_rr1_Mid.wav",
+     1750600
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#2_v1_rr1_Mid.wav",
+     1264196
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_D#1_v1_rr1_Mid.wav",
+     1388496
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_D2_v1_rr1_Mid.wav",
+     2237900
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_D3_v1_rr1_Mid.wav",
+     1692716
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_F0_v1_rr1_Mid.wav",
+     701860
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_F1_v1_rr1_Mid.wav",
+     1712028
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_F2_v1_rr1_Mid.wav",
+     3020752
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#0_v2_rr1_Mid.wav",
+     1313980
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#1_v2_rr1_Mid.wav",
+     1423172
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#2_v2_rr1_Mid.wav",
+     1726720
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_D#1_v2_rr1_Mid.wav",
+     1125736
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_D2_v2_rr1_Mid.wav",
+     2161496
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_F1_v2_rr1_Mid.wav",
+     1166700
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_F2_v2_rr1_Mid.wav",
+     2065304
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#0_v3_rr1_Mid.wav",
+     712404
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#1_v3_rr1_Mid.wav",
+     764660
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_A#2_v3_rr1_Mid.wav",
+     973392
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_D#1_v3_rr1_Mid.wav",
+     608532
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_D2_v3_rr1_Mid.wav",
+     803804
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_F1_v3_rr1_Mid.wav",
+     569140
+    ],
+    [
+     "Brass/Tuba/sus/Tuba3_sus_F2_v3_rr1_Mid.wav",
+     639552
+    ]
+   ],
+   "bytes": 31242389,
+   "low_key": 29,
+   "high_key": 62
+  },
+  "vsco_flute": {
+   "files": [
+    [
+     "FluteSusVib.sfz",
+     1605
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+     2117124
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+     1942296
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav",
+     1457676
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav",
+     2088144
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+     2009832
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_2.wav",
+     2140530
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+     1930938
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav",
+     1260120
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+     2802054
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+     2144718
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_2.wav",
+     1828944
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav",
+     1586118
+    ],
+    [
+     "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_2.wav",
+     1858836
+    ]
+   ],
+   "bytes": 25168935,
+   "low_key": 60,
+   "high_key": 96
+  },
+  "vsco_piccolo": {
+   "files": [
+    [
+     "PiccoloSus.sfz",
+     720
+    ],
+    [
+     "Woodwinds/Piccolo/Sus/piccolo_C5_sustain1.wav",
+     2219690
+    ],
+    [
+     "Woodwinds/Piccolo/Sus/piccolo_C6_sustain1.wav",
+     3309242
+    ],
+    [
+     "Woodwinds/Piccolo/Sus/piccolo_G4_sustain1.wav",
+     1951040
+    ],
+    [
+     "Woodwinds/Piccolo/Sus/piccolo_G5_sustain1.wav",
+     2246120
+    ],
+    [
+     "Woodwinds/Piccolo/Sus/piccolo_G6_sustain1.wav",
+     2139986
+    ]
+   ],
+   "bytes": 11866798,
+   "low_key": 67,
+   "high_key": 91
+  },
+  "vsco_oboe": {
+   "files": [
+    [
+     "OboeSusVib.sfz",
+     2112
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_A#2_v1_Main.wav",
+     1962784
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v1_Main.wav",
+     1190800
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_A#4_v1_Main.wav",
+     1238560
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_D3_v1_Main.wav",
+     1717568
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_D4_v1_Main.wav",
+     1215096
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_D5_v1_Main.wav",
+     1183256
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_F3_v1_Main.wav",
+     1141364
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_F4_v1_Main.wav",
+     1465564
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_F5_v1_Main.wav",
+     1278544
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_A#2_v3_Main.wav",
+     1612072
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_A#3_v3_Main.wav",
+     1276400
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_A#4_v3_Main.wav",
+     1220064
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_D3_v3_Main.wav",
+     1219492
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_D4_v3_Main.wav",
+     1279084
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_D5_v3_Main.wav",
+     1343704
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_F3_v3_Main.wav",
+     1167324
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_F4_v3_Main.wav",
+     1290652
+    ],
+    [
+     "Woodwinds/Oboe/Vib/Oboe_Vib_F5_v3_Main.wav",
+     1220420
+    ]
+   ],
+   "bytes": 24024860,
+   "low_key": 58,
+   "high_key": 89
+  },
+  "vsco_clarinet": {
+   "files": [
+    [
+     "ClarinetSus.sfz",
+     4053
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v1_rr1_sum.wav",
+     1825324
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v1_rr1_sum.wav",
+     1599888
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v1_rr1_sum.wav",
+     1996064
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D2_v1_rr1_sum.wav",
+     806612
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v1_rr1_sum.wav",
+     2230948
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v1_rr1_sum.wav",
+     1987372
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D5_v1_rr1_sum.wav",
+     1692352
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F#5_v1_rr1_sum.wav",
+     1025344
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v1_rr1_sum.wav",
+     1527412
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v1_rr1_sum.wav",
+     1762976
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v1_rr1_sum.wav",
+     2034208
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v2_rr1_sum.wav",
+     1909388
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v2_rr1_sum.wav",
+     1791140
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v2_rr1_sum.wav",
+     1823220
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D2_v2_rr1_sum.wav",
+     1689164
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v2_rr1_sum.wav",
+     1876188
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v2_rr1_sum.wav",
+     2047596
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D5_v2_rr1_sum.wav",
+     1772224
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F#5_v2_rr1_sum.wav",
+     1252444
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v2_rr1_sum.wav",
+     1835164
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v2_rr1_sum.wav",
+     2069572
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v2_rr1_sum.wav",
+     2142808
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#2_v3_rr1_sum.wav",
+     2335540
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#3_v3_rr1_sum.wav",
+     2059160
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_A#4_v3_rr1_sum.wav",
+     1885948
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D2_v3_rr1_sum.wav",
+     1381704
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D3_v3_rr1_sum.wav",
+     1856124
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D4_v3_rr1_sum.wav",
+     2087348
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_D5_v3_rr1_sum.wav",
+     1593652
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F#5_v3_rr1_sum.wav",
+     1586272
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F2_v3_rr1_sum.wav",
+     1747440
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F3_v3_rr1_sum.wav",
+     1743712
+    ],
+    [
+     "Woodwinds/Clarinet/susLong/DCClar_susLong_F4_v3_rr1_sum.wav",
+     2373520
+    ]
+   ],
+   "bytes": 59351881,
+   "low_key": 50,
+   "high_key": 90
+  },
+  "vsco_bassoon": {
+   "files": [
+    [
+     "BassoonSus.sfz",
+     2796
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_A#0_v1_1.wav",
+     1604336
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_A#1_v1_1.wav",
+     1305956
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_A1_v1_1.wav",
+     1590160
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_A3_v1_1.wav",
+     1713280
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_C#1_v1_1.wav",
+     1090836
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_C2_v1_1.wav",
+     1121404
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_C3_v1_1.wav",
+     1540544
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_C4_v1_1.wav",
+     1969476
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_D#3_v1_1.wav",
+     1524036
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_F1_v1_1.wav",
+     1751604
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_G#3_v1_1.wav",
+     1405324
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_G2_v1_1.wav",
+     1509644
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_A#0_v2_1.wav",
+     1277208
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_A#1_v2_1.wav",
+     1139172
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_A1_v2_1.wav",
+     1272168
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_A3_v2_1.wav",
+     1711380
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_C#1_v2_1.wav",
+     1053324
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_C2_v2_1.wav",
+     1118832
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_C3_v2_1.wav",
+     1394452
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_C4_v2_1.wav",
+     1737168
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_D#3_v2_1.wav",
+     1111204
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_D#4_v2_1.wav",
+     1304912
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_F1_v2_1.wav",
+     1418740
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_G#3_v2_1.wav",
+     1271796
+    ],
+    [
+     "Woodwinds/Bassoon/sus/PSBassoon_G2_v2_1.wav",
+     1273248
+    ]
+   ],
+   "bytes": 35213000,
+   "low_key": 34,
+   "high_key": 75
+  },
+  "vsco_upright_piano": {
+   "files": [
+    [
+     "UprightPiano.sfz",
+     7614
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_000.wav",
+     4105066
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_002.wav",
+     4109632
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_004.wav",
+     4128814
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_006.wav",
+     4063450
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_008.wav",
+     5470924
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_010.wav",
+     5770636
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_012.wav",
+     3870382
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_014.wav",
+     2270980
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_016.wav",
+     3546940
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_018.wav",
+     3002200
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_020.wav",
+     3134164
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_022.wav",
+     4126858
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_024.wav",
+     2222998
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_026.wav",
+     3558112
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_028.wav",
+     1935304
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_030.wav",
+     3120676
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_032.wav",
+     1746142
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_034.wav",
+     1303534
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_036.wav",
+     1304218
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_038.wav",
+     915352
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_040.wav",
+     642772
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_042.wav",
+     571294
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn1_rr1_044.wav",
+     377608
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_000.wav",
+     4500238
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_002.wav",
+     6074254
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_004.wav",
+     5625058
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_006.wav",
+     4936726
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_008.wav",
+     6862312
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_010.wav",
+     7572904
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_012.wav",
+     6306106
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_014.wav",
+     6180628
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_016.wav",
+     4643212
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_018.wav",
+     5748202
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_020.wav",
+     4346848
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_022.wav",
+     4476550
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_024.wav",
+     3204940
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_026.wav",
+     2656870
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_028.wav",
+     3008866
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_030.wav",
+     3144364
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_032.wav",
+     2888572
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_034.wav",
+     2605408
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_036.wav",
+     2254930
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_038.wav",
+     1425370
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_040.wav",
+     667948
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_042.wav",
+     633034
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn2_rr1_044.wav",
+     581164
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_000.wav",
+     6918652
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_002.wav",
+     6462502
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_004.wav",
+     6156106
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_006.wav",
+     6210712
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_008.wav",
+     7063150
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_010.wav",
+     6946702
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_012.wav",
+     6153220
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_014.wav",
+     5030746
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_016.wav",
+     5759260
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_018.wav",
+     5608348
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_020.wav",
+     5212972
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_022.wav",
+     4898926
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_024.wav",
+     4721116
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_026.wav",
+     3849658
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_028.wav",
+     2854090
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_030.wav",
+     3738850
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_032.wav",
+     3372646
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_034.wav",
+     2808244
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_036.wav",
+     1487410
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_038.wav",
+     927712
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_040.wav",
+     725854
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_042.wav",
+     472108
+    ],
+    [
+     "Keys/Upright Piano/Player_dyn3_rr1_044.wav",
+     615094
+    ]
+   ],
+   "bytes": 253644252,
+   "low_key": 21,
+   "high_key": 108
+  },
+  "vsco_organ": {
+   "files": [
+    [
+     "OrganLoud.sfz",
+     2352
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_01.wav",
+     2230702
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_04.wav",
+     2206402
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_07.wav",
+     2234062
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_10.wav",
+     2207738
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_13.wav",
+     2169390
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_16.wav",
+     2190914
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_19.wav",
+     2197326
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_22.wav",
+     2164554
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_25.wav",
+     2180642
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_28.wav",
+     2159210
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_31.wav",
+     2167714
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_34.wav",
+     2188610
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_37.wav",
+     2187714
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_40.wav",
+     2138830
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_43.wav",
+     2119798
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_46.wav",
+     2129178
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_49.wav",
+     2135622
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_52.wav",
+     2117706
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_55.wav",
+     2121458
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_58.wav",
+     2143830
+    ],
+    [
+     "Keys/Organ/Loud/Rode_Man3Open_61.wav",
+     2099290
+    ]
+   ],
+   "bytes": 45493042,
+   "low_key": 36,
+   "high_key": 96
+  },
+  "vsco_timpani": {
+   "files": [
+    [
+     "Timpani.sfz",
+     3415
+    ],
+    [
+     "Percussion/Timpani/Timpani1_Hit_v1_rr1_Sum.wav",
+     559976
+    ],
+    [
+     "Percussion/Timpani/Timpani2_Hit_v1_rr1_Sum.wav",
+     1150296
+    ],
+    [
+     "Percussion/Timpani/Timpani3_Hit_v1_rr1_Sum.wav",
+     929172
+    ],
+    [
+     "Percussion/Timpani/Timpani4_Hit_v1_rr1_Sum.wav",
+     1183312
+    ],
+    [
+     "Percussion/Timpani/Timpani5_Hit_v1_rr1_Sum.wav",
+     327568
+    ],
+    [
+     "Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav",
+     1602676
+    ],
+    [
+     "Percussion/Timpani/Timpani2_Hit_v3_rr1_Sum.wav",
+     1895164
+    ],
+    [
+     "Percussion/Timpani/Timpani3_Hit_v3_rr1_Sum.wav",
+     1608252
+    ],
+    [
+     "Percussion/Timpani/Timpani4_Hit_v3_rr1_Sum.wav",
+     1012976
+    ],
+    [
+     "Percussion/Timpani/Timpani5_Hit_v3_rr1_Sum.wav",
+     1036528
+    ],
+    [
+     "Percussion/Timpani/Timpani2_Hit_v4_rr1_Sum.wav",
+     1638140
+    ],
+    [
+     "Percussion/Timpani/Timpani3_Hit_v4_rr1_Sum.wav",
+     1813928
+    ],
+    [
+     "Percussion/Timpani/Timpani4_Hit_v4_rr1_Sum.wav",
+     1599356
+    ],
+    [
+     "Percussion/Timpani/Timpani5_Hit_v4_rr1_Sum.wav",
+     1213880
+    ],
+    [
+     "Percussion/Timpani/Timpani1_Hit_v1_rr2_Sum.wav",
+     542456
+    ],
+    [
+     "Percussion/Timpani/Timpani2_Hit_v1_rr2_Sum.wav",
+     1325164
+    ],
+    [
+     "Percussion/Timpani/Timpani3_Hit_v1_rr2_Sum.wav",
+     1434376
+    ],
+    [
+     "Percussion/Timpani/Timpani4_Hit_v1_rr2_Sum.wav",
+     751128
+    ],
+    [
+     "Percussion/Timpani/Timpani5_Hit_v1_rr2_Sum.wav",
+     262192
+    ],
+    [
+     "Percussion/Timpani/Timpani1_Hit_v3_rr2_Sum.wav",
+     2026620
+    ],
+    [
+     "Percussion/Timpani/Timpani2_Hit_v3_rr2_Sum.wav",
+     1816436
+    ],
+    [
+     "Percussion/Timpani/Timpani3_Hit_v3_rr2_Sum.wav",
+     1474164
+    ],
+    [
+     "Percussion/Timpani/Timpani4_Hit_v3_rr2_Sum.wav",
+     1278328
+    ],
+    [
+     "Percussion/Timpani/Timpani5_Hit_v3_rr2_Sum.wav",
+     986304
+    ],
+    [
+     "Percussion/Timpani/Timpani2_Hit_v4_rr2_Sum.wav",
+     1805072
+    ],
+    [
+     "Percussion/Timpani/Timpani3_Hit_v4_rr2_Sum.wav",
+     1844480
+    ],
+    [
+     "Percussion/Timpani/Timpani4_Hit_v4_rr2_Sum.wav",
+     1765536
+    ],
+    [
+     "Percussion/Timpani/Timpani5_Hit_v4_rr2_Sum.wav",
+     1141072
+    ]
+   ],
+   "bytes": 36027967,
+   "low_key": 36,
+   "high_key": 60
+  },
+  "vsco_glockenspiel": {
+   "files": [
+    [
+     "Glockenspiel.sfz",
+     790
+    ],
+    [
+     "Percussion/Glock/glock_medium_C5.wav",
+     1271310
+    ],
+    [
+     "Percussion/Glock/glock_medium_C6.wav",
+     1271310
+    ],
+    [
+     "Percussion/Glock/glock_medium_C7.wav",
+     492418
+    ],
+    [
+     "Percussion/Glock/glock_medium_G4.wav",
+     1271310
+    ],
+    [
+     "Percussion/Glock/glock_medium_G5.wav",
+     1226714
+    ],
+    [
+     "Percussion/Glock/glock_medium_G6.wav",
+     843122
+    ]
+   ],
+   "bytes": 6376974,
+   "low_key": 67,
+   "high_key": 96
+  },
+  "vsco_xylophone": {
+   "files": [
+    [
+     "Xylophone.sfz",
+     1065
+    ],
+    [
+     "Percussion/Xylo/Xylo_Medium_C4_ff_01_far.wav",
+     897126
+    ],
+    [
+     "Percussion/Xylo/Xylo_Medium_C5_ff_01_far.wav",
+     504372
+    ],
+    [
+     "Percussion/Xylo/Xylo_Medium_C6_ff_01_far.wav",
+     393930
+    ],
+    [
+     "Percussion/Xylo/Xylo_Medium_C7_ff_01_far.wav",
+     306732
+    ],
+    [
+     "Percussion/Xylo/Xylo_Medium_G3_ff_01_far.wav",
+     963174
+    ],
+    [
+     "Percussion/Xylo/Xylo_Medium_G4_ff_01_far.wav",
+     669186
+    ],
+    [
+     "Percussion/Xylo/Xylo_Medium_G5_ff_01_far.wav",
+     432828
+    ],
+    [
+     "Percussion/Xylo/Xylo_Medium_G6_ff_01_far.wav",
+     371682
+    ]
+   ],
+   "bytes": 4540095,
+   "low_key": 55,
+   "high_key": 96
+  },
+  "vsco_marimba": {
+   "files": [
+    [
+     "Marimba.sfz",
+     1370
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_B2_loud_01.wav",
+     1585778
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav",
+     694454
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_C2_loud_01.wav",
+     2236004
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+     1016564
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_C6_loud_01.wav",
+     472142
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav",
+     972392
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav",
+     1589876
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav",
+     551306
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav",
+     1855448
+    ],
+    [
+     "Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+     800102
+    ]
+   ],
+   "bytes": 11775436,
+   "low_key": 41,
+   "high_key": 96
+  },
+  "vsco_tubular_bells": {
+   "files": [
+    [
+     "TubularBells.sfz",
+     621
+    ],
+    [
+     "Percussion/TB_hit_F5_v3_rr1.wav",
+     2336976
+    ],
+    [
+     "Percussion/TB_hit_C4_v4_rr1.wav",
+     3377124
+    ],
+    [
+     "Percussion/TB_hit_C5_v4_rr1.wav",
+     7439660
+    ],
+    [
+     "Percussion/TB_hit_G4_v4_rr1.wav",
+     2873324
+    ]
+   ],
+   "bytes": 16027705,
+   "low_key": 60,
+   "high_key": 79
+  }
+ }
+}

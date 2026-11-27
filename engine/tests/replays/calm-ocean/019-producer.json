@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "fix",
+    "section": "B",
+    "message": "Soften the piano in bars 5-8 as the Critic asks; keep the notes and the shape, let the strings lead the peak.",
+    "reason": "One clear issue from the Critic."
+  }
+}

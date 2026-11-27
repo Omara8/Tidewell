@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "concept",
+    "section": null,
+    "message": "The listener wants hand drums driving a calm track: congas, bongos and shaker in a warm, jazzy groove. No synthesised textures (no waves, rain or vinyl). Keep it relaxed enough for background listening.",
+    "reason": "Nothing exists yet; the track needs an identity first."
+  }
+}

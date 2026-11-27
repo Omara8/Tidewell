@@ -1,0 +1,17 @@
+{
+  "agent": "critic",
+  "reply": {
+    "section": "B",
+    "verdict": "revise",
+    "issues": [
+      {
+        "id": 1,
+        "part": "cello",
+        "bars": "1-8",
+        "problem": "The cello's low line (C3, B2, A2, D3) sits right on top of the bass roots an octave above them, so the low end gets thick and muddy under the piano melody.",
+        "suggestion": "Move the cello line up to chord thirds and fifths around E3-F#3 so it fills the middle instead of doubling the bass."
+      }
+    ],
+    "summary": "One issue: the cello's low line doubles the bass in bars 1-8 and muddies the low end."
+  }
+}

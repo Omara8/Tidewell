@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "Outro",
+    "message": "Check it winds down naturally and ends resolved.",
+    "reason": "Outro needs review."
+  }
+}

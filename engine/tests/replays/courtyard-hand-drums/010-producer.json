@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "A",
+    "message": "The groove. Main conga pattern with a bongo fill every fourth bar. Kalimba states the theme and develops it; keep space between phrases.",
+    "reason": "Next unique section."
+  }
+}

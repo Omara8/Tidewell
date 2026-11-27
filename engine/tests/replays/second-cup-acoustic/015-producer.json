@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "B",
+    "message": "Piano carries the melody for the first 8 bars over C-G/B-Am7-D while the cello holds a low line under it; then the cello takes the melody and the piano answers softly. Add a very light shaker.",
+    "reason": "Next unique section."
+  }
+}

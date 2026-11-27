@@ -1,0 +1,14 @@
+{
+  "agent": "arranger",
+  "reply": {
+    "section": "B",
+    "parts": {
+      "waves": "swell 0 13 58\nswell 10 13 64\nswell 20 13 60\nswell 30 13 66\nswell 40 12 56",
+      "pad": "D3 0 8.5 54\nG3 0 8.5 54\nB3 0 8.5 54\nF#4 0 8.5 54\nE3 8 8.5 56\nA3 8 8.5 56\nC#4 8 8.5 56\nE4 8 8.5 56\nE3 16 8.5 56\nF#3 16 8.5 56\nA3 16 8.5 56\nC#4 16 8.5 56\nB2 24 8.5 58\nF#3 24 8.5 58\nA3 24 8.5 58\nD4 24 8.5 58\nD3 32 8.5 54\nG3 32 8.5 54\nB3 32 8.5 54\nF#4 32 8.5 54\nE3 40 8.5 50\nA3 40 8.5 50\nD4 40 8.5 50\nE4 40 8.5 50",
+      "piano": "B4 0 1 50\nD5 1 1 52\nF#5 2 4 58\nG2 0 7.5 38\nE5 8 1.5 54\nC#5 9.5 0.5 48\nA4 10 4 50\nA2 8 7.5 38\nC#5 16 1 56\nE5 17 1 60\nA5 18 3 72\nF#2 16 7.5 40\nF#5 24 1.5 70\nD5 25.5 0.5 60\nB4 26 4 64\nB2 24 7.5 42\nD5 32 1 52\nF#5 33 1 54\nB5 34 3 58\nG2 32 7.5 38\nA5 40 4 52\nE5 44 4 46\nA2 40 7.5 36",
+      "bass": "G1 0 8 58\nA1 8 8 58\nF#1 16 8 60\nB1 24 8 62\nG1 32 8 56\nA1 40 8 54",
+      "strings": "G3 0 8 42\nD4 0 8 40\nA3 8 8 48\nE4 8 8 46\nA3 16 8 56\nC#4 16 8 54\nB3 24 8 62\nF#4 24 8 60\nB3 32 8 52\nD4 32 8 50\nA3 40 8 44\nE4 40 8 42"
+    },
+    "summary": "Strings enter on Gmaj7 and swell to Bm7 in bars 7-8; piano answers in longer notes, peaking on A5, and the section settles on A sus4."
+  }
+}

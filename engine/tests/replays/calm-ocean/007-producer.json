@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "Intro",
+    "message": "Check that it opens gently and leads naturally into the theme.",
+    "reason": "Intro needs review."
+  }
+}

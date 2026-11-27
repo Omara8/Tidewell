@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "Outro",
+    "message": "Check it fades naturally and the ending feels resolved.",
+    "reason": "Outro needs review."
+  }
+}

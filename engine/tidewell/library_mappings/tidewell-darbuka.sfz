@@ -1,0 +1,35 @@
+// Written by Tidewell for samples from the Versilian Community Sample Library (CC0 1.0, https://github.com/sgossner/VCSL).
+// This mapping file is CC0 too.
+// 36 dum, 38 tak, 37 ka, 39 slap, 40 muted
+<control>
+default_path=
+
+<group> key=36 loop_mode=one_shot amp_veltrack=60
+<region> lovel=1 hivel=80 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl1_rr1.wav
+<region> lovel=1 hivel=80 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl1_rr2.wav
+<region> lovel=81 hivel=127 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl2_rr1.wav
+<region> lovel=81 hivel=127 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl2_rr2.wav
+
+<group> key=38 loop_mode=one_shot amp_veltrack=60
+<region> lovel=1 hivel=80 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl1_rr1.wav
+<region> lovel=1 hivel=80 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl1_rr2.wav
+<region> lovel=81 hivel=127 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl2_rr1.wav
+<region> lovel=81 hivel=127 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl2_rr2.wav
+
+<group> key=37 loop_mode=one_shot amp_veltrack=60
+<region> lovel=1 hivel=80 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_5_hit_vl1_rr1.wav
+<region> lovel=1 hivel=80 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_5_hit_vl1_rr2.wav
+<region> lovel=81 hivel=127 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_5_hit_vl2_rr1.wav
+<region> lovel=81 hivel=127 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_5_hit_vl2_rr2.wav
+
+<group> key=39 loop_mode=one_shot amp_veltrack=60
+<region> lovel=1 hivel=80 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl1_rr1.wav
+<region> lovel=1 hivel=80 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl1_rr2.wav
+<region> lovel=81 hivel=127 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl2_rr1.wav
+<region> lovel=81 hivel=127 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl2_rr2.wav
+
+<group> key=40 loop_mode=one_shot amp_veltrack=60
+<region> lovel=1 hivel=80 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl1_rr1.wav
+<region> lovel=1 hivel=80 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl1_rr2.wav
+<region> lovel=81 hivel=127 lorand=0 hirand=0.5 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl2_rr1.wav
+<region> lovel=81 hivel=127 lorand=0.5 hirand=1 sample=Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl2_rr2.wav

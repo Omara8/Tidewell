@@ -1,0 +1,17 @@
+{
+  "agent": "critic",
+  "reply": {
+    "section": "B",
+    "verdict": "revise",
+    "issues": [
+      {
+        "id": 1,
+        "part": "piano",
+        "bars": "5-8",
+        "problem": "The piano peak (A5 at velocity 72, then F#5 at 70) jumps out above everything at the same moment the strings peak; for a calm ocean track it pokes out of the background.",
+        "suggestion": "Bring bars 5-8 down to velocity 56-62, lengthen A5 so it sings instead of strikes, and let the strings carry the peak."
+      }
+    ],
+    "summary": "One issue: the piano peak in bars 5-8 is too loud on top of the strings' swell."
+  }
+}

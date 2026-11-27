@@ -1,0 +1,6009 @@
+{
+ "library": "naked_drums",
+ "commit": "407732a548606ac715ad8f3fbac63d9f4df77c0d",
+ "instruments": {
+  "naked_drums": {
+   "files": [
+    [
+     "Wilkinson Audio/Naked Drums/User/Naked Drums GM.sfz",
+     1450
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/User/Naked Drums GM keymap.txt",
+     955
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/macro.txt",
+     12782
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/control/str_oh.txt",
+     1300
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/control/hh_ped.txt",
+     28
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/global.txt",
+     194
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Kick_In.txt",
+     191
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/kick_in.txt",
+     233
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/TEQT.txt",
+     1316
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/region/v5.txt",
+     6778
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Kick_Sub.txt",
+     192
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/kick_sub.txt",
+     235
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/FHW3.txt",
+     1316
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Snare_Tops.txt",
+     390
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/snare_top1.txt",
+     636
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/94P3.txt",
+     281
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/region/v1.txt",
+     1478
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/NDOX.txt",
+     1316
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/1IJA.txt",
+     1316
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/snare_top2.txt",
+     637
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/8HC4.txt",
+     281
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/OSS0.txt",
+     1316
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/J658.txt",
+     1316
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Snare_Bot.txt",
+     191
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/snare_bot.txt",
+     634
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/T8E0.txt",
+     281
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/1J07.txt",
+     1316
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/PDJ1.txt",
+     1316
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Tom1.txt",
+     195
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom1_di.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/NU9V.txt",
+     750
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/region/v3.txt",
+     3778
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Tom2.txt",
+     195
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom2_di.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/NHRO.txt",
+     750
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Tom3.txt",
+     195
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom3_di.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/ZNU9.txt",
+     750
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Tom4.txt",
+     195
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom4_di.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/DJ8O.txt",
+     750
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Tom5.txt",
+     195
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom5_di.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/KH0Z.txt",
+     750
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Hats.txt",
+     187
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/hats_di.txt",
+     3216
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/sw_set.txt",
+     52
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/off_all.txt",
+     295
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/3DLM.txt",
+     275
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/sw_non.txt",
+     41
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/2LZ3.txt",
+     749
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/7G28.txt",
+     749
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/on_hlf.txt",
+     73
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/W526.txt",
+     749
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/CP1T.txt",
+     749
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/sw_var.txt",
+     41
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/DI_Ride.txt",
+     187
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/ride_di.txt",
+     634
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/ZAHP.txt",
+     750
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/A5YV.txt",
+     276
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/off_rd.txt",
+     217
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/choke.txt",
+     64
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/rt_polyaft.txt",
+     104
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Kick.txt",
+     92
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/kick_oh.txt",
+     227
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/H05H.txt",
+     1314
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Snare.txt",
+     93
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/snare_oh.txt",
+     627
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/GMS9.txt",
+     277
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/UD4F.txt",
+     1312
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/6TJD.txt",
+     1312
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Tom1.txt",
+     92
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom1_oh.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/K58E.txt",
+     746
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Tom2.txt",
+     92
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom2_oh.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/C75T.txt",
+     746
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Tom3.txt",
+     92
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom3_oh.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/9AG1.txt",
+     746
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Tom4.txt",
+     92
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom4_oh.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/MKLJ.txt",
+     746
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Tom5.txt",
+     92
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/tom5_oh.txt",
+     242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/38X2.txt",
+     746
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Hats.txt",
+     92
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/hats_oh.txt",
+     3217
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/TCLW.txt",
+     271
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/KK98.txt",
+     745
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/CWG6.txt",
+     745
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/6LWM.txt",
+     745
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/UFYV.txt",
+     745
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Ride.txt",
+     92
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/ride_oh.txt",
+     634
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/KXMA.txt",
+     745
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/DJ89.txt",
+     271
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Crash1.txt",
+     94
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/crash1_oh.txt",
+     1215
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/H2DR.txt",
+     745
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/Y9XF.txt",
+     271
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/15SA.txt",
+     271
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/rt_key.txt",
+     56
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/off_crs1.txt",
+     155
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Crash2.txt",
+     94
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/crash2_oh.txt",
+     1156
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/6447.txt",
+     745
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/M8OD.txt",
+     271
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/YVO4.txt",
+     271
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/off_crs2.txt",
+     155
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_Splash1.txt",
+     95
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/splash1_oh.txt",
+     307
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/8T96.txt",
+     549
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/region/v2.txt",
+     2643
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/off_spl1.txt",
+     151
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/stereo/OH_China1.txt",
+     94
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/group/china1_oh.txt",
+     307
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/file/KI3W.txt",
+     745
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Data/setting/off_chn1.txt",
+     151
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_one-TEQT.flac",
+     105085
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_one-II9X.flac",
+     101849
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_one-NLNF.flac",
+     105149
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_one-HLYB.flac",
+     129018
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_one-V4WI.flac",
+     146112
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_two-K29K.flac",
+     105334
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_two-N3VW.flac",
+     103145
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_two-VYTH.flac",
+     104952
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_two-G626.flac",
+     124155
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_two-LN2C.flac",
+     146839
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_three-S3I0.flac",
+     104481
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_three-VFGS.flac",
+     102582
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_three-JE4P.flac",
+     105097
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_three-04C0.flac",
+     125547
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_three-FHVM.flac",
+     146619
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_four-7HL2.flac",
+     105115
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_four-CGP2.flac",
+     103110
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_four-WTDR.flac",
+     106473
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_four-H8IO.flac",
+     123507
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_four-4DHW.flac",
+     149181
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_five-HV1M.flac",
+     105519
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_five-9VES.flac",
+     102221
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_five-D9B5.flac",
+     105026
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_five-CUEH.flac",
+     124294
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_five-VUUG.flac",
+     146749
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_six-KYW0.flac",
+     105790
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_six-59HA.flac",
+     102431
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_six-9YV2.flac",
+     106601
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_six-1IVJ.flac",
+     122646
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_six-V6CH.flac",
+     147277
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_seven-BI09.flac",
+     106367
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_seven-HO8N.flac",
+     102046
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_seven-I6YU.flac",
+     105468
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_seven-EAUF.flac",
+     124269
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_seven-J7N4.flac",
+     145835
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_eight-YF30.flac",
+     104796
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_eight-HP0W.flac",
+     102371
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_eight-TAI8.flac",
+     105330
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_eight-1JRA.flac",
+     124144
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_eight-38CS.flac",
+     144374
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_nine-T9QM.flac",
+     104719
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_nine-W6F4.flac",
+     102862
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_nine-7OII.flac",
+     106196
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_nine-XN28.flac",
+     123908
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_nine-TPNU.flac",
+     144378
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_ten-A3CL.flac",
+     104829
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_ten-4YGJ.flac",
+     107625
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_ten-OPMQ.flac",
+     105592
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_ten-S32F.flac",
+     123679
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_ten-5FY6.flac",
+     145387
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_one-FHW3.flac",
+     84126
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_one-PHDM.flac",
+     81556
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_one-IULU.flac",
+     82858
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_one-IJQP.flac",
+     99093
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_one-6FQE.flac",
+     115014
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_two-MYGT.flac",
+     83835
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_two-9O0E.flac",
+     82127
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_two-F9P6.flac",
+     84384
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_two-GQSQ.flac",
+     95624
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_two-R6DM.flac",
+     115779
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_three-WRM1.flac",
+     83876
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_three-R209.flac",
+     81805
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_three-92MD.flac",
+     83803
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_three-4TTQ.flac",
+     96506
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_three-QOO4.flac",
+     116129
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_four-OQJY.flac",
+     83054
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_four-0TV9.flac",
+     82032
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_four-Z8SX.flac",
+     82838
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_four-KQZI.flac",
+     95134
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_four-YQU3.flac",
+     115821
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_five-3BOU.flac",
+     83870
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_five-6NCK.flac",
+     81469
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_five-3O8F.flac",
+     84119
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_five-U17O.flac",
+     96963
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_five-A8SL.flac",
+     116543
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_six-MNKN.flac",
+     84111
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_six-V0XN.flac",
+     81525
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_six-0R4A.flac",
+     83097
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_six-VGOG.flac",
+     94661
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_six-TMK8.flac",
+     115175
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_seven-KO6C.flac",
+     84360
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_seven-LC6C.flac",
+     81148
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_seven-RY3Q.flac",
+     84815
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_seven-YSLO.flac",
+     97911
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_seven-RNK2.flac",
+     116036
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_eight-MABA.flac",
+     83695
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_eight-7O0Z.flac",
+     81834
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_eight-UXSH.flac",
+     85343
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_eight-RF7O.flac",
+     97286
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_eight-ZDNR.flac",
+     115364
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_nine-NRI2.flac",
+     83359
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_nine-80US.flac",
+     81832
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_nine-BI8O.flac",
+     84337
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_nine-KI72.flac",
+     96868
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_nine-ZHS7.flac",
+     115234
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_ten-Q9F0.flac",
+     83285
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_ten-QPFH.flac",
+     82329
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_ten-5TG5.flac",
+     84988
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_ten-2JIH.flac",
+     96704
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_ten-HTGY.flac",
+     115042
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_one-94P3.flac",
+     103551
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_two-UWYS.flac",
+     104782
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_three-KG4R.flac",
+     103657
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_four-HI4P.flac",
+     105057
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_five-NPUQ.flac",
+     103442
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_six-ZCZX.flac",
+     103876
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_seven-HWKJ.flac",
+     103576
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_eight-7RRP.flac",
+     103564
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_nine-A47M.flac",
+     103579
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopOne_Black_D2_50_ten-6Z56.flac",
+     102860
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_one-NDOX.flac",
+     113962
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_one-9XTQ.flac",
+     136050
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_one-D1ZY.flac",
+     136973
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_one-J3ZS.flac",
+     172301
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_one-TPAQ.flac",
+     169229
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_two-QJ6N.flac",
+     112749
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_two-40CU.flac",
+     137152
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_two-C48O.flac",
+     135936
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_two-R0CX.flac",
+     171264
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_two-JA3U.flac",
+     169326
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_three-I6YE.flac",
+     112754
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_three-K3EQ.flac",
+     136995
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_three-THBB.flac",
+     135702
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_three-FB3P.flac",
+     170904
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_three-WJFF.flac",
+     170044
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_four-PIVO.flac",
+     112630
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_four-O1L3.flac",
+     136947
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_four-DAKO.flac",
+     135622
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_four-K90I.flac",
+     170796
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_four-QKDS.flac",
+     170536
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_five-X1KR.flac",
+     112708
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_five-2TRE.flac",
+     136065
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_five-X41L.flac",
+     136733
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_five-770R.flac",
+     170238
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_five-OZMT.flac",
+     170464
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_six-IHGQ.flac",
+     112686
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_six-Z2ZN.flac",
+     137021
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_six-H8QR.flac",
+     136379
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_six-XFV2.flac",
+     170256
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_six-AT4M.flac",
+     169708
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_seven-8ECE.flac",
+     112924
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_seven-WD9Q.flac",
+     137889
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_seven-NZAU.flac",
+     136083
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_seven-UCOR.flac",
+     171094
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_seven-TN1G.flac",
+     169869
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_eight-3P4Q.flac",
+     112692
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_eight-82VN.flac",
+     136608
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_eight-G303.flac",
+     136382
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_eight-OUM2.flac",
+     172843
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_eight-QA94.flac",
+     170182
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_nine-L67J.flac",
+     112668
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_nine-K0H8.flac",
+     137044
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_nine-U2SS.flac",
+     136239
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_nine-TBCS.flac",
+     171778
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_nine-1D7H.flac",
+     170446
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_ten-XGQ1.flac",
+     112737
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_ten-Z8CU.flac",
+     136673
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_ten-QNJE.flac",
+     135585
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_ten-ZNFC.flac",
+     171025
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_ten-3PPA.flac",
+     170408
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_one-1IJA.flac",
+     98156
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_one-F0M6.flac",
+     116082
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_one-V6JZ.flac",
+     117246
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_one-YBO6.flac",
+     131926
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_one-19ON.flac",
+     119330
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_two-YMMS.flac",
+     96724
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_two-R6BP.flac",
+     112603
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_two-HV8G.flac",
+     116933
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_two-82QJ.flac",
+     132000
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_two-W165.flac",
+     121537
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_three-OT5B.flac",
+     97854
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_three-DZP6.flac",
+     113545
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_three-5XQ4.flac",
+     117511
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_three-U3LD.flac",
+     130911
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_three-OLXW.flac",
+     119746
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_four-20NQ.flac",
+     96549
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_four-9NGO.flac",
+     114103
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_four-YNUG.flac",
+     115819
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_four-QFSM.flac",
+     130136
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_four-TFZN.flac",
+     123355
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_five-O0Y2.flac",
+     96753
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_five-S5AD.flac",
+     116383
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_five-QBVC.flac",
+     116344
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_five-ADZX.flac",
+     129172
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_five-O5ND.flac",
+     119958
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_six-XXY9.flac",
+     96300
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_six-23AY.flac",
+     114183
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_six-ZE2R.flac",
+     116621
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_six-BTHN.flac",
+     128541
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_six-XAAJ.flac",
+     117327
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_seven-WWJI.flac",
+     97341
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_seven-32IJ.flac",
+     113852
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_seven-UBRL.flac",
+     117458
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_seven-EWAF.flac",
+     128969
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_seven-TXSQ.flac",
+     117838
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_eight-7GT9.flac",
+     96644
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_eight-8PNB.flac",
+     112554
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_eight-12P7.flac",
+     116787
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_eight-OUTG.flac",
+     129038
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_eight-MG62.flac",
+     120887
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_nine-O864.flac",
+     96982
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_nine-ISEY.flac",
+     113516
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_nine-21O1.flac",
+     115669
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_nine-RYOI.flac",
+     129344
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_nine-S9BR.flac",
+     121181
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_10_ten-FCWC.flac",
+     97570
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_20_ten-7VHI.flac",
+     112743
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_30_ten-U6RA.flac",
+     117112
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_40_ten-AICZ.flac",
+     129855
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_Black_D2_50_ten-TB52.flac",
+     120522
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_one-8HC4.flac",
+     89846
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_two-QDRJ.flac",
+     90652
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_three-OQLR.flac",
+     90122
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_four-9HVT.flac",
+     90808
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_five-L89B.flac",
+     90273
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_six-WPR6.flac",
+     90343
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_seven-INK0.flac",
+     90260
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_eight-9B03.flac",
+     90270
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_nine-39XM.flac",
+     90489
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/TopTwo_Black_D2_50_ten-AAQM.flac",
+     89854
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_one-OSS0.flac",
+     100582
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_one-HB9E.flac",
+     116735
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_one-IS9S.flac",
+     122321
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_one-48P4.flac",
+     147954
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_one-VYUZ.flac",
+     145886
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_two-4J7J.flac",
+     98578
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_two-QFXY.flac",
+     118641
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_two-D3FT.flac",
+     120388
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_two-6N0Y.flac",
+     145973
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_two-UL5O.flac",
+     146509
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_three-C4UD.flac",
+     97989
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_three-OKIN.flac",
+     118632
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_three-WOM0.flac",
+     119921
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_three-05IT.flac",
+     145693
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_three-YYOL.flac",
+     146990
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_four-0ZCJ.flac",
+     98196
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_four-3TVI.flac",
+     118270
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_four-FHH9.flac",
+     119899
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_four-CSP9.flac",
+     144892
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_four-78T0.flac",
+     147533
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_five-SP02.flac",
+     98449
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_five-ZS1B.flac",
+     117026
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_five-H917.flac",
+     121696
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_five-MFZH.flac",
+     143957
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_five-PDYA.flac",
+     147956
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_six-97GY.flac",
+     98247
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_six-V40C.flac",
+     118723
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_six-36WY.flac",
+     121148
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_six-YP4R.flac",
+     144236
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_six-BQUG.flac",
+     146349
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_seven-UAKH.flac",
+     98028
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_seven-3NWC.flac",
+     119490
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_seven-HZXW.flac",
+     120787
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_seven-U86M.flac",
+     145807
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_seven-D9ZO.flac",
+     146043
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_eight-VMZ3.flac",
+     98365
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_eight-CA5J.flac",
+     117350
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_eight-BM8R.flac",
+     120524
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_eight-GAIW.flac",
+     148044
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_eight-S28F.flac",
+     146868
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_nine-U2FJ.flac",
+     97556
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_nine-TQZ8.flac",
+     118376
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_nine-8VI6.flac",
+     120989
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_nine-JL10.flac",
+     147135
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_nine-5EQO.flac",
+     146681
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_ten-G1PE.flac",
+     97603
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_ten-RUUH.flac",
+     117707
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_ten-XMTE.flac",
+     119812
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_ten-3Q9T.flac",
+     145595
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_ten-PXHX.flac",
+     147237
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_one-J658.flac",
+     97614
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_one-BJ9L.flac",
+     115009
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_one-Q8NF.flac",
+     116515
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_one-4VQU.flac",
+     131733
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_one-K0QA.flac",
+     118499
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_two-TD8K.flac",
+     95209
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_two-XRHQ.flac",
+     110911
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_two-K2KR.flac",
+     116737
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_two-ZZMW.flac",
+     132287
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_two-3T8D.flac",
+     120863
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_three-6X76.flac",
+     96843
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_three-4BN0.flac",
+     111870
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_three-ECG0.flac",
+     117118
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_three-14H9.flac",
+     129923
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_three-BTQK.flac",
+     119453
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_four-28O6.flac",
+     94868
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_four-RUXN.flac",
+     112910
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_four-CKT9.flac",
+     115593
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_four-W3WX.flac",
+     130008
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_four-I1NV.flac",
+     121179
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_five-08K4.flac",
+     95539
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_five-ZELQ.flac",
+     115214
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_five-R6U1.flac",
+     115392
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_five-2ECQ.flac",
+     128724
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_five-1WV4.flac",
+     119615
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_six-RWRI.flac",
+     94783
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_six-EB6M.flac",
+     112930
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_six-8Z8M.flac",
+     116486
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_six-3WDH.flac",
+     127576
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_six-LH8D.flac",
+     117339
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_seven-F8VK.flac",
+     96158
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_seven-A4P2.flac",
+     112726
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_seven-HUUW.flac",
+     117144
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_seven-UULT.flac",
+     128841
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_seven-EV5N.flac",
+     117673
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_eight-1I9P.flac",
+     95106
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_eight-YA6R.flac",
+     110894
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_eight-QHRS.flac",
+     116699
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_eight-QZ1J.flac",
+     128598
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_eight-H7M3.flac",
+     120425
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_nine-KB1S.flac",
+     95246
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_nine-Y3TS.flac",
+     111977
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_nine-TDH5.flac",
+     115240
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_nine-L3OW.flac",
+     130268
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_nine-0OLJ.flac",
+     121129
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_10_ten-N1YS.flac",
+     96241
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_20_ten-2A43.flac",
+     110684
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_30_ten-CVQA.flac",
+     116882
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_40_ten-3UZN.flac",
+     129886
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopTwo_Black_D2_50_ten-G1XM.flac",
+     119136
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_one-T8E0.flac",
+     89050
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_two-SDF7.flac",
+     89534
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_three-FS2F.flac",
+     89096
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_four-Z1WM.flac",
+     89427
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_five-81XV.flac",
+     89811
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_six-8MFA.flac",
+     89654
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_seven-8OI7.flac",
+     89280
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_eight-899J.flac",
+     89509
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_nine-IUIZ.flac",
+     90194
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/Bottom_Black_D2_50_ten-1E8E.flac",
+     89507
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_one-1J07.flac",
+     102488
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_one-9PUL.flac",
+     118947
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_one-BZ42.flac",
+     129686
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_one-T3PW.flac",
+     154309
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_one-S0K8.flac",
+     155540
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_two-TD31.flac",
+     101038
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_two-O1FN.flac",
+     122163
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_two-Z8QN.flac",
+     127244
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_two-29CD.flac",
+     153112
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_two-KPMM.flac",
+     155618
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_three-A4MX.flac",
+     100355
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_three-Y0KW.flac",
+     121879
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_three-JMSZ.flac",
+     127469
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_three-YU0Z.flac",
+     152040
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_three-NGXV.flac",
+     153726
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_four-MFUD.flac",
+     100629
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_four-FGQC.flac",
+     121459
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_four-MJRC.flac",
+     126475
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_four-X0YF.flac",
+     150770
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_four-WNWF.flac",
+     155732
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_five-CS56.flac",
+     101026
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_five-6E8K.flac",
+     120295
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_five-NC0O.flac",
+     130142
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_five-MTNN.flac",
+     149574
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_five-9UTU.flac",
+     155930
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_six-XGAC.flac",
+     100646
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_six-EAYO.flac",
+     121524
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_six-9MTP.flac",
+     128918
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_six-5K5B.flac",
+     150427
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_six-EUY4.flac",
+     152246
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_seven-J838.flac",
+     100241
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_seven-SLE0.flac",
+     122881
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_seven-MGVE.flac",
+     127874
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_seven-J2A8.flac",
+     151003
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_seven-LVY1.flac",
+     151796
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_eight-A9D5.flac",
+     100749
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_eight-ROI9.flac",
+     120083
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_eight-I9ID.flac",
+     127401
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_eight-V774.flac",
+     154731
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_eight-BEAY.flac",
+     156223
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_nine-24TW.flac",
+     99636
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_nine-W3W0.flac",
+     121735
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_nine-COIM.flac",
+     128405
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_nine-VBPZ.flac",
+     154360
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_nine-FS7D.flac",
+     152924
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_ten-0DGQ.flac",
+     99375
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_ten-TTMR.flac",
+     121480
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_ten-ABMS.flac",
+     127200
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_ten-ABAB.flac",
+     151888
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_ten-11E1.flac",
+     154310
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_one-PDJ1.flac",
+     98858
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_one-25DJ.flac",
+     118734
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_one-3EYD.flac",
+     124840
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_one-2SF4.flac",
+     140237
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_one-8BQQ.flac",
+     126469
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_two-EZM0.flac",
+     96982
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_two-DW04.flac",
+     113816
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_two-KUGY.flac",
+     125725
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_two-AX08.flac",
+     139724
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_two-3MI9.flac",
+     129835
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_three-Y2Z1.flac",
+     98424
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_three-H84B.flac",
+     116531
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_three-AJ3P.flac",
+     125855
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_three-4SQU.flac",
+     138614
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_three-PC2M.flac",
+     126963
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_four-QX0C.flac",
+     96391
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_four-ATZZ.flac",
+     117789
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_four-Q3CM.flac",
+     123813
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_four-G947.flac",
+     137889
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_four-VXP5.flac",
+     128624
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_five-820E.flac",
+     97236
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_five-1GMN.flac",
+     121227
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_five-IIIF.flac",
+     124083
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_five-YW6A.flac",
+     135633
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_five-F5V9.flac",
+     126490
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_six-ZDRD.flac",
+     96562
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_six-9JBK.flac",
+     115770
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_six-0Q1A.flac",
+     124799
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_six-TIDH.flac",
+     134172
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_six-BTHQ.flac",
+     124865
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_seven-ZSRG.flac",
+     98068
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_seven-X1VR.flac",
+     115454
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_seven-A892.flac",
+     125496
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_seven-5WGI.flac",
+     137623
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_seven-XJWB.flac",
+     123975
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_eight-AUBR.flac",
+     97540
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_eight-LDO7.flac",
+     115099
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_eight-GGUL.flac",
+     126311
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_eight-1VWG.flac",
+     135656
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_eight-DY7E.flac",
+     127375
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_nine-4BFH.flac",
+     97495
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_nine-8OTC.flac",
+     115391
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_nine-JGEV.flac",
+     123532
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_nine-NGV0.flac",
+     139602
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_nine-MJ5R.flac",
+     130444
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_10_ten-Q8K2.flac",
+     98350
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_20_ten-MV9I.flac",
+     114143
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_30_ten-R3TG.flac",
+     124898
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_40_ten-3KLE.flac",
+     138630
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-Bottom_Black_D2_50_ten-CX0K.flac",
+     126577
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_one-NU9V.flac",
+     96717
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_one-SPLR.flac",
+     96570
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_one-XPRP.flac",
+     104207
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_two-9BTS.flac",
+     94807
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_two-IHZS.flac",
+     95185
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_two-NJUD.flac",
+     103096
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_three-7KMZ.flac",
+     95921
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_three-5J0Z.flac",
+     96224
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_three-HB75.flac",
+     104775
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_four-3TZV.flac",
+     95781
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_four-I15A.flac",
+     95779
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_four-UIXW.flac",
+     102884
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_five-NGK0.flac",
+     95186
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_five-PXKR.flac",
+     95686
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_five-X8M6.flac",
+     103045
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_six-ODEG.flac",
+     94815
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_six-K1MT.flac",
+     95911
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_six-CZRP.flac",
+     104429
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_seven-5R18.flac",
+     95183
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_seven-0GH3.flac",
+     96244
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_seven-9XX5.flac",
+     104854
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_eight-NGHA.flac",
+     94997
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_eight-LWEE.flac",
+     95684
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_eight-NNGJ.flac",
+     104369
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_nine-E0FX.flac",
+     95455
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_nine-2ON2.flac",
+     95944
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_nine-709K.flac",
+     103646
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_ten-ZFVJ.flac",
+     95833
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_ten-A66G.flac",
+     94547
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_ten-HOOB.flac",
+     104377
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_one-NHRO.flac",
+     109187
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_one-P2LC.flac",
+     114419
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_one-LMST.flac",
+     123205
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_two-S2EZ.flac",
+     109174
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_two-DJ8Z.flac",
+     113515
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_two-XI5N.flac",
+     122917
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_three-561Q.flac",
+     108993
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_three-FJ84.flac",
+     113172
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_three-E3GB.flac",
+     122354
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_four-Y0VH.flac",
+     109285
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_four-ORER.flac",
+     113532
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_four-9YCY.flac",
+     123429
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_five-NWAU.flac",
+     108914
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_five-FA8F.flac",
+     113975
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_five-D2YA.flac",
+     122315
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_six-5OUJ.flac",
+     109040
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_six-ZWO1.flac",
+     113827
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_six-T56A.flac",
+     121237
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_seven-3I7F.flac",
+     109300
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_seven-BHZT.flac",
+     114571
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_seven-Y5QW.flac",
+     121549
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_eight-X3UQ.flac",
+     108988
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_eight-ZVCC.flac",
+     114131
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_eight-D6XN.flac",
+     122212
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_nine-49EV.flac",
+     108352
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_nine-F4J9.flac",
+     114204
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_nine-E309.flac",
+     121921
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_ten-HUJ7.flac",
+     108420
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_ten-4E5P.flac",
+     114892
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_ten-KM5X.flac",
+     122654
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_one-ZNU9.flac",
+     110180
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_one-UKXC.flac",
+     113912
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_one-9BS2.flac",
+     129434
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_two-2VXX.flac",
+     109696
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_two-9SFY.flac",
+     115003
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_two-1O11.flac",
+     129274
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_three-C7N7.flac",
+     109052
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_three-HHWR.flac",
+     115572
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_three-ATMN.flac",
+     128380
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_four-2S1B.flac",
+     108853
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_four-MSPB.flac",
+     115193
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_four-2FEY.flac",
+     128547
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_five-NOJ0.flac",
+     110061
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_five-2J1F.flac",
+     114571
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_five-0V3W.flac",
+     127780
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_six-NATA.flac",
+     109119
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_six-W16T.flac",
+     114812
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_six-1QK8.flac",
+     130060
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_seven-I4RR.flac",
+     109455
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_seven-57TZ.flac",
+     115623
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_seven-F7HE.flac",
+     128796
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_eight-DE10.flac",
+     109584
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_eight-FEEN.flac",
+     114799
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_eight-LON9.flac",
+     129173
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_nine-DPKE.flac",
+     109540
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_nine-1O83.flac",
+     116093
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_nine-6FT7.flac",
+     128312
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_ten-MAVH.flac",
+     109037
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_ten-OKB4.flac",
+     115023
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_ten-FJ10.flac",
+     128925
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_one-DJ8O.flac",
+     110353
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_one-N5ZE.flac",
+     111649
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_one-A4DQ.flac",
+     126028
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_two-PY2E.flac",
+     110071
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_two-53HU.flac",
+     112491
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_two-C1VH.flac",
+     125592
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_three-GQPJ.flac",
+     111024
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_three-ODYD.flac",
+     112295
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_three-ZOV2.flac",
+     125489
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_four-MBPY.flac",
+     110201
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_four-T555.flac",
+     113222
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_four-E9HR.flac",
+     125670
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_five-D2I4.flac",
+     109490
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_five-95NU.flac",
+     112771
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_five-680S.flac",
+     126331
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_six-1HJ3.flac",
+     109911
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_six-LQTT.flac",
+     112725
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_six-URN0.flac",
+     125993
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_seven-A7RM.flac",
+     110356
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_seven-ACSN.flac",
+     112560
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_seven-WL88.flac",
+     126302
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_eight-S98I.flac",
+     110393
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_eight-7V40.flac",
+     112283
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_eight-UYN6.flac",
+     125238
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_nine-BKV1.flac",
+     109963
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_nine-A3E9.flac",
+     113174
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_nine-MV5O.flac",
+     126144
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_ten-X6GL.flac",
+     109490
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_ten-I0WH.flac",
+     112617
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_ten-HJHE.flac",
+     125858
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_one-KH0Z.flac",
+     113691
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_one-YM4F.flac",
+     120134
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_one-6AWO.flac",
+     127209
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_two-AV1C.flac",
+     113117
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_two-V9FL.flac",
+     119644
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_two-R7DP.flac",
+     126642
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_three-8VH6.flac",
+     113137
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_three-GBC1.flac",
+     119151
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_three-TYEX.flac",
+     127115
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_four-HKD9.flac",
+     113818
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_four-JWEY.flac",
+     119596
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_four-WLRQ.flac",
+     125785
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_five-I2YZ.flac",
+     114094
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_five-M11L.flac",
+     119543
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_five-YF18.flac",
+     126384
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_six-00GZ.flac",
+     113682
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_six-6XKQ.flac",
+     119383
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_six-YY0Z.flac",
+     126124
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_seven-7AXO.flac",
+     114664
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_seven-TOM2.flac",
+     119340
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_seven-KEI8.flac",
+     126361
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_eight-0QXV.flac",
+     114474
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_eight-RWLO.flac",
+     119313
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_eight-3UYN.flac",
+     126746
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_nine-67N7.flac",
+     113387
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_nine-2MZ1.flac",
+     119130
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_nine-SFNB.flac",
+     126077
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_10_ten-BVKQ.flac",
+     114193
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_20_ten-CA3D.flac",
+     120027
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-TopOne_D3_30_ten-0A51.flac",
+     127001
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_one-3DLM.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_two-GHNL.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_three-24WB.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_four-EIOP.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_five-SCB1.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_six-PGZK.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_seven-82IV.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_eight-UYMT.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_nine-J7LW.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_E2_10_ten-ZGHF.flac",
+     184
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_one-2LZ3.flac",
+     79686
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_one-BMQY.flac",
+     75054
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_one-QZ60.flac",
+     69332
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_two-UTVY.flac",
+     79321
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_two-AHJA.flac",
+     75356
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_two-NI2D.flac",
+     70279
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_three-4NAE.flac",
+     78907
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_three-JNC3.flac",
+     75698
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_three-9Q2O.flac",
+     71085
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_four-7PLJ.flac",
+     79167
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_four-KOC0.flac",
+     75701
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_four-DJUS.flac",
+     70106
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_five-084A.flac",
+     78904
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_five-2959.flac",
+     75748
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_five-QVNY.flac",
+     71213
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_six-LG6M.flac",
+     78912
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_six-FQAZ.flac",
+     76175
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_six-DS6E.flac",
+     70963
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_seven-3S2T.flac",
+     79447
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_seven-8UMI.flac",
+     74765
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_seven-GZ0V.flac",
+     70896
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_eight-SEI1.flac",
+     79368
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_eight-VH7C.flac",
+     74460
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_eight-TW1P.flac",
+     70173
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_nine-VGMM.flac",
+     79257
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_nine-7GZO.flac",
+     75100
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_nine-CAVD.flac",
+     70195
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_10_ten-BWS6.flac",
+     79243
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_20_ten-VEYR.flac",
+     75415
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_D2_30_ten-58L7.flac",
+     70642
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_one-7G28.flac",
+     88416
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_one-GU63.flac",
+     87618
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_one-G62L.flac",
+     75039
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_two-OJDH.flac",
+     88501
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_two-VJNC.flac",
+     87448
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_two-EQGU.flac",
+     75808
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_three-1ICH.flac",
+     87930
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_three-VG68.flac",
+     87554
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_three-3SLH.flac",
+     75403
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_four-EDY7.flac",
+     88192
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_four-FKAB.flac",
+     87424
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_four-LLZP.flac",
+     75200
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_five-VNRT.flac",
+     88381
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_five-WDZ3.flac",
+     88571
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_five-2205.flac",
+     75268
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_six-TN1U.flac",
+     87550
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_six-UIGO.flac",
+     88614
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_six-9R5E.flac",
+     75520
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_seven-PYD2.flac",
+     88201
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_seven-D882.flac",
+     87820
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_seven-PLLD.flac",
+     76194
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_eight-SVF1.flac",
+     87354
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_eight-ZUAK.flac",
+     87671
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_eight-QC4V.flac",
+     76332
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_nine-5V1C.flac",
+     87823
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_nine-MQUL.flac",
+     88304
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_nine-0H7V.flac",
+     76583
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_10_ten-PN47.flac",
+     88171
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_20_ten-SXNK.flac",
+     88278
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_A2_30_ten-04YT.flac",
+     75381
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_one-W526.flac",
+     165444
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_one-LV5Z.flac",
+     167384
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_one-12YE.flac",
+     174555
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_two-V853.flac",
+     163855
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_two-GAU0.flac",
+     169075
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_two-YOMI.flac",
+     177272
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_three-55EQ.flac",
+     167243
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_three-EXF5.flac",
+     166783
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_three-UYP8.flac",
+     180091
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_four-HSR7.flac",
+     165571
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_four-4XCX.flac",
+     169758
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_four-T0AC.flac",
+     177565
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_five-FF5Z.flac",
+     168955
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_five-GSKQ.flac",
+     166602
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_five-413P.flac",
+     177336
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_six-D0YA.flac",
+     162831
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_six-IXVR.flac",
+     165822
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_six-C0Z6.flac",
+     175983
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_seven-1RZI.flac",
+     163110
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_seven-A0WO.flac",
+     166505
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_seven-PVBV.flac",
+     181855
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_eight-RBMD.flac",
+     170503
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_eight-LMQ3.flac",
+     166737
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_eight-YHZZ.flac",
+     173995
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_nine-A6E8.flac",
+     161894
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_nine-W3HO.flac",
+     169368
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_nine-0O8C.flac",
+     183529
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_10_ten-K9DN.flac",
+     165539
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_20_ten-OPS2.flac",
+     171813
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_G2_30_ten-5GH8.flac",
+     181153
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_one-CP1T.flac",
+     358727
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_one-35LR.flac",
+     387965
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_one-343P.flac",
+     361347
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_two-LV3M.flac",
+     356631
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_two-DSEK.flac",
+     374412
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_two-L9AT.flac",
+     359687
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_three-MMEK.flac",
+     337915
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_three-D768.flac",
+     383832
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_three-UJM1.flac",
+     369666
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_four-ZTJC.flac",
+     350563
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_four-9G3A.flac",
+     375071
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_four-2QY3.flac",
+     366587
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_five-HCBI.flac",
+     348620
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_five-7BES.flac",
+     380117
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_five-YLEU.flac",
+     353138
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_six-Y88N.flac",
+     337497
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_six-S555.flac",
+     396994
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_six-GIVN.flac",
+     366795
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_seven-AG30.flac",
+     348686
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_seven-JYCU.flac",
+     404173
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_seven-KHE5.flac",
+     357265
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_eight-LWI7.flac",
+     345681
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_eight-QW8T.flac",
+     403984
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_eight-WNZW.flac",
+     342621
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_nine-149L.flac",
+     341664
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_nine-TXX5.flac",
+     395822
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_nine-N9A5.flac",
+     349111
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_10_ten-3969.flac",
+     344158
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_20_ten-1MOY.flac",
+     396720
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/HatMic_F2_30_ten-CL29.flac",
+     350561
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_one-ZAHP.flac",
+     542613
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_one-WPGL.flac",
+     588327
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_one-KDE4.flac",
+     740632
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_two-PM2V.flac",
+     552139
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_two-F47L.flac",
+     588666
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_two-JK2D.flac",
+     745286
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_three-CUS8.flac",
+     551189
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_three-R9BX.flac",
+     593861
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_three-CBH2.flac",
+     725373
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_four-FLH0.flac",
+     552572
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_four-QBZF.flac",
+     593857
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_four-SKC0.flac",
+     730081
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_five-8UII.flac",
+     559640
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_five-G4TL.flac",
+     592392
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_five-FR6A.flac",
+     723829
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_six-A3CU.flac",
+     550419
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_six-UUXV.flac",
+     588029
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_six-XAOK.flac",
+     746876
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_seven-UECX.flac",
+     544484
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_seven-JVON.flac",
+     592940
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_seven-4OJH.flac",
+     739586
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_eight-6UMX.flac",
+     538830
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_eight-GJ55.flac",
+     593653
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_eight-HFCN.flac",
+     730706
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_nine-17PV.flac",
+     561783
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_nine-TUS1.flac",
+     592252
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_nine-JU0Q.flac",
+     719928
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_10_ten-LUAI.flac",
+     547235
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_20_ten-DUMD.flac",
+     591085
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_D3_30_ten-51WO.flac",
+     735841
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_one-A5YV.flac",
+     639898
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_two-K673.flac",
+     653505
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_three-ARA8.flac",
+     658270
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_four-WJ66.flac",
+     650271
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_five-B671.flac",
+     639319
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_six-ARLT.flac",
+     654136
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_seven-GJSM.flac",
+     647816
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_eight-715F.flac",
+     655385
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_nine-NWIY.flac",
+     650359
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/RideMic_E3_10_ten-E1KQ.flac",
+     660003
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_one-H05H.flac",
+     162149
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_one-35AH.flac",
+     154910
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_one-YFZG.flac",
+     162314
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_one-DSR6.flac",
+     196013
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_one-Q5Q2.flac",
+     224188
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_two-G937.flac",
+     161027
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_two-U6FG.flac",
+     157235
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_two-OI7B.flac",
+     162072
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_two-KXZE.flac",
+     189210
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_two-338Q.flac",
+     226042
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_three-Z97O.flac",
+     161525
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_three-MUX6.flac",
+     155890
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_three-JF3N.flac",
+     161742
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_three-K1NX.flac",
+     189130
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_three-ORCL.flac",
+     224788
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_four-L2KY.flac",
+     160501
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_four-9OAC.flac",
+     156617
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_four-7MPB.flac",
+     162066
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_four-RL4Q.flac",
+     186607
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_four-T78L.flac",
+     224025
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_five-M5X0.flac",
+     161573
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_five-N425.flac",
+     155187
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_five-OH2M.flac",
+     162926
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_five-3E31.flac",
+     191283
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_five-ALRT.flac",
+     224783
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_six-6J04.flac",
+     162233
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_six-FF6P.flac",
+     155181
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_six-H9KK.flac",
+     162527
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_six-4KAH.flac",
+     185464
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_six-3GBT.flac",
+     223502
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_seven-0F8N.flac",
+     162972
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_seven-07CO.flac",
+     155113
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_seven-M91W.flac",
+     162669
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_seven-KQ55.flac",
+     187041
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_seven-KJDZ.flac",
+     225301
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_eight-UTMD.flac",
+     161657
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_eight-QECL.flac",
+     155256
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_eight-4CRI.flac",
+     162834
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_eight-9Z7Q.flac",
+     187263
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_eight-6XYU.flac",
+     222188
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_nine-8NLG.flac",
+     160881
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_nine-4YTD.flac",
+     155792
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_nine-9QJL.flac",
+     163595
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_nine-5OIQ.flac",
+     188027
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_nine-QQL2.flac",
+     221751
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_ten-HIYF.flac",
+     160985
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_ten-QNOO.flac",
+     158573
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_ten-LBRJ.flac",
+     163340
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_ten-LNXU.flac",
+     187699
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_ten-05V4.flac",
+     225472
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_one-GMS9.flac",
+     174908
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_two-D5FN.flac",
+     176457
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_three-VYY7.flac",
+     175157
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_four-AR6S.flac",
+     176483
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_five-3I6G.flac",
+     175978
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_six-G7FI.flac",
+     176017
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_seven-51G4.flac",
+     176180
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_eight-YC0E.flac",
+     175656
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_nine-XE9M.flac",
+     176486
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_Black_D2_50_ten-8MR9.flac",
+     175483
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_one-UD4F.flac",
+     195028
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_one-ZUBL.flac",
+     224372
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_one-YSQC.flac",
+     238719
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_one-HF7Z.flac",
+     284727
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_one-QGEQ.flac",
+     285760
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_two-D1EG.flac",
+     191071
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_two-1NDI.flac",
+     228866
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_two-QKVP.flac",
+     234263
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_two-QHJY.flac",
+     282517
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_two-J3TL.flac",
+     286347
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_three-OT6G.flac",
+     190006
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_three-IBS7.flac",
+     228452
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_three-FF15.flac",
+     233347
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_three-G2V4.flac",
+     280945
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_three-BSLN.flac",
+     286087
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_four-727O.flac",
+     190127
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_four-STIG.flac",
+     227798
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_four-XXXF.flac",
+     232976
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_four-7STF.flac",
+     279947
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_four-HBC8.flac",
+     288440
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_five-9WQY.flac",
+     190675
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_five-XA5V.flac",
+     225292
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_five-EB6K.flac",
+     238006
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_five-R2CW.flac",
+     277176
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_five-A4LJ.flac",
+     288747
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_six-C3YP.flac",
+     190567
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_six-LPM8.flac",
+     228186
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_six-Z7PJ.flac",
+     236456
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_six-EYBI.flac",
+     278651
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_six-4GRI.flac",
+     283540
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_seven-8TCF.flac",
+     190087
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_seven-RU0Q.flac",
+     230777
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_seven-0LJR.flac",
+     235447
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_seven-OYTK.flac",
+     280194
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_seven-JBP6.flac",
+     283127
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_eight-L957.flac",
+     190392
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_eight-QUN1.flac",
+     225464
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_eight-DAIC.flac",
+     234417
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_eight-M6LJ.flac",
+     286231
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_eight-VKF5.flac",
+     287924
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_nine-X5B9.flac",
+     189307
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_nine-LGQB.flac",
+     228628
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_nine-84V8.flac",
+     236260
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_nine-OWUK.flac",
+     284157
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_nine-DMUK.flac",
+     285594
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_ten-9OEA.flac",
+     188916
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_ten-1RXP.flac",
+     227047
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_ten-TC2U.flac",
+     233163
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_ten-K67L.flac",
+     281087
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_ten-CFUH.flac",
+     286296
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_one-6TJD.flac",
+     196435
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_one-CEG2.flac",
+     233398
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_one-07LL.flac",
+     241060
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_one-18HN.flac",
+     272009
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_one-8VZB.flac",
+     248408
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_two-EU4B.flac",
+     191595
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_two-DBU0.flac",
+     223905
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_two-D2HG.flac",
+     243605
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_two-4FRE.flac",
+     272914
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_two-PJ9B.flac",
+     252974
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_three-XFLU.flac",
+     194344
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_three-F2NC.flac",
+     228083
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_three-LSVI.flac",
+     244144
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_three-Y3AE.flac",
+     269557
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_three-37Z5.flac",
+     249526
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_four-5TMY.flac",
+     190330
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_four-GJXC.flac",
+     231201
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_four-EFX9.flac",
+     239844
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_four-V92E.flac",
+     267478
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_four-VUWD.flac",
+     252479
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_five-07XM.flac",
+     191419
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_five-FT60.flac",
+     237541
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_five-HLJ6.flac",
+     240055
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_five-MR5N.flac",
+     265384
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_five-JNQT.flac",
+     248205
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_six-JNEQ.flac",
+     190106
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_six-OHAW.flac",
+     227793
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_six-8AMB.flac",
+     241927
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_six-SO7J.flac",
+     262132
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_six-V258.flac",
+     244149
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_seven-THB7.flac",
+     193747
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_seven-OU1I.flac",
+     227436
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_seven-O8ZJ.flac",
+     243363
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_seven-IVB0.flac",
+     266665
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_seven-MKSP.flac",
+     243571
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_eight-BJ4Q.flac",
+     191760
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_eight-R4TF.flac",
+     225490
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_eight-RKLS.flac",
+     243722
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_eight-M5FN.flac",
+     264703
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_eight-5ASK.flac",
+     249686
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_nine-K3Z0.flac",
+     192219
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_nine-V22Z.flac",
+     226613
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_nine-KDXX.flac",
+     238049
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_nine-567Y.flac",
+     269981
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_nine-ONT1.flac",
+     254175
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_10_ten-LU5T.flac",
+     193713
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_20_ten-BEWY.flac",
+     224036
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_30_ten-W32X.flac",
+     241817
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_40_ten-3RNU.flac",
+     269801
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_Black_D2_50_ten-ULUQ.flac",
+     248126
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_one-K58E.flac",
+     181260
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_one-SCPM.flac",
+     182503
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_one-E1OL.flac",
+     195998
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_two-13GW.flac",
+     178625
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_two-L6OO.flac",
+     181108
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_two-QZVT.flac",
+     197063
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_three-6JOM.flac",
+     180873
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_three-QIAK.flac",
+     180748
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_three-78BX.flac",
+     195918
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_four-ZRRT.flac",
+     179758
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_four-RA40.flac",
+     181899
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_four-SA65.flac",
+     195543
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_five-LLNB.flac",
+     179485
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_five-QMHQ.flac",
+     181308
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_five-H4AI.flac",
+     197097
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_six-1E3M.flac",
+     179334
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_six-7ADO.flac",
+     182404
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_six-Q5T3.flac",
+     195356
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_seven-LOHI.flac",
+     179153
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_seven-88FT.flac",
+     183694
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_seven-YV8N.flac",
+     198962
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_eight-AMOS.flac",
+     179404
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_eight-DZFF.flac",
+     183807
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_eight-4JVX.flac",
+     196779
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_nine-2WCQ.flac",
+     179354
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_nine-XNNU.flac",
+     180632
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_nine-FBZ6.flac",
+     195806
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_ten-4GFD.flac",
+     179393
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_ten-RO2K.flac",
+     180825
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_ten-TNR3.flac",
+     198345
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_one-C75T.flac",
+     204992
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_one-6XRU.flac",
+     216811
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_one-G8NW.flac",
+     240525
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_two-FS99.flac",
+     208349
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_two-Q5N1.flac",
+     215907
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_two-SU67.flac",
+     238468
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_three-KF9N.flac",
+     205102
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_three-141N.flac",
+     216164
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_three-KRBI.flac",
+     236824
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_four-Q6AT.flac",
+     206446
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_four-17FY.flac",
+     216623
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_four-2SNS.flac",
+     241121
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_five-U7NY.flac",
+     207518
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_five-18UN.flac",
+     216267
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_five-UVDB.flac",
+     238152
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_six-YGAZ.flac",
+     207021
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_six-RMDS.flac",
+     217444
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_six-NXWX.flac",
+     235026
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_seven-ALYI.flac",
+     205797
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_seven-59CL.flac",
+     217589
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_seven-0TEJ.flac",
+     236025
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_eight-LMSC.flac",
+     204508
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_eight-QDXX.flac",
+     219369
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_eight-7OZT.flac",
+     237143
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_nine-Z501.flac",
+     204468
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_nine-UJGB.flac",
+     218941
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_nine-RS6J.flac",
+     236615
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_ten-Y72T.flac",
+     205553
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_ten-U4AV.flac",
+     221458
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_ten-8O5F.flac",
+     241867
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_one-9AG1.flac",
+     205803
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_one-OJXT.flac",
+     215226
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_one-AATE.flac",
+     243507
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_two-QZGS.flac",
+     204730
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_two-D5W6.flac",
+     216274
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_two-HNZ0.flac",
+     244232
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_three-2VCP.flac",
+     204279
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_three-GWGE.flac",
+     217447
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_three-PBX5.flac",
+     242834
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_four-ETB0.flac",
+     205474
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_four-BW5M.flac",
+     217120
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_four-KAL6.flac",
+     242533
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_five-ZID7.flac",
+     206089
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_five-378U.flac",
+     216539
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_five-50E4.flac",
+     242450
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_six-U899.flac",
+     204797
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_six-DOP8.flac",
+     216605
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_six-0CHG.flac",
+     243190
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_seven-3SIU.flac",
+     205297
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_seven-PA6R.flac",
+     216257
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_seven-CTAX.flac",
+     240524
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_eight-9XFJ.flac",
+     206340
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_eight-YK29.flac",
+     217480
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_eight-0WI3.flac",
+     242282
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_nine-WX8K.flac",
+     206492
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_nine-WSY7.flac",
+     219523
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_nine-5R5X.flac",
+     240354
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_ten-NWSC.flac",
+     205335
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_ten-J5V1.flac",
+     218850
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_ten-MOV4.flac",
+     242620
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_one-MKLJ.flac",
+     203540
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_one-K1TI.flac",
+     207034
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_one-AW1C.flac",
+     232712
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_two-QS1A.flac",
+     203875
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_two-4P9B.flac",
+     208164
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_two-GNFU.flac",
+     232601
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_three-UBDL.flac",
+     204077
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_three-ZMDA.flac",
+     207574
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_three-1PVE.flac",
+     233084
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_four-EMMV.flac",
+     203039
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_four-L8JX.flac",
+     211085
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_four-O8HK.flac",
+     232946
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_five-75H0.flac",
+     202971
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_five-SU99.flac",
+     210969
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_five-7E3J.flac",
+     233246
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_six-8MSK.flac",
+     203318
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_six-2HA3.flac",
+     207955
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_six-1QYZ.flac",
+     232829
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_seven-93M8.flac",
+     203264
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_seven-6GF9.flac",
+     207995
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_seven-VO3C.flac",
+     233209
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_eight-VLZJ.flac",
+     203269
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_eight-CJTF.flac",
+     208192
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_eight-K7XC.flac",
+     231778
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_nine-X9EW.flac",
+     203914
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_nine-DEOQ.flac",
+     209960
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_nine-MBH9.flac",
+     232332
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_ten-VRMP.flac",
+     203141
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_ten-LZRK.flac",
+     208734
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_ten-THWI.flac",
+     233095
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_one-38X2.flac",
+     185259
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_one-1KRF.flac",
+     194397
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_one-ZWA5.flac",
+     205190
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_two-03VR.flac",
+     182888
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_two-MTCO.flac",
+     192340
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_two-7Q5A.flac",
+     207482
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_three-NZWA.flac",
+     183721
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_three-NETD.flac",
+     193235
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_three-G0K5.flac",
+     205358
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_four-GO1Q.flac",
+     185424
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_four-WEBD.flac",
+     193861
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_four-TE2K.flac",
+     203492
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_five-WY02.flac",
+     184834
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_five-S2OB.flac",
+     193747
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_five-KCG7.flac",
+     204224
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_six-P2WO.flac",
+     185741
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_six-7M27.flac",
+     193253
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_six-ONWX.flac",
+     203272
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_seven-1N8K.flac",
+     186117
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_seven-ZCRU.flac",
+     193195
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_seven-WT0F.flac",
+     203876
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_eight-CYP1.flac",
+     185926
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_eight-0HPC.flac",
+     193214
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_eight-OMBJ.flac",
+     205580
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_nine-JT3C.flac",
+     185374
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_nine-5FC0.flac",
+     193311
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_nine-GIR0.flac",
+     205542
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_10_ten-IUME.flac",
+     186248
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_20_ten-QDHJ.flac",
+     193567
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/-OH_D3_30_ten-Y1IB.flac",
+     205063
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_one-TCLW.flac",
+     87466
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_two-8NXR.flac",
+     87097
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_three-GL0S.flac",
+     87257
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_four-LFQI.flac",
+     86946
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_five-CQME.flac",
+     87413
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_six-R83Z.flac",
+     86524
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_seven-328U.flac",
+     85425
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_eight-YDSR.flac",
+     84295
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_nine-SPU5.flac",
+     85725
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E2_10_ten-DEBI.flac",
+     86118
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_one-KK98.flac",
+     147243
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_one-ZD4X.flac",
+     137463
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_one-AB2U.flac",
+     127847
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_two-HWUV.flac",
+     147825
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_two-XPXE.flac",
+     137535
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_two-N0T0.flac",
+     129004
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_three-ZXZB.flac",
+     145741
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_three-XKPF.flac",
+     138287
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_three-LI6E.flac",
+     129297
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_four-4S3U.flac",
+     146089
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_four-8T1I.flac",
+     138632
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_four-GVX8.flac",
+     128676
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_five-599W.flac",
+     147273
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_five-OTTM.flac",
+     138422
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_five-NSH4.flac",
+     129864
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_six-8Y7E.flac",
+     146923
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_six-5GFK.flac",
+     138258
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_six-LWI8.flac",
+     129495
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_seven-IPKA.flac",
+     148482
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_seven-YWUN.flac",
+     136563
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_seven-YAIJ.flac",
+     130435
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_eight-4CYE.flac",
+     147815
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_eight-KXKI.flac",
+     137013
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_eight-OLBP.flac",
+     129278
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_nine-LFYY.flac",
+     148177
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_nine-SMRI.flac",
+     137275
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_nine-FH4Z.flac",
+     129492
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_10_ten-HM7J.flac",
+     148466
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_20_ten-IP1F.flac",
+     137520
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D2_30_ten-BWT8.flac",
+     130376
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_one-CWG6.flac",
+     158763
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_one-4I2D.flac",
+     153646
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_one-PF2U.flac",
+     132280
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_two-X129.flac",
+     160190
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_two-88YK.flac",
+     154160
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_two-LX20.flac",
+     133504
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_three-DN89.flac",
+     160213
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_three-7UNY.flac",
+     154807
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_three-UHL0.flac",
+     133357
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_four-1W5I.flac",
+     159547
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_four-2PXE.flac",
+     154620
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_four-FWAR.flac",
+     131054
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_five-AWID.flac",
+     159887
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_five-2VPD.flac",
+     156279
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_five-840X.flac",
+     131167
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_six-AEJL.flac",
+     159379
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_six-CTRO.flac",
+     155031
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_six-8R5Z.flac",
+     131781
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_seven-V6XG.flac",
+     159684
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_seven-HM26.flac",
+     156664
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_seven-2C4Y.flac",
+     133832
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_eight-FW97.flac",
+     159209
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_eight-PZJX.flac",
+     154866
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_eight-V1Q2.flac",
+     134907
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_nine-UW3T.flac",
+     159441
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_nine-QXWL.flac",
+     156412
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_nine-HI9K.flac",
+     134829
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_10_ten-2TBO.flac",
+     160789
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_20_ten-TKBN.flac",
+     157623
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_A2_30_ten-EPVE.flac",
+     131867
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_one-6LWM.flac",
+     277524
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_one-JHXI.flac",
+     276839
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_one-H357.flac",
+     292210
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_two-PKF7.flac",
+     276197
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_two-LGYT.flac",
+     281480
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_two-GB8V.flac",
+     295864
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_three-VTRS.flac",
+     280925
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_three-MMZN.flac",
+     277789
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_three-3SVV.flac",
+     299771
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_four-S4P9.flac",
+     276671
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_four-W3WW.flac",
+     284497
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_four-UNGE.flac",
+     296125
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_five-2T2V.flac",
+     281884
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_five-FZW4.flac",
+     276712
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_five-CMI2.flac",
+     296437
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_six-SZUJ.flac",
+     271835
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_six-YH8F.flac",
+     276744
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_six-GT3E.flac",
+     292961
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_seven-R4NA.flac",
+     272456
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_seven-H9F4.flac",
+     278110
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_seven-UY28.flac",
+     303612
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_eight-SVA6.flac",
+     284163
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_eight-M7BQ.flac",
+     278302
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_eight-N4B6.flac",
+     290691
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_nine-K8AM.flac",
+     273595
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_nine-754Y.flac",
+     281643
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_nine-CKH6.flac",
+     305778
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_10_ten-Q2UG.flac",
+     277259
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_20_ten-EJZG.flac",
+     287238
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_G2_30_ten-T4H4.flac",
+     302342
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_one-UFYV.flac",
+     586401
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_one-GZYD.flac",
+     641387
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_one-KL3V.flac",
+     599911
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_two-1Y6T.flac",
+     583673
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_two-J722.flac",
+     624539
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_two-JQDP.flac",
+     598652
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_three-EO89.flac",
+     559725
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_three-Q3BH.flac",
+     637466
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_three-FKRQ.flac",
+     614410
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_four-9RA0.flac",
+     574486
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_four-D5NF.flac",
+     625188
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_four-VQBK.flac",
+     607424
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_five-SB83.flac",
+     576500
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_five-9ABC.flac",
+     633898
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_five-YZGJ.flac",
+     586634
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_six-764M.flac",
+     560340
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_six-X5ZU.flac",
+     663472
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_six-8VQV.flac",
+     609141
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_seven-9W3P.flac",
+     572673
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_seven-60CZ.flac",
+     674437
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_seven-T2BD.flac",
+     591928
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_eight-HSCJ.flac",
+     575829
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_eight-I4B5.flac",
+     674932
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_eight-YYHT.flac",
+     573058
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_nine-ANF7.flac",
+     562582
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_nine-TXNU.flac",
+     661005
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_nine-ABBL.flac",
+     582992
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_10_ten-N6MW.flac",
+     565878
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_20_ten-8KWE.flac",
+     660761
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F2_30_ten-WBAM.flac",
+     586293
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_one-KXMA.flac",
+     1039354
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_one-NF8L.flac",
+     1105202
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_one-2HUY.flac",
+     1360868
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_two-76VA.flac",
+     1053970
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_two-XGZR.flac",
+     1103208
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_two-LZL0.flac",
+     1368093
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_three-7JYJ.flac",
+     1050732
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_three-V242.flac",
+     1106083
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_three-42N2.flac",
+     1353025
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_four-NK9M.flac",
+     1051516
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_four-0YMW.flac",
+     1105838
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_four-SKCX.flac",
+     1359583
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_five-MZ7H.flac",
+     1065803
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_five-H86Z.flac",
+     1104865
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_five-JU5I.flac",
+     1350920
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_six-JB5X.flac",
+     1051242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_six-BPR7.flac",
+     1102902
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_six-7T5G.flac",
+     1367935
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_seven-4M3C.flac",
+     1041413
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_seven-EH8I.flac",
+     1106981
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_seven-Q3MC.flac",
+     1365121
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_eight-EFFU.flac",
+     1034817
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_eight-SZ6U.flac",
+     1108542
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_eight-UHDN.flac",
+     1360810
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_nine-CQJJ.flac",
+     1068374
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_nine-5XN0.flac",
+     1108815
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_nine-T56O.flac",
+     1342007
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_ten-BNHQ.flac",
+     1042580
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_ten-ERUM.flac",
+     1108017
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_ten-F2T1.flac",
+     1378760
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_one-DJ89.flac",
+     1150077
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_two-W99L.flac",
+     1174881
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_three-SDWM.flac",
+     1184036
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_four-K62L.flac",
+     1174242
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_five-GYG3.flac",
+     1161367
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_six-V3R2.flac",
+     1178108
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_seven-SD1I.flac",
+     1158629
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_eight-TNLC.flac",
+     1178427
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_nine-UUPF.flac",
+     1173454
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_ten-5A7O.flac",
+     1177132
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_one-H2DR.flac",
+     726190
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_one-CX1I.flac",
+     802544
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_one-W5TF.flac",
+     732603
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_two-AMP1.flac",
+     716535
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_two-6MEQ.flac",
+     802358
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_two-5R9X.flac",
+     732809
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_three-85IO.flac",
+     713907
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_three-GDS3.flac",
+     797307
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_three-AL76.flac",
+     734773
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_four-PZD6.flac",
+     711467
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_four-YBT0.flac",
+     790588
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_four-2UQ4.flac",
+     733668
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_five-264T.flac",
+     718910
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_five-OLMW.flac",
+     795778
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_five-LHYA.flac",
+     733779
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_six-HHNS.flac",
+     727464
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_six-8SDI.flac",
+     785273
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_six-XHRA.flac",
+     733295
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_seven-6B2A.flac",
+     731241
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_seven-EEGQ.flac",
+     788491
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_seven-19KW.flac",
+     735063
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_eight-L4SI.flac",
+     731800
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_eight-EQXV.flac",
+     795987
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_eight-AHUC.flac",
+     733608
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_nine-AN8K.flac",
+     720075
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_nine-P0SW.flac",
+     790695
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_nine-01VX.flac",
+     729067
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_ten-GKCU.flac",
+     717858
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_ten-Z2J8.flac",
+     796172
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_ten-CHJY.flac",
+     734779
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_one-Y9XF.flac",
+     804446
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_two-I30V.flac",
+     801776
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_three-IJKY.flac",
+     808025
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_four-5S4T.flac",
+     800218
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_five-GMIO.flac",
+     802580
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_six-PN5F.flac",
+     806668
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_seven-OHOV.flac",
+     803900
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_eight-136Y.flac",
+     807575
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_nine-HNNJ.flac",
+     811304
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_ten-4E2Z.flac",
+     779603
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_one-15SA.flac",
+     115149
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_two-AM2N.flac",
+     124086
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_three-PD9H.flac",
+     123642
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_four-WHFU.flac",
+     117139
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_five-1TZ1.flac",
+     129198
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_six-ZRP1.flac",
+     121116
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_seven-2VCT.flac",
+     113895
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_eight-4TBJ.flac",
+     117268
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_nine-Y80F.flac",
+     118921
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_ten-DVNN.flac",
+     118307
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_one-6447.flac",
+     737439
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_one-T1YU.flac",
+     690642
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_one-2TAZ.flac",
+     750909
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_two-HPJV.flac",
+     726921
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_two-NLZQ.flac",
+     710728
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_two-VL4B.flac",
+     746926
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_three-G67Z.flac",
+     725393
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_three-V7SQ.flac",
+     697151
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_three-59II.flac",
+     746338
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_four-BPWX.flac",
+     729117
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_four-I0YZ.flac",
+     685906
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_four-TLOP.flac",
+     745564
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_five-AWG3.flac",
+     736522
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_five-VVBN.flac",
+     684862
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_five-4285.flac",
+     744013
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_six-NBSL.flac",
+     732738
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_six-PD9H.flac",
+     696111
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_six-54IK.flac",
+     745833
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_seven-43TF.flac",
+     732307
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_seven-ODMA.flac",
+     679852
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_seven-JSVB.flac",
+     750209
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_eight-5UZU.flac",
+     716888
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_eight-7XX8.flac",
+     684615
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_eight-V61S.flac",
+     750511
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_nine-KMX4.flac",
+     721807
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_nine-3I96.flac",
+     690575
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_nine-74O1.flac",
+     746802
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_ten-LGST.flac",
+     734642
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_ten-T63J.flac",
+     681801
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_ten-7OFU.flac",
+     747601
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_one-M8OD.flac",
+     792578
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_two-OCL3.flac",
+     784272
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_three-HRH1.flac",
+     779274
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_four-TZVK.flac",
+     786376
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_five-RNEA.flac",
+     787128
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_six-N6A8.flac",
+     783348
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_seven-6NL9.flac",
+     779094
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_eight-L9V6.flac",
+     781992
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_nine-KF4N.flac",
+     777387
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_E3_10_ten-7NJE.flac",
+     781692
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_one-YVO4.flac",
+     244663
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_two-S69Y.flac",
+     249116
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_three-KKT2.flac",
+     248244
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_four-KU0F.flac",
+     243231
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_five-PDF0.flac",
+     245918
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_six-MT2R.flac",
+     248491
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_seven-FEH0.flac",
+     244893
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_eight-WGHE.flac",
+     253634
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_nine-LTCE.flac",
+     246519
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_F3_10_ten-P0ED.flac",
+     244696
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_one-8T96.flac",
+     659093
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_one-BN9R.flac",
+     582286
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_two-3B82.flac",
+     648000
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_two-DM56.flac",
+     581769
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_three-S5YN.flac",
+     659644
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_three-CU6L.flac",
+     582048
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_four-Z8NS.flac",
+     654290
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_four-QGYE.flac",
+     581276
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_five-Y51I.flac",
+     644656
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_five-3202.flac",
+     583186
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_six-E2E7.flac",
+     661165
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_six-EYXX.flac",
+     582265
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_seven-I853.flac",
+     654463
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_seven-T7OP.flac",
+     581696
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_eight-QK80.flac",
+     655755
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_eight-HQO2.flac",
+     580145
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_nine-JZCM.flac",
+     660762
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_nine-SEA6.flac",
+     578996
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_ten-M4RD.flac",
+     659893
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_ten-KUHR.flac",
+     564005
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_one-KI3W.flac",
+     628026
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_one-ZI80.flac",
+     638183
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_one-DYXB.flac",
+     661099
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_two-MPG9.flac",
+     637997
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_two-Y466.flac",
+     646541
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_two-XBCZ.flac",
+     667208
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_three-BWMS.flac",
+     644215
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_three-THZT.flac",
+     638704
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_three-BC72.flac",
+     663078
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_four-YDA5.flac",
+     629720
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_four-J52N.flac",
+     631350
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_four-5Y3U.flac",
+     662486
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_five-5H5G.flac",
+     635629
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_five-U6K9.flac",
+     643721
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_five-7ASO.flac",
+     670706
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_six-61MB.flac",
+     627688
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_six-BUCU.flac",
+     656706
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_six-7OZY.flac",
+     672035
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_seven-CM81.flac",
+     631089
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_seven-5VBL.flac",
+     652815
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_seven-CE61.flac",
+     660219
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_eight-WVKC.flac",
+     617460
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_eight-I85W.flac",
+     652503
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_eight-ZKOL.flac",
+     664799
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_nine-A5P0.flac",
+     621236
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_nine-X2IC.flac",
+     644973
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_nine-A897.flac",
+     666530
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_10_ten-466V.flac",
+     615185
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_20_ten-TWRH.flac",
+     647986
+    ],
+    [
+     "Wilkinson Audio/Naked Drums/Samples/OH_D3_30_ten-NOR1.flac",
+     663637
+    ]
+   ],
+   "bytes": 358562420,
+   "low_key": 36,
+   "high_key": 65
+  }
+ }
+}

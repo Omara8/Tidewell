@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "B",
+    "message": "Check the middle really steps back from A.",
+    "reason": "B needs review."
+  }
+}

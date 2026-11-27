@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "B",
+    "message": "Softer middle: the flute carries long lines over Bbmaj9-Am7 D9-Gm9-C13; the kalimba only answers in the gaps. The section should feel like a step back from A.",
+    "reason": "Next unique section."
+  }
+}

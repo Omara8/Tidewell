@@ -1,0 +1,104 @@
+{
+  "agent": "structure",
+  "reply": {
+    "sections": [
+      {
+        "name": "Intro",
+        "bars": 8,
+        "energy": "low",
+        "parts": [
+          "congas",
+          "shaker",
+          "rhodes",
+          "kalimba"
+        ],
+        "description": "Rhodes and shaker alone, congas walk in at bar 5, a kalimba hint.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "A",
+        "bars": 16,
+        "energy": "medium",
+        "parts": [
+          "congas",
+          "shaker",
+          "rhodes",
+          "bass",
+          "kalimba"
+        ],
+        "description": "The groove and the kalimba theme over Fmaj9-Em7 A7-Dm9-Gm9 C13.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "B",
+        "bars": 16,
+        "energy": "medium",
+        "parts": [
+          "congas",
+          "shaker",
+          "rhodes",
+          "bass",
+          "flute",
+          "kalimba"
+        ],
+        "description": "Softer middle: flute lines over Bbmaj9-Am7 D9-Gm9-C13, lighter hand drums, kalimba answers.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "Bridge",
+        "bars": 8,
+        "energy": "low",
+        "parts": [
+          "shaker",
+          "rhodes",
+          "bass",
+          "kalimba"
+        ],
+        "description": "A breather: the congas rest, slow motif over Dm9-Bbmaj9-Gm9-C13.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "A2",
+        "bars": 16,
+        "energy": "medium",
+        "parts": [
+          "congas",
+          "shaker",
+          "rhodes",
+          "bass",
+          "kalimba"
+        ],
+        "description": "The groove returns, drums a touch fuller.",
+        "repeat_of": "A",
+        "variation": {
+          "drop_parts": [],
+          "volume_db": {
+            "congas": 1.0,
+            "kalimba": -1.0
+          },
+          "transpose": 0,
+          "note": "fuller hand drums on the return"
+        }
+      },
+      {
+        "name": "Outro",
+        "bars": 8,
+        "energy": "low",
+        "parts": [
+          "congas",
+          "shaker",
+          "rhodes",
+          "bass",
+          "kalimba"
+        ],
+        "description": "The groove thins out and ends on a held Fmaj9.",
+        "repeat_of": null,
+        "variation": null
+      }
+    ]
+  }
+}

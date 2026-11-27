@@ -1,0 +1,727 @@
+{
+ "library": "sullivan_e_pianos",
+ "commit": "8c3e581acda3594b553948ff0222d4f84a698376",
+ "instruments": {
+  "wurlitzer_ep200": {
+   "files": [
+    [
+     "Wurlitzer EP200/Wurlitzer EP200.sfz",
+     5905
+    ],
+    [
+     "Wurlitzer EP200/Samples/a1pp.flac",
+     48339
+    ],
+    [
+     "Wurlitzer EP200/Samples/ab2pp.flac",
+     66420
+    ],
+    [
+     "Wurlitzer EP200/Samples/eb3pp.flac",
+     42992
+    ],
+    [
+     "Wurlitzer EP200/Samples/ab3pp.flac",
+     26084
+    ],
+    [
+     "Wurlitzer EP200/Samples/db4pp.flac",
+     35255
+    ],
+    [
+     "Wurlitzer EP200/Samples/g4pp.flac",
+     27051
+    ],
+    [
+     "Wurlitzer EP200/Samples/db5pp.flac",
+     15919
+    ],
+    [
+     "Wurlitzer EP200/Samples/g5mp.flac",
+     23809
+    ],
+    [
+     "Wurlitzer EP200/Samples/db6mp.flac",
+     38353
+    ],
+    [
+     "Wurlitzer EP200/Samples/ab6mp.flac",
+     31738
+    ],
+    [
+     "Wurlitzer EP200/Samples/a1mp.flac",
+     57475
+    ],
+    [
+     "Wurlitzer EP200/Samples/e2mp.flac",
+     44472
+    ],
+    [
+     "Wurlitzer EP200/Samples/a2mp.flac",
+     47711
+    ],
+    [
+     "Wurlitzer EP200/Samples/eb3mp.flac",
+     45305
+    ],
+    [
+     "Wurlitzer EP200/Samples/ab3mp.flac",
+     56479
+    ],
+    [
+     "Wurlitzer EP200/Samples/db4mp.flac",
+     47182
+    ],
+    [
+     "Wurlitzer EP200/Samples/gb4mp.flac",
+     37773
+    ],
+    [
+     "Wurlitzer EP200/Samples/b4mp.flac",
+     25935
+    ],
+    [
+     "Wurlitzer EP200/Samples/db5mp.flac",
+     31992
+    ],
+    [
+     "Wurlitzer EP200/Samples/a1f.flac",
+     82944
+    ],
+    [
+     "Wurlitzer EP200/Samples/c2f.flac",
+     92770
+    ],
+    [
+     "Wurlitzer EP200/Samples/f2f.flac",
+     89272
+    ],
+    [
+     "Wurlitzer EP200/Samples/b2f.flac",
+     76172
+    ],
+    [
+     "Wurlitzer EP200/Samples/e3f.flac",
+     56270
+    ],
+    [
+     "Wurlitzer EP200/Samples/ab3f.flac",
+     60967
+    ],
+    [
+     "Wurlitzer EP200/Samples/db4f.flac",
+     64401
+    ],
+    [
+     "Wurlitzer EP200/Samples/ab4f.flac",
+     67295
+    ],
+    [
+     "Wurlitzer EP200/Samples/db5f.flac",
+     58401
+    ],
+    [
+     "Wurlitzer EP200/Samples/g5f.flac",
+     35062
+    ],
+    [
+     "Wurlitzer EP200/Samples/db6f.flac",
+     34214
+    ],
+    [
+     "Wurlitzer EP200/Samples/ab6f.flac",
+     39063
+    ],
+    [
+     "Wurlitzer EP200/Samples/a1ff.flac",
+     105352
+    ],
+    [
+     "Wurlitzer EP200/Samples/c2ff.flac",
+     116608
+    ],
+    [
+     "Wurlitzer EP200/Samples/f2ff.flac",
+     125681
+    ],
+    [
+     "Wurlitzer EP200/Samples/b2ff.flac",
+     94318
+    ],
+    [
+     "Wurlitzer EP200/Samples/e3ff.flac",
+     75586
+    ],
+    [
+     "Wurlitzer EP200/Samples/ab3ff.flac",
+     80959
+    ],
+    [
+     "Wurlitzer EP200/Samples/db4ff.flac",
+     77533
+    ],
+    [
+     "Wurlitzer EP200/Samples/e4ff.flac",
+     74051
+    ],
+    [
+     "Wurlitzer EP200/Samples/g4ff.flac",
+     54754
+    ],
+    [
+     "Wurlitzer EP200/Samples/db5ff.flac",
+     48573
+    ],
+    [
+     "Wurlitzer EP200/Samples/g5ff.flac",
+     30552
+    ]
+   ],
+   "bytes": 2396987,
+   "low_key": 33,
+   "high_key": 96
+  },
+  "yamaha_cp80": {
+   "files": [
+    [
+     "CP80/CP80.sfz",
+     9091
+    ],
+    [
+     "CP80/Samples/027-D#1-PP.flac",
+     88023
+    ],
+    [
+     "CP80/Samples/034-A#1-PP.flac",
+     82617
+    ],
+    [
+     "CP80/Samples/042-F#2-PP.flac",
+     176435
+    ],
+    [
+     "CP80/Samples/050-D3-PP.flac",
+     227653
+    ],
+    [
+     "CP80/Samples/057-A3-PP.flac",
+     80569
+    ],
+    [
+     "CP80/Samples/063-D#4-PP.flac",
+     106753
+    ],
+    [
+     "CP80/Samples/065-F4-PP.flac",
+     85116
+    ],
+    [
+     "CP80/Samples/068-G#4-PP.flac",
+     77554
+    ],
+    [
+     "CP80/Samples/072-C5-PP.flac",
+     129307
+    ],
+    [
+     "CP80/Samples/080-G#5-PP.flac",
+     75848
+    ],
+    [
+     "CP80/Samples/085-C#6-PP.flac",
+     64153
+    ],
+    [
+     "CP80/Samples/091-G6-PP.flac",
+     76534
+    ],
+    [
+     "CP80/Samples/097-C#7-PP.flac",
+     59475
+    ],
+    [
+     "CP80/Samples/102-F#7-PP.flac",
+     53542
+    ],
+    [
+     "CP80/Samples/107-B7-PP.flac",
+     53725
+    ],
+    [
+     "CP80/Samples/027-D#1-MP.flac",
+     129726
+    ],
+    [
+     "CP80/Samples/034-A#1-MP.flac",
+     105278
+    ],
+    [
+     "CP80/Samples/042-F#2-MP.flac",
+     203963
+    ],
+    [
+     "CP80/Samples/046-A#2-MP.flac",
+     206834
+    ],
+    [
+     "CP80/Samples/050-D3-MP.flac",
+     263530
+    ],
+    [
+     "CP80/Samples/053-F3-MP.flac",
+     160972
+    ],
+    [
+     "CP80/Samples/057-A3-MP.flac",
+     124219
+    ],
+    [
+     "CP80/Samples/060-C4-MP.flac",
+     132047
+    ],
+    [
+     "CP80/Samples/063-D#4-MP.flac",
+     152149
+    ],
+    [
+     "CP80/Samples/065-F4-MP.flac",
+     163191
+    ],
+    [
+     "CP80/Samples/068-G#4-MP.flac",
+     104058
+    ],
+    [
+     "CP80/Samples/072-C5-MP.flac",
+     140112
+    ],
+    [
+     "CP80/Samples/076-E5-MP.flac",
+     78482
+    ],
+    [
+     "CP80/Samples/080-G#5-MP.flac",
+     67863
+    ],
+    [
+     "CP80/Samples/082-A#5-MP.flac",
+     87583
+    ],
+    [
+     "CP80/Samples/085-C#6-MP.flac",
+     100393
+    ],
+    [
+     "CP80/Samples/088-E6-MP.flac",
+     94765
+    ],
+    [
+     "CP80/Samples/091-G6-MP.flac",
+     93296
+    ],
+    [
+     "CP80/Samples/095-B6-MP.flac",
+     78490
+    ],
+    [
+     "CP80/Samples/097-C#7-MP.flac",
+     66476
+    ],
+    [
+     "CP80/Samples/102-F#7-MP.flac",
+     58605
+    ],
+    [
+     "CP80/Samples/107-B7-MP.flac",
+     40884
+    ],
+    [
+     "CP80/Samples/027-D#1-F.flac",
+     229469
+    ],
+    [
+     "CP80/Samples/035-B1-F.flac",
+     270904
+    ],
+    [
+     "CP80/Samples/042-F#2-F.flac",
+     223839
+    ],
+    [
+     "CP80/Samples/046-A#2-F.flac",
+     204849
+    ],
+    [
+     "CP80/Samples/050-D3-F.flac",
+     297795
+    ],
+    [
+     "CP80/Samples/053-F3-F.flac",
+     177203
+    ],
+    [
+     "CP80/Samples/057-A3-F.flac",
+     181651
+    ],
+    [
+     "CP80/Samples/060-C4-F.flac",
+     190989
+    ],
+    [
+     "CP80/Samples/063-D#4-F.flac",
+     176990
+    ],
+    [
+     "CP80/Samples/065-F4-F.flac",
+     135815
+    ],
+    [
+     "CP80/Samples/068-G#4-F.flac",
+     119239
+    ],
+    [
+     "CP80/Samples/072-C5-F.flac",
+     173869
+    ],
+    [
+     "CP80/Samples/076-E5-F.flac",
+     84730
+    ],
+    [
+     "CP80/Samples/080-G#5-F.flac",
+     83739
+    ],
+    [
+     "CP80/Samples/082-A#5-F.flac",
+     102847
+    ],
+    [
+     "CP80/Samples/085-C#6-F.flac",
+     106288
+    ],
+    [
+     "CP80/Samples/088-E6-F.flac",
+     73833
+    ],
+    [
+     "CP80/Samples/091-G6-F.flac",
+     66956
+    ],
+    [
+     "CP80/Samples/095-B6-F.flac",
+     75765
+    ],
+    [
+     "CP80/Samples/097-C#7-F.flac",
+     84141
+    ],
+    [
+     "CP80/Samples/102-F#7-F.flac",
+     58293
+    ],
+    [
+     "CP80/Samples/107-B7-F.flac",
+     58857
+    ],
+    [
+     "CP80/Samples/027-D#1-FF.flac",
+     270473
+    ],
+    [
+     "CP80/Samples/035-B1-FF.flac",
+     185675
+    ],
+    [
+     "CP80/Samples/042-F#2-FF.flac",
+     183831
+    ],
+    [
+     "CP80/Samples/046-A#2-FF.flac",
+     234958
+    ],
+    [
+     "CP80/Samples/050-D3-FF.flac",
+     506462
+    ],
+    [
+     "CP80/Samples/053-F3-FF.flac",
+     200172
+    ],
+    [
+     "CP80/Samples/057-A3-FF.flac",
+     234901
+    ],
+    [
+     "CP80/Samples/060-C4-FF.flac",
+     196119
+    ],
+    [
+     "CP80/Samples/063-D#4-FF.flac",
+     219171
+    ],
+    [
+     "CP80/Samples/065-F4-FF.flac",
+     190637
+    ],
+    [
+     "CP80/Samples/068-G#4-FF.flac",
+     178578
+    ],
+    [
+     "CP80/Samples/072-C5-FF.flac",
+     169343
+    ],
+    [
+     "CP80/Samples/076-E5-FF.flac",
+     106493
+    ],
+    [
+     "CP80/Samples/080-G#5-FF.flac",
+     93651
+    ],
+    [
+     "CP80/Samples/082-A#5-FF.flac",
+     126891
+    ],
+    [
+     "CP80/Samples/085-C#6-FF.flac",
+     122594
+    ],
+    [
+     "CP80/Samples/088-E6-FF.flac",
+     128409
+    ],
+    [
+     "CP80/Samples/091-G6-FF.flac",
+     107526
+    ],
+    [
+     "CP80/Samples/095-B6-FF.flac",
+     65426
+    ],
+    [
+     "CP80/Samples/097-C#7-FF.flac",
+     78100
+    ],
+    [
+     "CP80/Samples/102-F#7-FF.flac",
+     73055
+    ],
+    [
+     "CP80/Samples/107-B7-FF.flac",
+     62433
+    ]
+   ],
+   "bytes": 11012270,
+   "low_key": 21,
+   "high_key": 108
+  },
+  "hohner_pianet": {
+   "files": [
+    [
+     "Pianet T/Pianet T.sfz",
+     5334
+    ],
+    [
+     "Pianet T/Samples/29_F1_P.flac",
+     647177
+    ],
+    [
+     "Pianet T/Samples/33_A1_P.flac",
+     466932
+    ],
+    [
+     "Pianet T/Samples/37_C#2_P.flac",
+     365694
+    ],
+    [
+     "Pianet T/Samples/41_F2_P.flac",
+     294158
+    ],
+    [
+     "Pianet T/Samples/45_A2_P.flac",
+     284619
+    ],
+    [
+     "Pianet T/Samples/49_C#3_P.flac",
+     277358
+    ],
+    [
+     "Pianet T/Samples/52_E3_P.flac",
+     235799
+    ],
+    [
+     "Pianet T/Samples/57_A3_P.flac",
+     265167
+    ],
+    [
+     "Pianet T/Samples/61_C#4_P.flac",
+     212004
+    ],
+    [
+     "Pianet T/Samples/65_F4_P.flac",
+     157540
+    ],
+    [
+     "Pianet T/Samples/69_A4_P.flac",
+     144325
+    ],
+    [
+     "Pianet T/Samples/73_C#5_P.flac",
+     150197
+    ],
+    [
+     "Pianet T/Samples/77_F5_P.flac",
+     106330
+    ],
+    [
+     "Pianet T/Samples/81_A5_P.flac",
+     123349
+    ],
+    [
+     "Pianet T/Samples/85_C#6_P.flac",
+     95101
+    ],
+    [
+     "Pianet T/Samples/88_E6_P.flac",
+     64441
+    ],
+    [
+     "Pianet T/Samples/29_F1_FF.flac",
+     610186
+    ],
+    [
+     "Pianet T/Samples/33_A1_FF.flac",
+     505871
+    ],
+    [
+     "Pianet T/Samples/37_C#2_FF.flac",
+     320302
+    ],
+    [
+     "Pianet T/Samples/41_F2_FF.flac",
+     280441
+    ],
+    [
+     "Pianet T/Samples/45_A2_FF.flac",
+     259508
+    ],
+    [
+     "Pianet T/Samples/47_B2_FF.flac",
+     307765
+    ],
+    [
+     "Pianet T/Samples/49_C#3_FF.flac",
+     239383
+    ],
+    [
+     "Pianet T/Samples/53_F3_FF.flac",
+     148301
+    ],
+    [
+     "Pianet T/Samples/57_A3_FF.flac",
+     280356
+    ],
+    [
+     "Pianet T/Samples/61_C#4_FF.flac",
+     249248
+    ],
+    [
+     "Pianet T/Samples/65_F4_FF.flac",
+     179811
+    ],
+    [
+     "Pianet T/Samples/69_A4_FF.flac",
+     117369
+    ],
+    [
+     "Pianet T/Samples/73_C#5_FF.flac",
+     148957
+    ],
+    [
+     "Pianet T/Samples/77_F5_FF.flac",
+     107843
+    ],
+    [
+     "Pianet T/Samples/81_A5_FF.flac",
+     82942
+    ],
+    [
+     "Pianet T/Samples/85_C#6_FF.flac",
+     84145
+    ],
+    [
+     "Pianet T/Samples/88_E6_FF.flac",
+     42398
+    ],
+    [
+     "Pianet T/Samples/29_F1_release.flac",
+     13525
+    ],
+    [
+     "Pianet T/Samples/33_A1_release.flac",
+     12221
+    ],
+    [
+     "Pianet T/Samples/37_C#2_release.flac",
+     10664
+    ],
+    [
+     "Pianet T/Samples/41_F2_release.flac",
+     11438
+    ],
+    [
+     "Pianet T/Samples/45_A2_release.flac",
+     12024
+    ],
+    [
+     "Pianet T/Samples/49_C#3_release.flac",
+     12998
+    ],
+    [
+     "Pianet T/Samples/53_F3_release.flac",
+     11422
+    ],
+    [
+     "Pianet T/Samples/57_A3_release.flac",
+     11288
+    ],
+    [
+     "Pianet T/Samples/61_C#4_release.flac",
+     12310
+    ],
+    [
+     "Pianet T/Samples/65_F4_release.flac",
+     12233
+    ],
+    [
+     "Pianet T/Samples/69_A4_release.flac",
+     11795
+    ],
+    [
+     "Pianet T/Samples/73_C#5_release.flac",
+     12304
+    ],
+    [
+     "Pianet T/Samples/77_F5_release.flac",
+     11892
+    ],
+    [
+     "Pianet T/Samples/81_A5_release.flac",
+     10085
+    ],
+    [
+     "Pianet T/Samples/85_C#6_release.flac",
+     13723
+    ],
+    [
+     "Pianet T/Samples/88_E6_release.flac",
+     14284
+    ]
+   ],
+   "bytes": 8054557,
+   "low_key": 29,
+   "high_key": 88
+  }
+ }
+}

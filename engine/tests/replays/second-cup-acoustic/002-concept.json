@@ -1,0 +1,77 @@
+{
+  "agent": "concept",
+  "reply": {
+    "title": "Second Cup",
+    "genre": "Coffeehouse",
+    "theme": "Rain on the caf\u00e9 window, a second cup of coffee, and nowhere you need to be.",
+    "mood": "cosy, warm, unhurried",
+    "key": "G major",
+    "tempo": 80,
+    "lead": "cello",
+    "arc": "Guitar alone, the cello sings the tune, piano takes a turn while a shaker joins, the tune returns, and the guitar ends it alone.",
+    "parts": [
+      {
+        "name": "guitar",
+        "instrument": "steel_guitar",
+        "role": "fingerpicked chords, the heart of the track",
+        "mix": {
+          "volume_db": -8,
+          "pan": -0.2,
+          "reverb": 0.3,
+          "delay": 0.0,
+          "lowpass_hz": 10000
+        }
+      },
+      {
+        "name": "cello",
+        "instrument": "cello",
+        "role": "lead: warm, singing melody",
+        "mix": {
+          "volume_db": -9,
+          "pan": 0.15,
+          "reverb": 0.45,
+          "delay": 0.0,
+          "lowpass_hz": 7000
+        }
+      },
+      {
+        "name": "piano",
+        "instrument": "grand_piano",
+        "role": "second voice: the B melody and soft answers",
+        "mix": {
+          "volume_db": -12,
+          "pan": 0.25,
+          "reverb": 0.4,
+          "delay": 0.0,
+          "lowpass_hz": 8000
+        }
+      },
+      {
+        "name": "bass",
+        "instrument": "acoustic_bass",
+        "role": "round roots and fifths",
+        "mix": {
+          "volume_db": -11,
+          "pan": 0.0,
+          "reverb": 0.15,
+          "delay": 0.0,
+          "lowpass_hz": 1500
+        }
+      },
+      {
+        "name": "shaker",
+        "instrument": "drum_kit",
+        "role": "a light shaker pulse in the middle",
+        "mix": {
+          "volume_db": -21,
+          "pan": 0.4,
+          "reverb": 0.2,
+          "delay": 0.0,
+          "lowpass_hz": 12000
+        }
+      }
+    ],
+    "motif": "B3 0 2 58\nA3 2 1 52\nG3 3 1 50\nE4 4 3 60\nD4 7 1 52",
+    "digest": "Coffeehouse in G major, 80 BPM: fingerpicked steel guitar, cello melody, piano middle with a light shaker, acoustic bass."
+  }
+}

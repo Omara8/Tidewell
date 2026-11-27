@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "accept",
+    "section": "Outro",
+    "message": "",
+    "reason": "The Critic accepts the Outro."
+  }
+}

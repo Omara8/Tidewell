@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "structure",
+    "section": null,
+    "message": "Budget is 72 bars. Let the hand drums enter after a short intro, give the middle a softer flute section with lighter drums, a drumless breather, then the theme again and an outro that thins out.",
+    "reason": "Concept set; split the bar budget."
+  }
+}

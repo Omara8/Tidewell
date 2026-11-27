@@ -1,0 +1,89 @@
+{
+  "agent": "concept",
+  "reply": {
+    "title": "Where the Tide Sleeps",
+    "genre": "Ambient",
+    "theme": "A quiet shore after midnight: slow waves roll in under a warm piano that hums like a distant lighthouse.",
+    "mood": "calm, warm, unhurried",
+    "key": "D major",
+    "tempo": 61,
+    "lead": "piano",
+    "arc": "Waves alone, then pad and a hint of the motif; the theme settles in, lifts gently with strings, returns, and fades back to the sea.",
+    "parts": [
+      {
+        "name": "waves",
+        "instrument": "ocean_waves",
+        "role": "the sea: slow overlapping waves under everything",
+        "mix": {
+          "volume_db": -9,
+          "pan": 0.0,
+          "reverb": 0.15,
+          "delay": 0.0,
+          "lowpass_hz": 9000
+        }
+      },
+      {
+        "name": "pad",
+        "instrument": "warm_pad",
+        "role": "warm sustained harmony, the bed of the track",
+        "mix": {
+          "volume_db": -13,
+          "pan": 0.0,
+          "reverb": 0.7,
+          "delay": 0.0,
+          "lowpass_hz": 4500
+        }
+      },
+      {
+        "name": "piano",
+        "instrument": "grand_piano",
+        "role": "lead: the soft motif and its answers",
+        "mix": {
+          "volume_db": -8,
+          "pan": -0.12,
+          "reverb": 0.6,
+          "delay": 0.12,
+          "lowpass_hz": 7000
+        }
+      },
+      {
+        "name": "bass",
+        "instrument": "fretless_bass",
+        "role": "soft low roots, one note per chord",
+        "mix": {
+          "volume_db": -15,
+          "pan": 0.0,
+          "reverb": 0.3,
+          "delay": 0.0,
+          "lowpass_hz": 1200
+        }
+      },
+      {
+        "name": "strings",
+        "instrument": "slow_strings",
+        "role": "gentle lift in the middle section",
+        "mix": {
+          "volume_db": -17,
+          "pan": 0.18,
+          "reverb": 0.75,
+          "delay": 0.0,
+          "lowpass_hz": 6000
+        }
+      },
+      {
+        "name": "crystal",
+        "instrument": "crystal",
+        "role": "rare high sparkles, moonlight on the water",
+        "mix": {
+          "volume_db": -22,
+          "pan": 0.35,
+          "reverb": 0.85,
+          "delay": 0.45,
+          "lowpass_hz": 9000
+        }
+      }
+    ],
+    "motif": "F#5 0 1.5 60\nE5 1.5 0.5 52\nD5 2 2 56\nA4 4 1 48\nB4 5 1 50\nA4 6 2 54",
+    "digest": "Ambient night shore in D major, 61 BPM: ocean waves, warm pad, felt piano motif F#-E-D, strings lift in the middle."
+  }
+}

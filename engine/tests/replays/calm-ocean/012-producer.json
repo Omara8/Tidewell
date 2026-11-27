@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "A",
+    "message": "Check the motif is clear and the second half develops it without getting busy.",
+    "reason": "A needs review."
+  }
+}

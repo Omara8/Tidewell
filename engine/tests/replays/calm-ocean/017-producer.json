@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "B",
+    "message": "Check the lift stays calm enough for background listening.",
+    "reason": "B needs review."
+  }
+}

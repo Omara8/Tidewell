@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "structure",
+    "section": null,
+    "message": "Budget is 64 bars. Guitar-only intro, the cello tune, a piano-led middle on a new progression, the tune again, a short guitar outro.",
+    "reason": "Concept set; split the bar budget."
+  }
+}

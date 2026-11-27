@@ -1,0 +1,209 @@
+<p align="center"><img src="art/tidewell-hero.svg" alt="Tidewell: Claude produces the music. Every track is yours." width="100%"></p>
+
+<p align="center"><b>Free and open source</b> · Windows · macOS · Linux · 86 genres · <a href="#your-music-is-yours">Every track you make is yours</a> · <a href="#support-tidewell">Support Tidewell</a></p>
+
+# Tidewell
+
+Tidewell makes full instrumental tracks in any style: sleep music, lo-fi for studying, metal for a workout video, a boss
+fight for your game, Arabic pop, a waltz. You say what you're making and pick a length; Claude produces the track like a
+real producer would. It writes the parts, listens back, fixes what sounds off, and hands you a finished, mastered track
+to keep.
+
+No vocals, no stock loops, no subscription to Tidewell itself. It runs on your own computer with your own Claude plan.
+
+## What you get
+
+- **Any genre, any energy.** 86 genres from ambient and lo-fi to nu metal, techno, trap, big band, flamenco, Arabic classical and film trailers, in any time signature (3/4, 6/8, 7/8…), with swing, key changes and maqam quarter tones.
+- **Full tracks at the length you ask for**, from a minute to as long as you need, mastered to YouTube loudness.
+- **A producer, not a random generator.** A team of Claude agents shapes the idea, writes each section, reviews it and fixes it before anything plays.
+- **Played, not programmed.** The agents write how every note is played: sustain pedal, swells and fades, bends, slides, vibrato, strums, ghost notes, flams and rolls. Every player has a feel (laid back, on top, loose), the band breathes together, and tempo can push, pull and slow into the ending.
+- **Mixed like a record.** One shared room, EQ, compression, tape warmth, width and sidechain per instrument, and a Mixer agent that listens to the measured mix after every render and fixes what's off.
+- **Aim for a sound you love.** Give a reference track (any song or screen recording) and Tidewell measures its tempo, key, busyness, tone, width and dynamics for the agents to aim for.
+- **Say it your way.** Describe what you're making ("a head banger like Linkin Park", "rain for studying") and Claude suggests genres, instruments and length.
+- **Standard or realistic sound.** The built-in sounds always work; download free realistic libraries (orchestra, pianos, guitars, drums, Arabic percussion…) only for the instruments you want.
+- **You choose the license.** Limit a track to sounds you can sell with no credit, and every track is tagged with what you may do with it.
+- **Watch it being made**, and send notes to the agents while they work ("keep the bass lower").
+- **Change what you don't like, in your own words.** Pin notes to the whole track, a section or a time ("it gets boring here") or be exact ("bar 34, bass, drop the ghost note"); the Listener shows you exactly what it will change before anything is rewritten.
+- **Everything you need to publish:** WAV, FLAC or MP3 at 44.1 or 48 kHz, MIDI, and a separate audio file for each instrument, all named after your track.
+- **Every track is yours** to use, publish and monetize. See [Your music is yours](#your-music-is-yours).
+
+## What you need
+
+| | Why | Get it |
+| --- | --- | --- |
+| A Claude plan with Claude Code, signed in | Claude produces every track on your own plan; no API key needed | [Claude Code](https://code.claude.com/docs/en/overview) |
+| Python 3.11 or newer (3.13 recommended) | Runs Tidewell's sound engine | [python.org](https://www.python.org/downloads/) |
+| Rust | Builds the Tidewell window the first time | [rustup.rs](https://rustup.rs) |
+
+Windows 10/11, macOS (Apple Silicon or Intel) or Linux. On Windows, Rust also needs the Visual Studio C++ Build Tools
+(the Rust installer offers them). On macOS, run `xcode-select --install` once if you never have.
+
+## Install and open
+
+1. Download Tidewell: the green **Code** button on GitHub › **Download ZIP** (then unzip it), or `git clone` the repository.
+2. Open a terminal in the Tidewell folder and run:
+
+| Your computer | Command | If that command isn't found |
+| --- | --- | --- |
+| Windows | `py run.py` | `python run.py` |
+| macOS | `python3 run.py` | `python run.py` |
+| Linux | `python3 run.py` | `python run.py` |
+
+The first time takes a few minutes while Tidewell sets itself up; after that the same command opens it straight away.
+
+### What Tidewell sets up on the first run
+
+Nothing is installed into your system without telling you, and everything stays inside the Tidewell folder unless noted.
+
+| What | Where | Why |
+| --- | --- | --- |
+| Tidewell's own Python environment and its packages (audio maths, effects, loudness, MP3, WAV and MIDI writers) | `engine/.venv` inside the Tidewell folder | So Tidewell never touches your system Python |
+| FluidSynth, the synthesiser that plays the built-in instruments | Windows: downloaded into the Tidewell folder. macOS: asks first, then installs it with Homebrew. Linux: tells you the package to install | Turns the written notes into sound |
+| The desktop window's building blocks (Rust crates) | Rust's own cache and the Tidewell folder | Builds the app window once |
+| Your tracks, library and settings | A **Tidewell** folder in your home folder | Where your music lives (you can choose another folder in Settings) |
+
+The built-in instrument sounds come with Tidewell, including one realistic sound that needs no download: a Martin HD28
+steel-string acoustic guitar (CC0, 3 MB). The sfizz player it needs is fetched the first time it plays. Realistic sound
+libraries are optional: nothing is downloaded until you pick instruments in **Settings › Sound libraries**, and they go
+into a folder you choose (see below).
+
+## Making a track
+
+**New track.** It starts blank: only **Free only** is picked. **Generate** stays off until you've filled in what a track
+needs (a length, Standard or Realistic sound, at least one genre); the bar at the bottom says what's still missing.
+
+1. **License** (at the top): **Free only** (sell the track anywhere, no credit needed), **Free + credit** (also sounds that ask to be credited; Tidewell writes the credit lines for you) or **Anything installed** (your own plugins and libraries too; check their terms). Everything below only offers sounds this choice allows.
+2. **What are you making?** A mood, a use, a style or an artist, in your own words, then **Suggest settings**: Claude proposes genres, instruments and a length, which you can use or ignore. The track itself is always original. Optionally add a **Reference track** (WAV, FLAC, MP3, M4A or a screen recording): Tidewell measures it and the agents aim for its tempo, key and sound, never its melodies.
+3. **Length and sound:** the length range, and **Standard** or **Realistic** sound.
+4. **Genres:** pick one or several (search them, or **Show all 86 genres**).
+5. **Instruments** (optional): search, or **Browse all**; instruments with a real recorded sound say **Realistic**. Once you pick some, choose **Use these, add others if needed** or **Only these**.
+6. **Export:** one line from Settings (e.g. WAV + MP3 320 · 48 kHz · 24-bit); **Change** sets the files, sample rate and bit depth for this track only.
+
+Press **Generate**. **Reset all** (top right) clears every choice; **Undo** in the message at the bottom brings them back.
+
+**Producing.** The well fills up as the track comes together, and the steps (Concept, Structure, Sections, Audio,
+Ready) tick off one by one; **Activity** (closed until you open it) lists everything the agents did, newest first. After the audio is built, the **Mixer** listens to the measured mix and adjusts it (up to 3 rounds, set in Settings). At the top you see which agent is working, for how long
+and what it's doing, from the first idea through every section to building the audio. Type a note there to steer the
+agents. While the audio is built, you see which sound each part plays; on a Realistic track, parts with no realistic
+library downloaded say they use the standard sound. If something goes wrong, a red panel tells you where it stopped and
+what to do.
+
+**Stop and Resume.** Press **Stop** any time. A stopped track, or one that failed or was cut off when Tidewell closed,
+can be picked up later with **Resume** (on the track's page or in the Library). Finished sections stay, and every agent
+remembers what it already did.
+
+**Your track.** When it's done, Tidewell opens the track so you can listen first. If you were working in another
+window, a notification tells you it's ready. Claude suggests a name; keep it or rename it right away, or any time later
+(the files are renamed too). On the track's page:
+
+- the waveform is colored by section, with a chip per section; the chip playing shows a small play icon. Click a section (chip or waveform) to play it from its start; click it again to clear it;
+- under the name: genre, length, key, time signature and tempo, the **Version** menu, the license tag and the status. Click the name (or the pencil) to rename;
+- **Open files** opens the track's folder; **Files** lists the WAV, FLAC, MP3, MIDI, stems and the **Credits** file (when a sound asks to be credited);
+- **Notes for the producer:** write what you hear and pin it to the **Whole track**, a section (its chip) or **a time** (type it, e.g. 1:03, or **Use the playing position**), then **Send to the Listener** (it replies in **Plain words** or **Musical detail**). It shows **Here's what I'll change**: your notes once at the top, then each change with its section, bars, time and instrument. Answer its question if it has one, drop anything you don't want, then **Proceed**, **Edit notes** or **Cancel**;
+- **Render again** plays and mixes the track again from its notes with Tidewell's latest sounds and fixes. Nothing is replaced: each render gets its own folder (v1, v1-render2, v1-render3, …), and the **Version** menu lists every version and render with **Show files** and **Restore**;
+- **⋮** has **Use as template** (start a new track with the same settings) and **Rename**.
+
+**Library.** All your tracks in one place. Search, filter by the genres your tracks use, and click a row to open it.
+Each row's **⋮** has **Resume** (for an unfinished track), **Rename** and **Use as template**: press **Generate** without
+changes for a similar track, or tweak a few settings first.
+
+**Settings.** Six tabs, and every change saves as you make it: **Claude**, **Agents** (one model for all agents, or
+**Choose per agent**), **Producer** (review rounds before Tidewell asks you, Mixer rounds, past tracks the producer reads),
+**Notifications**, **Sound and export** (your own VST3/AU plugins and their license tags, default files, sample rate,
+loudness, where tracks are saved) and **Sound libraries**.
+
+### Sound libraries (optional)
+
+Realistic instruments recorded by real players, played by the free [sfizz](https://sfz.tools/sfizz/) player.
+
+1. In **Settings › Sound libraries**, press **Browse…** and pick a folder for them (or type its path and press **Use this folder**). Pick one outside the Tidewell folder, and preferably not on your system drive (C: on Windows): libraries can take a few GB. Tidewell never picks one for you.
+2. Each library has one button: **Download** (or **Download all N**), or **Remove** once it's downloaded. **Show the instruments** lists them, each with its own **Download** or **Remove** (2 MB to about 750 MB each). To pick from several libraries at once, press **Select several**, tick the instruments (or **Select all**) and press **Download N selected**. They download one after another; you can cancel and resume.
+3. The first download also fetches sfizz (Windows and Intel Macs), or builds it on Linux and Apple Silicon Macs (needs `cmake` and a C++ compiler, about two minutes; on Linux you can also install your distribution's `sfizz` package). Realistic instruments play in full 32-bit float, like the rest of the mix.
+
+Then choose **Realistic** on New track: every part with a downloaded instrument that covers its sound plays the realistic
+one, and the rest keep the standard sound.
+
+| Library | What's in it | License tag |
+| --- | --- | --- |
+| VS Chamber Orchestra 2 CE (Versilian Studios) | 25 orchestral instruments: string sections, solo violin, contrabass, harp, brass, woodwinds, upright piano, organ, timpani, mallets, bells | Free (CC0) |
+| Arabic percussion (from the Versilian Community Sample Library) | Darbuka, frame drum, finger cymbals | Free (CC0) |
+| Virtuosity Drums · Big Rusty Drums | Acoustic kit (jazz, pop, funk) · big rock kit | Free (CC0) |
+| Splendid Grand Piano · Osiris Piano | Steinway grand · Osiris piano | Free (public domain · CC0) |
+| Black And Green Guitars | Gretsch and Hofner electric guitars, clean or through Tidewell's crunch and high-gain amp | Free (CC0) |
+| Shinyguitar | Archtop guitar recorded acoustically with a microphone (fingerpicking, chords; chill and jazz), 230 MB | Free (CC0) |
+| Black And Blue Basses · Meatbass · Karoryfer x bigcat cello · Bear Sax · jSteelDrum | Electric bass, double bass, cello, baritone sax, steel drum | Free (CC0 · Unlicense) |
+| jRhodes3d · Emilyguitar · Weresax | Rhodes Mark I electric piano · flatwound electric guitar through Tidewell's clean amp (jazz, soul) · alto sax | Free (music made with them is CC0) |
+| Erhu · Hungarian zither | Chinese two-string fiddle · zither strummed over G drones | Free (CC0) |
+| Salamander Grand Piano v3 · Naked Drums · MTG Solo Saxophones | Yamaha grand, multi-mic drum kit, soprano to baritone saxes | Needs credit (CC BY) |
+| Greg Sullivan's E-Pianos · G-Town Church mandolin | Wurlitzer EP200, Yamaha CP80, Hohner Pianet T · mandolin | Needs credit (CC BY 3.0 · CC Sampling Plus) |
+
+**Built in, no download:** Martin HD28 steel-string acoustic guitar (Discord SFZ GM bank, by Jeff Learman), Free (CC0).
+On a Realistic track it plays every steel-string guitar part.
+
+**Your own libraries:** press **Add library** and pick any folder of SFZ instruments you have, give it a name, a license
+tag and (if its license asks) a credit line. You are responsible for what its license allows.
+
+## What's included
+
+- **86 genres in 11 groups:** calm and ambient, chill and lo-fi, rock and metal, electronic, hip-hop, pop, funk and soul, jazz, blues and country, Latin and world (including Arabic pop and Arabic classical), classical, film and games, and functional music (workout, corporate, kids, comedy).
+- **277 built-in sounds:** all 128 General MIDI instruments (organs, overdriven and distorted guitars, slap bass, brass section, fiddle, shamisen, bagpipe…), 133 variation sounds (ukulele, mandolin, 12-string, funk and wah guitar, acid and techno bass, supersaw, full orchestra, tin whistles, castanets…), 13 drum kits (including Power, Electronic, Dance and 808/909), and textures: ocean waves, rain and vinyl crackle.
+- **22 optional realistic libraries** (above), downloaded instrument by instrument.
+- **Your own plugins:** turn them on in Settings and Tidewell can use your VST3 or AU instruments too.
+
+### Free plugins that work well with Tidewell
+
+Tidewell plays 64-bit **VST3** (and AU on macOS) instruments. These are free, and their makers allow you to sell music made with them. Tag them **Free** in Settings once installed.
+
+| Plugin | What it is | License | Get it |
+| --- | --- | --- | --- |
+| Surge XT | Huge hybrid synth: pads, leads, basses, FX | GPL-3.0; its FAQ says the music you make with it is yours to sell | [surge-synthesizer.github.io](https://surge-synthesizer.github.io/) |
+| Vital (Basic, free) | Wavetable synth for EDM, pop and film sounds | Free plan; music made with it may be used commercially | [vital.audio](https://vital.audio/) |
+| Odin 2 | Analog-style synth: warm basses, leads, pads | GPL-3.0 | [thewavewarden.com/odin2](https://thewavewarden.com/odin2) |
+| Dexed | Yamaha DX7 FM synth: 80s electric pianos, bells, basses | GPL-3.0 | [asb2m10.github.io/dexed](https://asb2m10.github.io/dexed/) |
+| Splice INSTRUMENT (formerly Spitfire LABS) | Free sampled instruments: soft pianos, strings, choirs and more | Royalty free; commercial recordings are allowed | [splice.com/instrument](https://splice.com/instrument) |
+
+Always check a plugin's own license page before you sell music made with it; licenses can change.
+
+## Your music is yours
+
+Tidewell is free and open source, and it always will be. Nothing you make with it belongs to this project.
+
+| What | Who owns it, and what you may do |
+| --- | --- |
+| Tracks you make (WAV, FLAC, MP3, MIDI, stems) | You. With sounds tagged **Free**, use them, publish them, monetize them (YouTube, streams, stores, games, client work) with no credit, fee or permission needed |
+| The built-in instrument sounds (GeneralUser GS 2.0.3) | Their license allows *"full use in music production, including the ability to make profit from musical recordings"* (see `engine/assets/soundfonts/GeneralUser-GS-LICENSE.txt`). Tagged **Free** |
+| Realistic libraries tagged **Free** | CC0, public domain or Unlicense: no credit needed, sell freely |
+| Realistic libraries tagged **Needs credit** | CC BY: sell freely, but credit them. Tidewell writes "*Your track* - credits.txt" next to the track with the exact lines to paste where you publish it |
+| Your own plugins and libraries | Their licenses apply. You choose their tag; untagged plugins count as **Needs license** |
+
+Every track gets the strictest tag among the sounds it used (Free, Needs credit, Needs license or Non-commercial), shown
+on its page and in the Library, so you always know what you may do with it. Pick **Free only** on New track to keep a
+track sellable with no strings attached.
+
+## Troubleshooting
+
+| What you see | What to do |
+| --- | --- |
+| `'py' is not recognized` or `python3: command not found` | Use `python run.py` instead. If that fails too, install Python from [python.org](https://www.python.org/downloads/) and tick **Add python.exe to PATH** on Windows |
+| "Claude Code not ready" in the sidebar | Install Claude Code, run `claude` once in a terminal to sign in, then press **Check again** in Settings |
+| "FluidSynth … could not be loaded" | Run the same command with `--setup` added (for example `py run.py --setup`) to set it up again |
+| `cargo` not found | Install Rust from [rustup.rs](https://rustup.rs), open a new terminal, and run Tidewell again |
+| Linux: the window won't build | Install WebKitGTK 4.1 (`run.py` prints the exact package for your system) |
+| A track failed | Open **Details for troubleshooting** in the red panel and include that text if you report an issue |
+| "Realistic sounds need the sfizz player" | Open **Settings › Sound libraries** and download any instrument; sfizz comes with it. On Linux, install `cmake` and a C++ compiler, or your distribution's `sfizz` package. On Apple Silicon Macs, run `brew install cmake` and `xcode-select --install` |
+| A library download stopped | Press **Download** again: finished files are kept and it picks up where it stopped |
+
+## Uninstall
+
+Delete the Tidewell folder. Your tracks stay in the **Tidewell** folder in your home folder, and any sound libraries
+stay in the folder you picked for them, until you delete those too.
+
+## Contributing
+
+Ideas, bug reports and pull requests are welcome. [DEVELOPING.md](DEVELOPING.md) explains how Tidewell is built, how to
+run its tests and how to add genres and instruments.
+
+## License
+
+Tidewell's code is GPL-3.0-or-later (see [LICENSE](LICENSE)): free to use, study, change and share, and changed
+versions you share must stay open too. The music you make is yours, whatever license the code has.

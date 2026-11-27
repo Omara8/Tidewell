@@ -1,0 +1,89 @@
+{
+  "agent": "concept",
+  "reply": {
+    "title": "Courtyard at Four",
+    "genre": "Chillhop",
+    "theme": "A sunlit courtyard late in the afternoon: someone plays congas in the shade while a Rhodes and a kalimba trade lazy phrases.",
+    "mood": "warm, easy, lightly swinging",
+    "key": "F major",
+    "tempo": 88,
+    "lead": "kalimba",
+    "arc": "Rhodes and shaker open, the congas walk in, the theme grooves, flute takes a softer middle, a drumless breather, the groove returns and thins out.",
+    "parts": [
+      {
+        "name": "congas",
+        "instrument": "drum_kit",
+        "role": "hand drums: congas and bongos carry the groove",
+        "mix": {
+          "volume_db": -7,
+          "pan": -0.15,
+          "reverb": 0.25,
+          "delay": 0.0,
+          "lowpass_hz": 12000
+        }
+      },
+      {
+        "name": "shaker",
+        "instrument": "drum_kit",
+        "role": "swung shaker eighths, the steady pulse",
+        "mix": {
+          "volume_db": -17,
+          "pan": 0.35,
+          "reverb": 0.2,
+          "delay": 0.0,
+          "lowpass_hz": 14000
+        }
+      },
+      {
+        "name": "rhodes",
+        "instrument": "electric_piano",
+        "role": "jazzy 9th and 13th chords, gently pushed",
+        "mix": {
+          "volume_db": -9,
+          "pan": -0.1,
+          "reverb": 0.4,
+          "delay": 0.1,
+          "lowpass_hz": 6000
+        }
+      },
+      {
+        "name": "bass",
+        "instrument": "finger_bass",
+        "role": "round walking roots",
+        "mix": {
+          "volume_db": -9,
+          "pan": 0.0,
+          "reverb": 0.1,
+          "delay": 0.0,
+          "lowpass_hz": 1500
+        }
+      },
+      {
+        "name": "kalimba",
+        "instrument": "kalimba",
+        "role": "lead: the theme and small answers",
+        "mix": {
+          "volume_db": -9,
+          "pan": 0.2,
+          "reverb": 0.45,
+          "delay": 0.25,
+          "lowpass_hz": 9000
+        }
+      },
+      {
+        "name": "flute",
+        "instrument": "flute",
+        "role": "soft long lines in the middle section",
+        "mix": {
+          "volume_db": -13,
+          "pan": 0.25,
+          "reverb": 0.5,
+          "delay": 0.15,
+          "lowpass_hz": 8000
+        }
+      }
+    ],
+    "motif": "C6 0 0.5 70\nA5 0.5 0.5 60\nG5 1 1 64\nF5 2 0.5 58\nG5 2.5 1.5 62\nE5 5 0.5 56\nG5 5.5 0.5 58\nA5 6 2 62",
+    "digest": "Chillhop in F major, 88 BPM: congas, bongos and shaker, Rhodes 9ths, kalimba theme C-A-G, flute middle, drumless bridge."
+  }
+}

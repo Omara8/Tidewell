@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "A",
+    "message": "The tune on cello: singable, long notes, phrases of four bars that answer each other. Bass enters with simple roots and fifths.",
+    "reason": "Next unique section."
+  }
+}

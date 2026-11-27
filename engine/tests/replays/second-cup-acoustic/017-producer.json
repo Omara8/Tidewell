@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "B",
+    "message": "Check the hand-over between piano and cello and that the low end stays clear.",
+    "reason": "B needs review."
+  }
+}

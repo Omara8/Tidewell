@@ -1,0 +1,14 @@
+{
+  "agent": "arranger",
+  "reply": {
+    "section": "Outro",
+    "parts": {
+      "waves": "swell 0 13 64\nswell 9 13 58\nswell 19 14 66\nswell 28 12 56",
+      "pad": "D3 0 8.5 46\nA3 0 8.5 46\nC#4 0 8.5 44\nF#4 0 8.5 44\nD3 8 8.5 42\nG3 8 8.5 42\nB3 8 8.5 40\nF#4 8 8.5 40\nD3 16 16 38\nA3 16 16 38\nE4 16 16 36\nF#4 16 16 36",
+      "piano": "F#5 0 1.5 48\nE5 1.5 0.5 40\nD5 2 2 44\nA4 4 4 40\nD3 0 7.5 32\nB4 10 1 38\nA4 11 1 36\nF#4 12 4 34\nG2 8 7.5 30\nD5 18 6 32\nD3 16 12 28\nA3 16.5 11.5 26",
+      "bass": "D2 0 8 50\nG1 8 8 46\nD2 16 12 42",
+      "crystal": "A6 20 2 28"
+    },
+    "summary": "Motif once more, softer, then thinning fragments; a long Dmaj9 and a last sparkle, with waves carrying on into the fade."
+  }
+}

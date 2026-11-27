@@ -1,0 +1,183 @@
+{
+ "library": "vcsl_arabic_percussion",
+ "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+ "instruments": {
+  "darbuka": {
+   "files": [
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl1_rr1.wav",
+     188300
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl1_rr2.wav",
+     211692
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl2_rr1.wav",
+     221192
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_1_hit_vl2_rr2.wav",
+     215640
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl1_rr1.wav",
+     108392
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl1_rr2.wav",
+     106952
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl2_rr1.wav",
+     128996
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_4_hit_vl2_rr2.wav",
+     114672
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_5_hit_vl1_rr1.wav",
+     95288
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_5_hit_vl1_rr2.wav",
+     112332
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_5_hit_vl2_rr1.wav",
+     98860
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_5_hit_vl2_rr2.wav",
+     106304
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl1_rr1.wav",
+     113988
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl1_rr2.wav",
+     114964
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl2_rr1.wav",
+     103708
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_2_hit_vl2_rr2.wav",
+     109480
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl1_rr1.wav",
+     90756
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl1_rr2.wav",
+     88580
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl2_rr1.wav",
+     91936
+    ],
+    [
+     "Membranophones/Struck Membranophones/Darbuka/Darbuka_3_hit_vl2_rr2.wav",
+     90244
+    ]
+   ],
+   "bytes": 2512276,
+   "low_key": 36,
+   "high_key": 40
+  },
+  "frame_drum": {
+   "files": [
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr1_Sum.wav",
+     659856
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v2_rr2_Sum.wav",
+     607780
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v3_rr1_Sum.wav",
+     637712
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hit_v3_rr2_Sum.wav",
+     575896
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr1_Sum.wav",
+     305388
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v2_rr2_Sum.wav",
+     287200
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v3_rr1_Sum.wav",
+     301668
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_HitMuted_v3_rr2_Sum.wav",
+     326976
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr1_Sum.wav",
+     456272
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v2_rr2_Sum.wav",
+     377260
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v3_rr1_Sum.wav",
+     370992
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hit_v3_rr2_Sum.wav",
+     491912
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr1_Sum.wav",
+     180420
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v2_rr2_Sum.wav",
+     164000
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v3_rr1_Sum.wav",
+     173168
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_HitMuted_v3_rr2_Sum.wav",
+     175876
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumL_Hand_rr1_Sum.wav",
+     205484
+    ],
+    [
+     "Membranophones/Struck Membranophones/Frame Drum/HDrumS_Hand_v1_rr1_Sum.wav",
+     148516
+    ]
+   ],
+   "bytes": 6446376,
+   "low_key": 41,
+   "high_key": 50
+  },
+  "finger_cymbals": {
+   "files": [
+    [
+     "Idiophones/Struck Idiophones/Finger Cymbals/Fing_Cymb.wav",
+     1678354
+    ]
+   ],
+   "bytes": 1678354,
+   "low_key": 53,
+   "high_key": 53
+  }
+ }
+}

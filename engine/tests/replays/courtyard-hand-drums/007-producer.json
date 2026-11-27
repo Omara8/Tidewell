@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "Intro",
+    "message": "Check the entrance of the hand drums feels natural.",
+    "reason": "Intro needs review."
+  }
+}

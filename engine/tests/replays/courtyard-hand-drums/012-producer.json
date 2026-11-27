@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "A",
+    "message": "Check the groove sits well and the theme develops without crowding.",
+    "reason": "A needs review."
+  }
+}

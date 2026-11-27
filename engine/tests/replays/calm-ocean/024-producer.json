@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "Outro",
+    "message": "Let it fade back to the sea: motif fragments over D and G, ending on a long Dmaj9; the last wave should be the last sound.",
+    "reason": "Last unique section (A2 is a repeat of A)."
+  }
+}

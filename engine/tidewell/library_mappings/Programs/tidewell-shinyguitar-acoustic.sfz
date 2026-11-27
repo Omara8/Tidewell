@@ -1,0 +1,61 @@
+// Tidewell's program for Shinyguitar: only its acoustic (microphone) samples of the archtop guitar.
+// Shinyguitar by Karoryfer Samples (D. Smolken), CC0 1.0: https://github.com/sfzinstruments/karoryfer.shinyguitar
+// The <global> settings and curves are Shinyguitar's own (Programs/main.sfz); the mix control starts fully on the
+// microphone, one voice, with a little release noise.
+
+<control>
+default_path=../Samples/
+set_cc7=100
+set_cc10=64
+set_cc100=127
+set_cc101=127
+set_cc103=32
+set_cc105=36
+set_cc106=40
+set_cc107=0
+set_cc108=127
+
+<global>
+amplitude_oncc7=100
+pan=-100
+pan_oncc10=200
+ampeg_attack=0.0002
+offset_oncc112=4400
+
+ampeg_hold=0.3
+ampeg_hold_oncc110=-0.3
+ampeg_hold_curvecc110=8
+ampeg_decay=1
+ampeg_decay_oncc110=-0.9
+ampeg_decay_curvecc110=8
+ampeg_sustain=100
+ampeg_sustain_oncc110=-100
+ampeg_sustain_curvecc110=7
+offset_oncc112=1300
+
+lfo01_pitch_oncc1=14
+lfo01_freq=1
+lfo01_freq_oncc103=6
+lfo01_delay_oncc104=0.3
+lfo01_fade_oncc105=0.5
+
+fil_type=lpf_1p
+cutoff=1250
+resonance=0
+cutoff_oncc101=5000
+
+#include "acoustic_one.sfz"
+#include "acoustic_release.sfz"
+#include "acoustic_noises.sfz"
+
+<curve>curve_index=7
+v000=0
+v032=1
+v127=1
+
+<curve>curve_index=8
+v000=0
+v032=0.5
+v064=0.75
+v096=0.875
+v127=1

@@ -1,0 +1,6 @@
+// Written by Tidewell for samples from the Versilian Community Sample Library (CC0 1.0, https://github.com/sgossner/VCSL).
+// This mapping file is CC0 too.
+// key 53
+<control>
+default_path=
+<region> key=53 loop_mode=one_shot amp_veltrack=70 volume=12 sample=Idiophones/Struck Idiophones/Finger Cymbals/Fing_Cymb.wav

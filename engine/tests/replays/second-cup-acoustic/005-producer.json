@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "Intro",
+    "message": "Guitar alone for four bars of the A progression, then the cello hints at the tune, softly.",
+    "reason": "First unique section."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "B",
+    "message": "Review the lighter congas.",
+    "reason": "Fixer applied round 1."
+  }
+}

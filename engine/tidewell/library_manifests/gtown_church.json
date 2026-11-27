@@ -1,0 +1,73 @@
+{
+ "library": "gtown_church",
+ "commit": "6a1454ad43c24a91b1a55ae053dd8b0e148969e4",
+ "instruments": {
+  "gtown_mandolin": {
+   "files": [
+    [
+     "G-Town Church Sampling Project/Mandolin.sfz",
+     2648
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin G3.wav",
+     972884
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin A3#.wav",
+     988832
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin C4#.wav",
+     735316
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin E4.wav",
+     847772
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin G4.wav",
+     642136
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin A4#.wav",
+     610876
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin C5.wav",
+     828684
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin D5#.wav",
+     530904
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin F5#.wav",
+     739412
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin A5.wav",
+     784468
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin C6.wav",
+     668568
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin D6#.wav",
+     790676
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin F6#.wav",
+     760148
+    ],
+    [
+     "G-Town Church Sampling Project/samples/Mandolin/mandolin A6.wav",
+     479196
+    ]
+   ],
+   "bytes": 10382520,
+   "low_key": 48,
+   "high_key": 100
+  }
+ }
+}

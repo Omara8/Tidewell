@@ -1,0 +1,90 @@
+{
+  "agent": "structure",
+  "reply": {
+    "sections": [
+      {
+        "name": "Intro",
+        "bars": 8,
+        "energy": "low",
+        "parts": [
+          "waves",
+          "pad",
+          "piano",
+          "crystal"
+        ],
+        "description": "Waves alone, the pad breathes in, the piano hints at the motif.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "A",
+        "bars": 16,
+        "energy": "low",
+        "parts": [
+          "waves",
+          "pad",
+          "piano",
+          "bass",
+          "crystal"
+        ],
+        "description": "The theme: piano motif and its answer over a slow D-Bm-G-A cycle.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "B",
+        "bars": 12,
+        "energy": "medium",
+        "parts": [
+          "waves",
+          "pad",
+          "piano",
+          "bass",
+          "strings"
+        ],
+        "description": "A gentle lift: strings enter, the melody climbs to A5 and settles.",
+        "repeat_of": null,
+        "variation": null
+      },
+      {
+        "name": "A2",
+        "bars": 16,
+        "energy": "low",
+        "parts": [
+          "waves",
+          "pad",
+          "piano",
+          "bass"
+        ],
+        "description": "The theme returns, lighter: no sparkles, the pad a touch fuller.",
+        "repeat_of": "A",
+        "variation": {
+          "drop_parts": [
+            "crystal"
+          ],
+          "volume_db": {
+            "pad": 1.5,
+            "piano": -1.5
+          },
+          "transpose": 0,
+          "note": "lighter return; the sea and pad carry more"
+        }
+      },
+      {
+        "name": "Outro",
+        "bars": 8,
+        "energy": "low",
+        "parts": [
+          "waves",
+          "pad",
+          "piano",
+          "bass",
+          "crystal"
+        ],
+        "description": "Motif fragments thin out over D and G; the waves have the last word.",
+        "repeat_of": null,
+        "variation": null
+      }
+    ]
+  }
+}

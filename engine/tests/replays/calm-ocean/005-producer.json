@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "Intro",
+    "message": "Start with waves alone for about two bars; let the pad breathe in on D, then G, then A sus. The piano only hints at the motif, very soft.",
+    "reason": "Intro is the first unique section."
+  }
+}

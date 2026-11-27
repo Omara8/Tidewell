@@ -1,0 +1,17 @@
+{
+  "agent": "critic",
+  "reply": {
+    "section": "B",
+    "verdict": "revise",
+    "issues": [
+      {
+        "id": 1,
+        "part": "congas",
+        "bars": "1-16",
+        "problem": "The congas play almost the same busy pattern and volume as in A, with full bongo fills every 4th bar, so the middle does not step back and the flute has to compete with the drums.",
+        "suggestion": "Use a lighter pattern (fewer slaps, softer open tones) and only a small fill at bars 8 and 16."
+      }
+    ],
+    "summary": "One issue: the hand drums are as busy as in A, so B does not feel softer."
+  }
+}

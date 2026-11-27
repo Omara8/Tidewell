@@ -1,0 +1,12 @@
+numpy>=2.0
+scipy>=1.13
+pretty_midi>=0.2.10
+mido>=1.3
+pyfluidsynth>=1.3.4
+pedalboard>=0.9
+pyloudnorm>=0.1.1
+lameenc>=1.7
+soundfile>=0.12
+av>=12  # PyAV: reads reference tracks soundfile cannot (M4A, AAC, MP4 and other screen recordings)
+pytest>=8
+matplotlib>=3.8

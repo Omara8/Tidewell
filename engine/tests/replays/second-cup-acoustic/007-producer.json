@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "Intro",
+    "message": "Check the guitar alone is inviting and the cello entrance is gentle.",
+    "reason": "Intro needs review."
+  }
+}

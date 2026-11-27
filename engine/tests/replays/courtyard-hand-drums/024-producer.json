@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "arrange",
+    "section": "Bridge",
+    "message": "A drumless breather: only shaker, Rhodes, bass and the kalimba playing the motif slowly over Dm9-Bbmaj9-Gm9-C13sus-C13, leading back into A.",
+    "reason": "Next unique section."
+  }
+}

@@ -1,0 +1,941 @@
+{
+ "library": "splendid_grand_piano",
+ "commit": "1c595d827b7fd7f0be3134aaed0f90b3662a09cf",
+ "instruments": {
+  "splendid_grand": {
+   "files": [
+    [
+     "Splendid Grand Piano.sfz",
+     2321
+    ],
+    [
+     "Data/Res.txt",
+     4158
+    ],
+    [
+     "Data/PP.txt",
+     5710
+    ],
+    [
+     "Data/MP.txt",
+     5695
+    ],
+    [
+     "Data/MF.txt",
+     5685
+    ],
+    [
+     "Data/FF.txt",
+     5201
+    ],
+    [
+     "Samples/PP A0.flac",
+     532634
+    ],
+    [
+     "Samples/PP B0.flac",
+     527366
+    ],
+    [
+     "Samples/PP C#1.flac",
+     525192
+    ],
+    [
+     "Samples/PP D1.flac",
+     507720
+    ],
+    [
+     "Samples/PP E1.flac",
+     479300
+    ],
+    [
+     "Samples/PP F1.flac",
+     468180
+    ],
+    [
+     "Samples/PP G1.flac",
+     403075
+    ],
+    [
+     "Samples/PP A1.flac",
+     449653
+    ],
+    [
+     "Samples/PP B1.flac",
+     469229
+    ],
+    [
+     "Samples/PP C2.flac",
+     448218
+    ],
+    [
+     "Samples/PP D2.flac",
+     392269
+    ],
+    [
+     "Samples/PP E2.flac",
+     335173
+    ],
+    [
+     "Samples/PP F2.flac",
+     367143
+    ],
+    [
+     "Samples/PP G2.flac",
+     364284
+    ],
+    [
+     "Samples/PP G#2.flac",
+     359777
+    ],
+    [
+     "Samples/PP A2.flac",
+     368190
+    ],
+    [
+     "Samples/PP A#2.flac",
+     291495
+    ],
+    [
+     "Samples/PP B2.flac",
+     274426
+    ],
+    [
+     "Samples/PP C3.flac",
+     287036
+    ],
+    [
+     "Samples/PP D3.flac",
+     247031
+    ],
+    [
+     "Samples/PP E3.flac",
+     296830
+    ],
+    [
+     "Samples/PP F3.flac",
+     254063
+    ],
+    [
+     "Samples/PP G3.flac",
+     295234
+    ],
+    [
+     "Samples/PP A3.flac",
+     333002
+    ],
+    [
+     "Samples/PP B3.flac",
+     312663
+    ],
+    [
+     "Samples/PP C4.flac",
+     232955
+    ],
+    [
+     "Samples/PP D4.flac",
+     203506
+    ],
+    [
+     "Samples/PP E4.flac",
+     242473
+    ],
+    [
+     "Samples/PP F4.flac",
+     167457
+    ],
+    [
+     "Samples/PP G4.flac",
+     194120
+    ],
+    [
+     "Samples/PP G#4.flac",
+     209750
+    ],
+    [
+     "Samples/PP A4.flac",
+     108954
+    ],
+    [
+     "Samples/PP A#4.flac",
+     132751
+    ],
+    [
+     "Samples/PP B4.flac",
+     147538
+    ],
+    [
+     "Samples/PP C#5.flac",
+     146605
+    ],
+    [
+     "Samples/PP D5.flac",
+     128349
+    ],
+    [
+     "Samples/PP D#5.flac",
+     136157
+    ],
+    [
+     "Samples/PP F5.flac",
+     120567
+    ],
+    [
+     "Samples/PP F#5.flac",
+     109455
+    ],
+    [
+     "Samples/PP G5.flac",
+     129840
+    ],
+    [
+     "Samples/PP G#5.flac",
+     125244
+    ],
+    [
+     "Samples/PP A5.flac",
+     142768
+    ],
+    [
+     "Samples/PP A#5.flac",
+     121683
+    ],
+    [
+     "Samples/PP B5.flac",
+     124154
+    ],
+    [
+     "Samples/PP C6.flac",
+     146021
+    ],
+    [
+     "Samples/PP C#6.flac",
+     127825
+    ],
+    [
+     "Samples/PP D6.flac",
+     120068
+    ],
+    [
+     "Samples/PP D#6.flac",
+     165174
+    ],
+    [
+     "Samples/PP E6.flac",
+     155140
+    ],
+    [
+     "Samples/PP F6.flac",
+     145103
+    ],
+    [
+     "Samples/PP F#6.flac",
+     142668
+    ],
+    [
+     "Samples/PP G6.flac",
+     191967
+    ],
+    [
+     "Samples/PP G#6.flac",
+     188518
+    ],
+    [
+     "Samples/PP A6.flac",
+     150505
+    ],
+    [
+     "Samples/PP A#6.flac",
+     155862
+    ],
+    [
+     "Samples/PP B6.flac",
+     152025
+    ],
+    [
+     "Samples/PP C7.flac",
+     159745
+    ],
+    [
+     "Samples/PP B-1.flac",
+     660676
+    ],
+    [
+     "Samples/PP D#0.flac",
+     619350
+    ],
+    [
+     "Samples/PP F0.flac",
+     586289
+    ],
+    [
+     "Samples/PP G0.flac",
+     617579
+    ],
+    [
+     "Samples/Mp B-1.flac",
+     620069
+    ],
+    [
+     "Samples/Mp D#0.flac",
+     647530
+    ],
+    [
+     "Samples/Mp F0.flac",
+     676129
+    ],
+    [
+     "Samples/Mp G0.flac",
+     607736
+    ],
+    [
+     "Samples/Mp A0.flac",
+     620835
+    ],
+    [
+     "Samples/Mp B0.flac",
+     656879
+    ],
+    [
+     "Samples/Mp C#1.flac",
+     667753
+    ],
+    [
+     "Samples/Mp D1.flac",
+     656911
+    ],
+    [
+     "Samples/Mp E1.flac",
+     539321
+    ],
+    [
+     "Samples/Mp F1.flac",
+     608675
+    ],
+    [
+     "Samples/Mp G1.flac",
+     488543
+    ],
+    [
+     "Samples/Mp A1.flac",
+     652159
+    ],
+    [
+     "Samples/Mp B1.flac",
+     534272
+    ],
+    [
+     "Samples/Mp C2.flac",
+     503676
+    ],
+    [
+     "Samples/Mp D2.flac",
+     399405
+    ],
+    [
+     "Samples/Mp E2.flac",
+     495739
+    ],
+    [
+     "Samples/Mp F2.flac",
+     525004
+    ],
+    [
+     "Samples/Mp G2.flac",
+     507366
+    ],
+    [
+     "Samples/Mp G#2.flac",
+     485930
+    ],
+    [
+     "Samples/Mp A2.flac",
+     493736
+    ],
+    [
+     "Samples/Mp A#2.flac",
+     511296
+    ],
+    [
+     "Samples/Mp B2.flac",
+     578318
+    ],
+    [
+     "Samples/Mp C3.flac",
+     409627
+    ],
+    [
+     "Samples/Mp D3.flac",
+     392133
+    ],
+    [
+     "Samples/Mp E3.flac",
+     354370
+    ],
+    [
+     "Samples/Mp F3.flac",
+     311615
+    ],
+    [
+     "Samples/Mp G3.flac",
+     285642
+    ],
+    [
+     "Samples/Mp A3.flac",
+     322605
+    ],
+    [
+     "Samples/Mp B3.flac",
+     238845
+    ],
+    [
+     "Samples/Mp C4.flac",
+     197850
+    ],
+    [
+     "Samples/Mp D4.flac",
+     312365
+    ],
+    [
+     "Samples/Mp E4.flac",
+     309004
+    ],
+    [
+     "Samples/Mp F4.flac",
+     288936
+    ],
+    [
+     "Samples/Mp G4.flac",
+     259194
+    ],
+    [
+     "Samples/Mp G#4.flac",
+     315707
+    ],
+    [
+     "Samples/Mp A4.flac",
+     230472
+    ],
+    [
+     "Samples/Mp A#4.flac",
+     229405
+    ],
+    [
+     "Samples/Mp B4.flac",
+     260939
+    ],
+    [
+     "Samples/Mp C#5.flac",
+     187338
+    ],
+    [
+     "Samples/Mp D5.flac",
+     181856
+    ],
+    [
+     "Samples/Mp D#5.flac",
+     122329
+    ],
+    [
+     "Samples/Mp E5.flac",
+     183747
+    ],
+    [
+     "Samples/Mp F5.flac",
+     197348
+    ],
+    [
+     "Samples/Mp F#5.flac",
+     200529
+    ],
+    [
+     "Samples/Mp G5.flac",
+     152017
+    ],
+    [
+     "Samples/Mp G#5.flac",
+     132892
+    ],
+    [
+     "Samples/Mp A5.flac",
+     139090
+    ],
+    [
+     "Samples/Mp A#5.flac",
+     115075
+    ],
+    [
+     "Samples/Mp B5.flac",
+     101499
+    ],
+    [
+     "Samples/Mp C6.flac",
+     130604
+    ],
+    [
+     "Samples/Mp C#6.flac",
+     116897
+    ],
+    [
+     "Samples/Mp D6.flac",
+     120855
+    ],
+    [
+     "Samples/Mp D#6.flac",
+     133662
+    ],
+    [
+     "Samples/Mp F6.flac",
+     115318
+    ],
+    [
+     "Samples/Mp F#6.flac",
+     148314
+    ],
+    [
+     "Samples/Mp G6.flac",
+     138351
+    ],
+    [
+     "Samples/Mp G#6.flac",
+     170893
+    ],
+    [
+     "Samples/Mp A6.flac",
+     135595
+    ],
+    [
+     "Samples/Mp A#6.flac",
+     122782
+    ],
+    [
+     "Samples/Mf B-1.flac",
+     576643
+    ],
+    [
+     "Samples/Mf D#0.flac",
+     620055
+    ],
+    [
+     "Samples/Mf F0.flac",
+     775631
+    ],
+    [
+     "Samples/Mf G0.flac",
+     705153
+    ],
+    [
+     "Samples/Mf A0.flac",
+     773418
+    ],
+    [
+     "Samples/Mf B0.flac",
+     727806
+    ],
+    [
+     "Samples/MF C#1.flac",
+     850925
+    ],
+    [
+     "Samples/MF D1.flac",
+     617754
+    ],
+    [
+     "Samples/MF E1.flac",
+     598643
+    ],
+    [
+     "Samples/MF F1.flac",
+     596570
+    ],
+    [
+     "Samples/MF G1.flac",
+     645068
+    ],
+    [
+     "Samples/MF A1.flac",
+     635903
+    ],
+    [
+     "Samples/MF B1.flac",
+     684619
+    ],
+    [
+     "Samples/MF C2.flac",
+     693523
+    ],
+    [
+     "Samples/MF D2.flac",
+     570032
+    ],
+    [
+     "Samples/MF E2.flac",
+     605692
+    ],
+    [
+     "Samples/MF F2.flac",
+     612678
+    ],
+    [
+     "Samples/MF G2.flac",
+     570607
+    ],
+    [
+     "Samples/MF G#2.flac",
+     560625
+    ],
+    [
+     "Samples/MF A2.flac",
+     494254
+    ],
+    [
+     "Samples/MF A#2.flac",
+     496757
+    ],
+    [
+     "Samples/MF B2.flac",
+     412330
+    ],
+    [
+     "Samples/MF C3.flac",
+     365799
+    ],
+    [
+     "Samples/MF D3.flac",
+     457096
+    ],
+    [
+     "Samples/MF E3.flac",
+     432949
+    ],
+    [
+     "Samples/MF F3.flac",
+     339554
+    ],
+    [
+     "Samples/MF G3.flac",
+     368205
+    ],
+    [
+     "Samples/MF A3.flac",
+     318462
+    ],
+    [
+     "Samples/MF B3.flac",
+     295306
+    ],
+    [
+     "Samples/MF C4.flac",
+     221313
+    ],
+    [
+     "Samples/Mf D4.flac",
+     283488
+    ],
+    [
+     "Samples/Mf E4.flac",
+     282672
+    ],
+    [
+     "Samples/Mf F4.flac",
+     362316
+    ],
+    [
+     "Samples/Mf G4.flac",
+     286115
+    ],
+    [
+     "Samples/Mf G#4.flac",
+     188160
+    ],
+    [
+     "Samples/Mf A4.flac",
+     305969
+    ],
+    [
+     "Samples/Mf A#4.flac",
+     272661
+    ],
+    [
+     "Samples/Mf B4.flac",
+     240985
+    ],
+    [
+     "Samples/Mf C#5.flac",
+     211446
+    ],
+    [
+     "Samples/Mf D5.flac",
+     222449
+    ],
+    [
+     "Samples/Mf D#5.flac",
+     196980
+    ],
+    [
+     "Samples/Mf E5.flac",
+     200424
+    ],
+    [
+     "Samples/Mf F5.flac",
+     196939
+    ],
+    [
+     "Samples/Mf F#5.flac",
+     190812
+    ],
+    [
+     "Samples/Mf G5.flac",
+     164673
+    ],
+    [
+     "Samples/Mf G#5.flac",
+     147338
+    ],
+    [
+     "Samples/Mf A5.flac",
+     130591
+    ],
+    [
+     "Samples/Mf A#5.flac",
+     129190
+    ],
+    [
+     "Samples/Mf B5.flac",
+     128489
+    ],
+    [
+     "Samples/Mf C6.flac",
+     131418
+    ],
+    [
+     "Samples/Mf C#6.flac",
+     89323
+    ],
+    [
+     "Samples/Mf D6.flac",
+     90792
+    ],
+    [
+     "Samples/Mf D#6.flac",
+     107737
+    ],
+    [
+     "Samples/Mf E6.flac",
+     111768
+    ],
+    [
+     "Samples/Mf F6.flac",
+     88020
+    ],
+    [
+     "Samples/Mf F#6.flac",
+     108069
+    ],
+    [
+     "Samples/Mf G6.flac",
+     97738
+    ],
+    [
+     "Samples/Mf G#6.flac",
+     114251
+    ],
+    [
+     "Samples/Mf A6.flac",
+     106190
+    ],
+    [
+     "Samples/Mf A#6.flac",
+     75453
+    ],
+    [
+     "Samples/Mf B6.flac",
+     127387
+    ],
+    [
+     "Samples/Mf C7.flac",
+     120816
+    ],
+    [
+     "Samples/FF B-1.flac",
+     575914
+    ],
+    [
+     "Samples/FF D#0.flac",
+     596408
+    ],
+    [
+     "Samples/FF F0.flac",
+     697699
+    ],
+    [
+     "Samples/FF G0.flac",
+     603197
+    ],
+    [
+     "Samples/FF A0.flac",
+     625769
+    ],
+    [
+     "Samples/FF B0.flac",
+     565858
+    ],
+    [
+     "Samples/FF C#1.flac",
+     564860
+    ],
+    [
+     "Samples/FF D1.flac",
+     626180
+    ],
+    [
+     "Samples/FF E1.flac",
+     588833
+    ],
+    [
+     "Samples/FF F1.flac",
+     633116
+    ],
+    [
+     "Samples/FF G1.flac",
+     573472
+    ],
+    [
+     "Samples/FF A1.flac",
+     614321
+    ],
+    [
+     "Samples/FF B1.flac",
+     660302
+    ],
+    [
+     "Samples/FF C2.flac",
+     621505
+    ],
+    [
+     "Samples/FF D2.flac",
+     611802
+    ],
+    [
+     "Samples/FF E2.flac",
+     588699
+    ],
+    [
+     "Samples/FF F2.flac",
+     451476
+    ],
+    [
+     "Samples/FF G2.flac",
+     435620
+    ],
+    [
+     "Samples/FF G#2.flac",
+     513379
+    ],
+    [
+     "Samples/FF A2.flac",
+     468515
+    ],
+    [
+     "Samples/FF A#2.flac",
+     566216
+    ],
+    [
+     "Samples/FF B2.flac",
+     420269
+    ],
+    [
+     "Samples/FF C3.flac",
+     344435
+    ],
+    [
+     "Samples/FF D3.flac",
+     318093
+    ],
+    [
+     "Samples/FF E3.flac",
+     370096
+    ],
+    [
+     "Samples/FF F3.flac",
+     297783
+    ],
+    [
+     "Samples/FF G3.flac",
+     288080
+    ],
+    [
+     "Samples/FF A3.flac",
+     302007
+    ],
+    [
+     "Samples/FF B3.flac",
+     253870
+    ],
+    [
+     "Samples/FF C4.flac",
+     191744
+    ],
+    [
+     "Samples/FF D4.flac",
+     260240
+    ],
+    [
+     "Samples/FF E4.flac",
+     237324
+    ],
+    [
+     "Samples/FF F4.flac",
+     203452
+    ],
+    [
+     "Samples/FF G4.flac",
+     175062
+    ],
+    [
+     "Samples/FF G#4.flac",
+     192687
+    ],
+    [
+     "Samples/FF A4.flac",
+     164771
+    ],
+    [
+     "Samples/FF A#4.flac",
+     182150
+    ],
+    [
+     "Samples/FF B4.flac",
+     176792
+    ],
+    [
+     "Samples/FF C#5.flac",
+     191800
+    ],
+    [
+     "Samples/FF D5.flac",
+     223119
+    ],
+    [
+     "Samples/FF E5.flac",
+     144241
+    ],
+    [
+     "Samples/FF F5.flac",
+     119346
+    ],
+    [
+     "Samples/FF G5.flac",
+     125745
+    ],
+    [
+     "Samples/FF A5.flac",
+     87392
+    ]
+   ],
+   "bytes": 76857444,
+   "low_key": 21,
+   "high_key": 108
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "critique",
+    "section": "Bridge",
+    "message": "Check it rests without losing momentum.",
+    "reason": "Bridge needs review."
+  }
+}

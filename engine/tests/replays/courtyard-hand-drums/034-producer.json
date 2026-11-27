@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "finish",
+    "section": null,
+    "message": "",
+    "reason": "Every unique section is accepted; A2 repeats A with fuller drums."
+  }
+}

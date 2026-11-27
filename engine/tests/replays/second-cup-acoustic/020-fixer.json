@@ -1,0 +1,10 @@
+{
+  "agent": "fixer",
+  "reply": {
+    "section": "B",
+    "parts": {
+      "cello": "E3 0 4 46\nD3 4 4 46\nC3 8 4 44\nF#3 12 4 46\nE3 16 4 48\nD3 20 4 46\nC3 24 4 46\nF#3 28 4 48\nE4 32 2 58\nG4 34 2 60\nD4 36 2 56\nB3 38 2 54\nC4 40 2 56\nE4 42 2 58\nF#4 44 3 58\nA3 47 1 50\nE4 48 1 56\nF#4 49 1 58\nG4 50 2 62\nD4 52 2 56\nG3 54 2 52\nA3 56 2 54\nC4 58 2 56\nD4 60 4 52"
+    },
+    "summary": "Cello held line moved to E3-D3-C3-F#3 (thirds and fifths), melody from bar 9 unchanged."
+  }
+}

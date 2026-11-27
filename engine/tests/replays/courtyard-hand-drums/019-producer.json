@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "fix",
+    "section": "B",
+    "message": "Lighten the congas through B as the Critic asks; keep the groove recognisable, fills only at bars 8 and 16.",
+    "reason": "One clear issue from the Critic."
+  }
+}

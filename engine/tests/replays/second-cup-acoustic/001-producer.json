@@ -1,0 +1,9 @@
+{
+  "agent": "producer",
+  "reply": {
+    "action": "concept",
+    "section": null,
+    "message": "An acoustic test track: unplugged, cosy, a rainy afternoon in a caf\u00e9. Real-sounding instruments only, no synthesised textures. Fingerpicked guitar should carry it.",
+    "reason": "Nothing exists yet; the track needs an identity first."
+  }
+}
