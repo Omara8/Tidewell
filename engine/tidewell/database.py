@@ -174,6 +174,14 @@ class Database:
     def get_track(self, track_id: int) -> dict | None:
         return self.query_one("SELECT * FROM tracks WHERE id = ?", (track_id,))
 
+    TRACK_TABLES = ("versions", "sections", "notes", "critic_reviews", "agent_messages", "agent_sessions")
+
+    def delete_track(self, track_id: int) -> None:
+        """Removes a track and everything stored about it (versions, sections, notes, reviews, agent history)."""
+        for table in self.TRACK_TABLES:
+            self.execute(f"DELETE FROM {table} WHERE track_id = ?", (track_id,))
+        self.execute("DELETE FROM tracks WHERE id = ?", (track_id,))
+
     def list_tracks(self) -> list[dict]:
         return self.query("SELECT * FROM tracks ORDER BY id DESC")
 

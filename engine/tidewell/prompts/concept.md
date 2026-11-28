@@ -33,6 +33,7 @@ Answer with:
     "feel": {"behind_ms": <-30..40: where the player sits; positive lays back behind the beat, negative pushes>,
              "looseness": <0-100: how much this player's notes wander; omit to use the track's humanize>,
              "chord_spread_ms": <0-60: piano and harp chords rolled from the lowest note up; 0 for block chords>},
+    "guitar": {"amp": "classic" | "cabinet", "cabinet": <1-4>, "takes": 1 | 2}  <guitar parts only; omit for the defaults: classic, 1, 1>,
     "pocket": {"kick": <ms>, "snare": <ms>, "hihat": <ms>, "toms": <ms>, "cymbals": <ms>}
               <drum parts only, each -30..40 on top of behind_ms; omit pieces that sit on the beat>,
     "mix": {"volume_db": <-24..0>, "pan": <-1..1>,
@@ -43,7 +44,7 @@ Answer with:
             "compress": <0..1>, "saturation": <0..1: tape-style warmth>, "width": <0..1.5: stereo width, 1 = as recorded>,
             "sidechain": {"from": "<another part, usually the kick drum's part>", "depth_db": <0..24>}}}
  ],
- "room": {"size": <0..1>, "decay_seconds": <0.3..6>, "damping": <0..1, higher is darker>, "predelay_ms": <0..80>},
+ "room": {"space": <optional: the name of a real room recording from the list in your brief>, "size": <0..1, only without space>, "decay_seconds": <0.3..6, only without space>, "damping": <0..1, higher is darker>, "predelay_ms": <0..80>},
  "master": {"tilt_db": <-3..3: negative darker, positive brighter>, "glue": <0..1: bus compression>,
             "tape": <0..1: tape warmth on the whole mix>, "mono_below_hz": <0..200: bass kept in the centre>,
             "width": <0.5..1.5>},
@@ -60,7 +61,11 @@ genres: everything at 0 with humanize false where the genre is machine-made.
 Mix it like an engineer, in one room. Every part goes to the same room (its `reverb` is a send, not its own
 reverb), so pick one room that suits the genre: a small, dry studio for funk and hip-hop (decay 0.6-1.2 s), a
 warm live room for jazz, lo-fi and rock (1.2-2 s), a hall for orchestral and cinematic (2.5-4 s), a huge space for
-ambient (4-6 s). Then give each part its place: cut the lows of everything but the kick and the bass (low_cut_hz
+ambient (4-6 s). When your brief lists real room recordings, name the one that fits in `space` (a drum room or
+damped room for tight genres, a salon or lodge for intimate ones, a hall, church or opera hall for orchestral and
+cinematic), choosing by the decay time listed beside each one: a real room sounds far more natural than the
+algorithmic one, which is used only when `space` is empty. A real room has its own size and length, so leave out
+`size` and `decay_seconds` when you name one. Then give each part its place: cut the lows of everything but the kick and the bass (low_cut_hz
 80-200 on keys, guitars, pads), lift presence on the lead, compress drums and bass more than pads, a little
 saturation for warmth in lo-fi, soul and rock, pads and keys wider than the bass and kick (which stay centred).
 Sidechain pads and bass to the kick in house, EDM and future bass. The master: tape and a darker tilt for lo-fi
@@ -71,6 +76,20 @@ hi-hats are straight and tight, a jazz ride swings). A key may name a maqam; the
 that maqam has them.
 
 Use 3 to 7 parts, or more when the listener picked more instruments than that. Every instrument must be an id from the catalog.
+
+Guitars played through Tidewell's amp (the library guitars "through Tidewell's ... amp") take two amp models:
+`classic` is darker and smoother (vintage, blues, soft rock, lo-fi); `cabinet` runs a real recorded speaker cabinet
+(1-4, each a different speaker) and is brighter and more aggressive (rock, metal, punk, anything with drive that has to
+cut through). `takes: 2` records the part twice and puts the takes hard left and right, as rhythm guitars are in rock
+and metal: use it for rhythm guitars that hold the track up (walls of chords, chugs), never for a lead or a solo.
+For heavy palm-muted chugs use the palm-muted guitar through the high-gain amp, never a clean palm mute.
+
+Use the line-up the genre is really played on (the genre card's Line-up line): real players on real instruments,
+picked from the catalog. Drums: when the genre card's Drums line names drums, the track has a drum part (a kit or
+the genre's hand percussion) unless the listener wrote that they want no drums. Small sounds: you may add one
+quiet part named `small sounds` (body percussion when the catalog has it: claps, finger snaps, thigh and chest
+hits, mouth clicks; or small percussion like a shaker or finger snaps) when it suits the genre. It is a sparing
+layer: a few hits a section that answer the groove, never a groove of its own, and it sits low in the mix.
 
 When the listener picked instruments, use every one of them. "Only these" means no other instrument at all;
 otherwise add instruments only where the track needs them. When they named an inspiration, take its feel

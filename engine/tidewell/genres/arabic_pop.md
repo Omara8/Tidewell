@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 20; darbuka on top with accents; bass 0; strings 5 behind.
-- Expression: String swells and slides, darbuka rolls and accents, synth or qanun runs with vibrato.
+- Line-up: String section, darbuka and riq, drum machine or kit, electric bass, synth pads, qanun or oud, keyboard lead.
+- Expression: Darbuka rolls and accents, string swells into the hook, quick qanun runs. Everything else plays clean and straight.
 - Feel: modern Middle Eastern pop over the Maqsum rhythm.
 - Drums: darbuka (from a downloaded library) or orchestral_kit hand drums: Maqsum (dum tak - tak dum - tak -); frame drum doubles the dums; finger cymbals or tambourine on accents.
 - Harmony: maqam Hijaz, Nahawand, Kurd, or Bayati/Rast with quarter tones (E4-, B3-).

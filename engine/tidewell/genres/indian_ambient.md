@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 40; tabla 5 ms behind with looseness 40; drone exact; sitar or bansuri loose.
-- Expression: Sitar and bansuri with slides between notes (meend) and vibrato, a tanpura drone that swells.
+- Line-up: Sitar or sarod, bansuri, tanpura drone, tabla (soft), santoor, string pad.
+- Expression: Meend slides only into a raga's key notes, vibrato only on the bansuri's longest notes, a tanpura drone that holds steady. Everything else plays straight.
 - Feel: floating, devotional, warm evening.
 - Drums: soft hand drums (low conga and bongos as tabla-like strokes) or none.
 - Harmony: a constant drone on the tonic and fifth (pads, strings, low sitar); no chord changes.

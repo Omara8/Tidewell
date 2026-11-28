@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 25; drums 5 behind, snare +5; bass with the kick; guitars loose.
-- Expression: Guitar bends with vibrato (15-25), slides, strummed chords, organ swells, drum fills.
+- Line-up: Drum kit, electric bass, two electric guitars (rhythm and lead), Hammond organ or piano.
+- Expression: Strummed chords and drum fills, organ swells. The lead guitar bends the peak notes of its solo phrases and adds vibrato (15-25) on the held note that ends a phrase. Rhythm parts play straight.
 - Feel: 70s arena rock: confident, warm, riff-driven.
 - Drums: room_kit or power_kit: backbeat on 2 and 4, 8th-note hats or ride, crash on phrase starts, tom fills into choruses.
 - Harmony: major and mixolydian, I-bVII-IV, blues-rock riffs on overdrive_guitar, rock_organ comping.

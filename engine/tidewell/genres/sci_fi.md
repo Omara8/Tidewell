@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 10.
 - Pocket: band drift 10; pulses exact, pads free.
-- Expression: Pads that swell, leads with slow vibrato and pitch falls, risers as level lines.
+- Line-up: Synth pads, analog synth lead, sub bass, arpeggiator, risers and sound design textures.
+- Expression: Pads at a steady level, a clean lead with one pitch fall at the end of a phrase, risers as level lines. Everything else plays clean and straight.
 - Feel: futuristic, vast, synthetic.
 - Drums: electronic_kit or none.
 - Harmony: suspended chords, Lydian, slow modulations.

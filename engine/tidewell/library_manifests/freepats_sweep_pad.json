@@ -1,0 +1,69 @@
+{
+ "library": "freepats_sweep_pad",
+ "commit": "ed3e294fcec8c3ea3ec84471f8c7a75bc09eba04",
+ "instruments": {
+  "freepats_sweep_pad": {
+   "files": [
+    [
+     "SweepPad 20190813.sfz",
+     1601
+    ],
+    [
+     "samples/C2.flac",
+     244618
+    ],
+    [
+     "samples/E2.flac",
+     230590
+    ],
+    [
+     "samples/G#2.flac",
+     247973
+    ],
+    [
+     "samples/C3.flac",
+     257731
+    ],
+    [
+     "samples/E3.flac",
+     224674
+    ],
+    [
+     "samples/G#3.flac",
+     213795
+    ],
+    [
+     "samples/C4.flac",
+     235681
+    ],
+    [
+     "samples/E4.flac",
+     250757
+    ],
+    [
+     "samples/G#4.flac",
+     238207
+    ],
+    [
+     "samples/C5.flac",
+     236779
+    ],
+    [
+     "samples/E5.flac",
+     254746
+    ],
+    [
+     "samples/G#5.flac",
+     222824
+    ],
+    [
+     "samples/C6.flac",
+     250865
+    ]
+   ],
+   "bytes": 3110841,
+   "low_key": 33,
+   "high_key": 96
+  }
+ }
+}

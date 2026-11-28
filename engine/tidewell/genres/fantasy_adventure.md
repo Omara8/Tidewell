@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 25.
 - Pocket: band drift 25; percussion 0; strings and winds 5 behind.
-- Expression: Flute and strings with vibrato, horn swells, harp glissandi as quick rolled chords, timpani rolls.
+- Line-up: String section, French horns, flute, harp, celesta, timpani, optional choir pad.
+- Expression: Horn swells, harp arpeggios as quick rolled chords, timpani rolls, light vibrato only on the flute's and strings' longest notes. Everything else plays clean and straight.
 - Feel: heroic, magical, wide open lands.
 - Drums: orchestral_kit and timpani.
 - Harmony: major with Lydian lift, modal shifts.

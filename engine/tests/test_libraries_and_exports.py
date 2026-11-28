@@ -118,7 +118,7 @@ NOTES = {"A": {"keys": "C4 0 4 90\nE4 4 4 90"}}
 
 
 def test_exports_flac_wav_mp3_at_48k_named_after_the_track(tmp_path):
-    settings = {"export_formats": ["wav", "mp3"], "sample_rate": 44100, "bit_depth": 24}
+    settings = {"export_formats": ["wav", "mp3"], "sample_rate": 44100, "bit_depth": 24, "save_stems": True}
     files = render_track(concept=CONCEPT, sections=SECTIONS, notes_by_section=NOTES, tempo=120.0, length_seconds=4.0, settings=settings,
                          output_folder=tmp_path / "v1", title="Lanterns: Low/Water", export={"formats": ["flac", "mp3"], "sample_rate": 48000, "bit_depth": 16})
     assert Path(files["flac"]).name == "Lanterns Low Water.flac" and "wav" not in files
@@ -136,7 +136,7 @@ def test_renaming_a_track_renames_its_files(tmp_path, monkeypatch):
     track_id = database.create_track(["Ambient"], "", 4.0)
     database.update_track(track_id, title="Lanterns", status="finished", concept=CONCEPT, tempo=120.0)
     database.create_version(track_id, 1, "First produce")
-    files = render_track(concept=CONCEPT, sections=SECTIONS, notes_by_section=NOTES, tempo=120.0, length_seconds=4.0, settings={},
+    files = render_track(concept=CONCEPT, sections=SECTIONS, notes_by_section=NOTES, tempo=120.0, length_seconds=4.0, settings={"save_stems": True},
                          output_folder=tmp_path / "v1", title="Lanterns")
     database.update_version(track_id, 1, folder=str(tmp_path / "v1"), files={key: value for key, value in files.items() if key not in ("sounds", "license_tag")})
     track = engine.rename_track(track_id, "Paper Boats")

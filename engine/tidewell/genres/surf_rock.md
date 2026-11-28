@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 20; drums on top; guitars slightly ahead.
-- Expression: Tremolo picking (rolls), bends dipping down (-1 to 0) like a whammy bar, slides down the neck.
+- Line-up: Drum kit, electric bass, reverb-drenched electric guitar (lead and rhythm), optional organ.
+- Expression: Tremolo picking (rolls), a whammy dip (bend -1 to 0) on a held chord now and then. Everything else plays clean and straight.
 - Feel: 60s reverb-drenched beach rock.
 - Drums: drum_kit: driving 8ths, tom-heavy fills.
 - Harmony: minor and Phrygian-flavoured riffs, tremolo-picked 16ths.

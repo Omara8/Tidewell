@@ -5,7 +5,8 @@
 - Meter: 7/8.
 - Timing: straight, humanize 20.
 - Pocket: band drift 15; drums on top; bass with the kick; keys 0.
-- Expression: Synth leads with bends and vibrato, organ swells, guitar bends, accents on odd-meter hits.
+- Line-up: Drum kit, electric bass, electric guitar, organ and synthesizers, optional Mellotron-style strings.
+- Expression: Accents on odd-meter hits, organ swells. A synth or guitar lead bends and adds vibrato only on a solo's peak and held notes. Everything else plays straight.
 - Feel: ambitious, shifting, virtuosic.
 - Drums: drum_kit or room_kit: odd-meter grooves (7/8, 5/4), sections may change meter.
 - Harmony: modal harmony, key changes between sections.

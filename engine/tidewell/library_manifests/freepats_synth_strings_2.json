@@ -1,0 +1,89 @@
+{
+ "library": "freepats_synth_strings_2",
+ "commit": "1f4f3ba29bcbbb182fa9843f3e3acb463155e9aa",
+ "instruments": {
+  "freepats_synth_strings_2": {
+   "files": [
+    [
+     "SynthStrings2 20200528.sfz",
+     2100
+    ],
+    [
+     "samples/28.flac",
+     523982
+    ],
+    [
+     "samples/32.flac",
+     418700
+    ],
+    [
+     "samples/36.flac",
+     457670
+    ],
+    [
+     "samples/40.flac",
+     331419
+    ],
+    [
+     "samples/44.flac",
+     365389
+    ],
+    [
+     "samples/48.flac",
+     357898
+    ],
+    [
+     "samples/52.flac",
+     326564
+    ],
+    [
+     "samples/56.flac",
+     274823
+    ],
+    [
+     "samples/60.flac",
+     288380
+    ],
+    [
+     "samples/64.flac",
+     307202
+    ],
+    [
+     "samples/68.flac",
+     306640
+    ],
+    [
+     "samples/72.flac",
+     300784
+    ],
+    [
+     "samples/76.flac",
+     307061
+    ],
+    [
+     "samples/80.flac",
+     263934
+    ],
+    [
+     "samples/84.flac",
+     250851
+    ],
+    [
+     "samples/88.flac",
+     261189
+    ],
+    [
+     "samples/92.flac",
+     229389
+    ],
+    [
+     "samples/96.flac",
+     273090
+    ]
+   ],
+   "bytes": 5847065,
+   "low_key": 24,
+   "high_key": 101
+  }
+ }
+}

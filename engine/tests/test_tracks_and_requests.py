@@ -39,7 +39,7 @@ def test_request_waveform_and_part_progress_are_kept(engine):
     assert track["request"] == {
         "minimum_minutes": 3.0, "maximum_minutes": 5.0, "genres": ["Ambient"], "vibe": "calm ocean", "inspiration": "Brian Eno",
         "instruments": ["grand_piano", "ocean_waves"], "only_these_instruments": False,
-        "license": "free", "quality": "standard", "export": {}, "reference": {},
+        "license": "free", "quality": "standard", "export": {}, "reference": {}, "sources": [],
     }
     files = track["versions"][0]["files"]
     assert Path(files["wav"]).name == f"{track['title']}.wav" and Path(files["wav"]).exists()

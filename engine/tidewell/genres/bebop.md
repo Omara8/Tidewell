@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: 8th swing 62, humanize 35.
 - Pocket: band drift 20; ride cymbal 5 ms ahead (pushing), snare and kick comping loose; walking bass on top (0); piano comps 8 behind.
-- Expression: Horn lines with scoops (bend -1 to 0), falls at phrase ends, ghost notes in the lines, ride accents.
+- Line-up: Trumpet and alto or tenor sax, piano (comping), double bass (walking), drum kit with ride.
+- Expression: Ghost notes in the horn lines, ride accents, a scoop into an accented note now and then, a fall at the end of a chorus. Everything else plays clean and straight.
 - Feel: fast, virtuosic small-group jazz.
 - Drums: jazz_kit: fast ride swing, comping snare accents.
 - Harmony: fast ii-V-I chains, altered dominants.

@@ -188,7 +188,14 @@ class ReplayBackend:
     def new_session_id(self) -> str:
         return str(uuid.uuid4())
 
+    # Agents added after a replay was recorded: when the replay holds no reply for them, they answer "no change".
+    LATER_AGENTS = {"performer": {"parts": {}, "summary": "played as written"}}
+
     def send(self, *, agent: str, session_id: str, session_started: bool, system_prompt_path: Path, message: str, model: str) -> AgentReply:
+        upcoming = json.loads(self.replies[self.position].read_text(encoding="utf-8")).get("agent") if self.position < len(self.replies) else None
+        if agent in self.LATER_AGENTS and upcoming != agent:
+            reply = self.LATER_AGENTS[agent]
+            return AgentReply(text=json.dumps(reply), data=reply, session_id=session_id, duration_ms=0)
         if self.position >= len(self.replies):
             raise BackendError(f"Replay ran out of recorded replies at {agent}")
         path = self.replies[self.position]

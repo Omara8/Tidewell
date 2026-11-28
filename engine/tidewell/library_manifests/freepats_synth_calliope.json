@@ -1,0 +1,81 @@
+{
+ "library": "freepats_synth_calliope",
+ "commit": "b2a14048eeb82c8e6745a94221f1d559e22e2700",
+ "instruments": {
+  "freepats_calliope_lead": {
+   "files": [
+    [
+     "SynthCalliope 20200512.sfz",
+     1938
+    ],
+    [
+     "samples/C2.flac",
+     343670
+    ],
+    [
+     "samples/E2.flac",
+     247873
+    ],
+    [
+     "samples/G#2.flac",
+     300474
+    ],
+    [
+     "samples/C3.flac",
+     201023
+    ],
+    [
+     "samples/E3.flac",
+     191785
+    ],
+    [
+     "samples/G#3.flac",
+     229115
+    ],
+    [
+     "samples/C4.flac",
+     226200
+    ],
+    [
+     "samples/E4.flac",
+     205685
+    ],
+    [
+     "samples/G#4.flac",
+     293583
+    ],
+    [
+     "samples/C5.flac",
+     252122
+    ],
+    [
+     "samples/E5.flac",
+     234874
+    ],
+    [
+     "samples/G#5.flac",
+     224461
+    ],
+    [
+     "samples/C6.flac",
+     219337
+    ],
+    [
+     "samples/E6.flac",
+     200863
+    ],
+    [
+     "samples/G#6.flac",
+     221849
+    ],
+    [
+     "samples/C7.flac",
+     209832
+    ]
+   ],
+   "bytes": 3804684,
+   "low_key": 33,
+   "high_key": 98
+  }
+ }
+}

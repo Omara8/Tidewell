@@ -6,11 +6,12 @@ let GENRES = ["Ambient", "Lo-fi", "Chillhop", "Calm piano", "Synthwave", "Cinema
 let SETTINGS = null; // the engine's settings once loaded (export defaults for New track)
 let GENRE_GROUPS = []; // [{name, group}] from the engine at start
 let INSTRUMENTS = []; // [{id, name, label, family, kind, tag, tag_label}] from the engine at start (every installed sound)
-// Which license tags each New track license choice allows (same rule as the engine's libraries.FILTERS).
+// The three licence tiers each New track licence choice allows (same rule as the engine's libraries.FILTERS).
+// The tier key "license" means Paid (kept from 0.5.0, where settings and tracks stored it).
 const LICENSE_CHOICES = [
   { id: "free", label: "Free only", tags: ["free"], hint: "Sell your track anywhere, no credit needed." },
   { id: "credit", label: "Free + credit", tags: ["free", "credit"], hint: "Sell it too, but some sounds ask you to credit them; Tidewell writes the credit lines for you." },
-  { id: "any", label: "Anything installed", tags: ["free", "credit", "license", "noncommercial"], hint: "Every sound you have, including your own plugins and libraries. Check their terms before you sell." },
+  { id: "any", label: "Free + credit + Paid", tags: ["free", "credit", "license"], hint: "Every sound you have, including Paid plugins and libraries you own. Music made with a Paid sound follows your licence for it." },
 ];
 // Plain-language help for the export choices, so nobody has to know what 24-bit or 48 kHz means.
 // Example paths in the right shape for this computer (the window runs inside the OS's own web view).
@@ -32,21 +33,23 @@ const EXPORT_HELP = {
     16: "CD quality: smaller files, sounds the same once the track is finished. Fine if you publish it as it is.",
   },
 };
-const TAG_LABELS = { free: "Free", credit: "Needs credit", license: "Needs license", noncommercial: "Non-commercial" };
+const TAG_LABELS = { free: "Free", credit: "Free with credit", license: "Paid" };
+// Shown for tracks made before 0.6.0 only; never offered.
+const RETIRED_TAG_LABELS = { noncommercial: "Non-commercial (before 0.6.0)" };
 const LICENSE_TAG_HINTS = {
   free: "Every sound in this track is free: sell it anywhere, no credit needed.",
-  credit: "Some sounds in this track ask to be credited. The Credits file next to the track has the exact lines to paste where you publish it.",
-  license: "This track uses a plugin or library you tagged as needing a license. Check its terms before you sell the track.",
+  credit: "Some sounds in this track ask to be credited. The rights sheet next to the track has the exact lines to paste where you publish it.",
+  license: "This track uses a Paid sound: you may sell it as long as you hold your own licence for that sound, under its terms.",
   noncommercial: "This track uses a non-commercial sound: you can't sell it or use it in paid work.",
 };
-const AGENTS = ["producer", "concept", "structure", "arranger", "critic", "fixer", "reviser", "mixer"];
+const AGENTS = ["producer", "concept", "structure", "arranger", "critic", "fixer", "performer", "reviser", "mixer"];
 
 // A blank New track: only the license starts picked (Free); length, genres and sound are the listener's to choose,
 // and the export options come from Settings. A template fills everything.
 function emptyForm() {
   const settings = SETTINGS || {};
   return {
-    minimum: "", maximum: "", genres: [], vibe: "", inspiration: "", instruments: [], onlyTheseInstruments: false, template: null,
+    minimum: "", maximum: "", genres: [], vibe: "", inspiration: "", instruments: [], onlyTheseInstruments: false, template: null, sources: [],
     license: "free", quality: "", formats: settings.export_formats || ["wav", "mp3"], sampleRate: settings.sample_rate || 48000, bitDepth: settings.bit_depth || 24,
     genreSearch: "", reference: null, exportOpen: false, genresOpen: false, instrumentsOpen: false,
   };
@@ -231,7 +234,7 @@ function statusLabel(status) {
 }
 function licenseLabel(tag, withHint = true) {
   if (!tag) return "";
-  return `<span class="label tag-${tag}"${withHint ? ` title="${escapeHtml(LICENSE_TAG_HINTS[tag] || "")}"` : ""}>${escapeHtml(TAG_LABELS[tag] || tag)}</span>`;
+  return `<span class="label tag-${tag}"${withHint ? ` title="${escapeHtml(LICENSE_TAG_HINTS[tag] || "")}"` : ""}>${escapeHtml(TAG_LABELS[tag] || RETIRED_TAG_LABELS[tag] || tag)}</span>`;
 }
 function fileUrl(path) {
   return tauri ? tauri.core.convertFileSrc(path) : path;
@@ -240,12 +243,13 @@ function reveal(path) {
   if (tauri) tauri.core.invoke("reveal", { path }).catch((error) => toast(String(error), true));
 }
 function badgeClass(status) {
-  if (["accepted", "critic accepts", "repeat", "finished", "downloaded"].includes(status)) return "badge done";
+  if (["accepted", "critic accepts", "repeat", "finished", "downloaded", "found"].includes(status)) return "badge done";
   if (["issues", "fixed, awaiting review", "arranged", "to revise", "needs notes", "rendering", "producing"].includes(status)) return "badge work";
   if (["needs you", "failed", "stopped"].includes(status)) return "badge bad";
   return "badge";
 }
 const ICONS = {
+  trash: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg>`,
   pencil: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>`,
   copy: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
   play: `<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg>`,
@@ -275,7 +279,8 @@ function activityText(agent, section) {
     structure: "Splitting the length into sections, and deciding which ones repeat with a variation",
     arranger: `Writing the notes for section${where}, part by part`,
     critic: `Listening through section${where} and noting anything that sounds off`,
-    fixer: `Changing section${where} where the Critic heard problems`,
+    fixer: `Changing section${where} where the Critic or the realism check heard problems`,
+    performer: `Playing section${where} as the session players would: breaths, ranges, touch`,
     reviser: "Turning your feedback into instructions for each section",
     mixer: "Listening to the measured mix and adjusting levels, EQ, width and the room",
   }[agent] || "Working";
@@ -289,7 +294,7 @@ function timeAgo(iso) {
   if (seconds < 3600) return `${Math.round(seconds / 60)} min ago`;
   return `${Math.floor(seconds / 3600)} h ago`;
 }
-const AGENT_NAMES = { producer: "Producer", concept: "Concept", structure: "Structure", arranger: "Arranger", critic: "Critic", fixer: "Fixer", reviser: "Reviser", mixer: "Mixer" };
+const AGENT_NAMES = { producer: "Producer", concept: "Concept", structure: "Structure", arranger: "Arranger", critic: "Critic", fixer: "Fixer", performer: "Performer", reviser: "Reviser", mixer: "Mixer" };
 
 // ---------------- events from the engine ----------------
 function onEvent(event) {
@@ -297,6 +302,14 @@ function onEvent(event) {
   if (event.event === "library_progress") {
     state.downloads[event.instrument] = { done: event.done, total: event.total, file: event.file };
     drawDownloadProgress(event.instrument);
+    return;
+  }
+  if (event.event === "tracks_moving") {
+    const line = document.getElementById("move-progress");
+    if (line) {
+      line.querySelector(".bar span").style.width = `${event.total_bytes ? Math.round(event.done_bytes / event.total_bytes * 100) : 100}%`;
+      line.querySelector(".move-text").textContent = event.title ? `Moving track ${event.index} of ${event.count}: ${event.title} · ${bytesText(event.done_bytes)} of ${bytesText(event.total_bytes)}` : "Finishing…";
+    }
     return;
   }
   if (event.event === "library_done") {
@@ -471,9 +484,15 @@ function renderNew(view) {
   const form = state.form;
   const instrumentById = new Map(INSTRUMENTS.map((instrument) => [instrument.id, instrument]));
   const licenseChoice = LICENSE_CHOICES.find((choice) => choice.id === form.license) || LICENSE_CHOICES[0];
-  const allowed = (instrument) => !instrument.unusable && licenseChoice.tags.includes(instrument.tag || "free");
-  const notAllowed = form.instruments.filter((id) => instrumentById.has(id) && !allowed(instrumentById.get(id)));
-  const realisticCount = INSTRUMENTS.filter((instrument) => instrument.kind === "sfz" && allowed(instrument)).length;
+  form.sources = form.sources || [];
+  const sources = soundSources(licenseChoice);
+  form.sources = form.sources.filter((id) => sources.some((source) => source.id === id));
+  const inSources = (instrument) => !form.sources.length || form.sources.includes(instrument.source);
+  const licensed = (instrument) => !instrument.unusable && licenseChoice.tags.includes(instrument.tag || "free");
+  const allowed = (instrument) => licensed(instrument) && inSources(instrument);
+  const notAllowed = form.instruments.filter((id) => instrumentById.has(id) && !licensed(instrumentById.get(id)));
+  const outsideSources = form.instruments.filter((id) => instrumentById.has(id) && licensed(instrumentById.get(id)) && !inSources(instrumentById.get(id)));
+  const realisticCount = INSTRUMENTS.filter((instrument) => instrument.real && allowed(instrument)).length;
   const seenTitles = new Set();
   const finished = state.tracks.filter((track) => track.status === "finished" && !seenTitles.has(track.title) && seenTitles.add(track.title));
   const recent = finished.slice(0, 3).map((track) => `
@@ -484,8 +503,8 @@ function renderNew(view) {
   const tagBadge = (tag) => tag && tag !== "free" ? ` ${licenseLabel(tag, false)}` : "";
   const picked = form.instruments.map((id) => {
     const instrument = instrumentById.get(id);
-    const blocked = notAllowed.includes(id);
-    return `<span class="chip${blocked ? " blocked" : ""}" title="${blocked ? "Not allowed by the license you picked" : ""}">${escapeHtml(instrument?.label || id)}${tagBadge(instrument?.tag)}<button type="button" class="remove" data-remove="${escapeHtml(id)}" aria-label="Remove ${escapeHtml(instrument?.label || id)}">×</button></span>`;
+    const blocked = notAllowed.includes(id) || outsideSources.includes(id);
+    return `<span class="chip${blocked ? " blocked" : ""}" title="${notAllowed.includes(id) ? "Not allowed by the license you picked" : outsideSources.includes(id) ? "Not in the sound sources you picked" : ""}">${escapeHtml(instrument?.label || id)}${tagBadge(instrument?.tag)}<button type="button" class="remove" data-remove="${escapeHtml(id)}" aria-label="Remove ${escapeHtml(instrument?.label || id)}">×</button></span>`;
   }).join("");
   const suggestion = state.suggestion;
   view.innerHTML = `
@@ -501,6 +520,7 @@ function renderNew(view) {
             ${LICENSE_CHOICES.map((choice) => `<button type="button" data-license="${choice.id}" aria-pressed="${form.license === choice.id}">${escapeHtml(choice.label)}</button>`).join("")}
           </div>
         </div>
+        ${outsideSources.length ? `<p class="license-warning">${outsideSources.length === 1 ? "One of your picked instruments isn't" : `${outsideSources.length} of your picked instruments aren't`} in the sound sources you picked: ${escapeHtml(outsideSources.map((id) => instrumentById.get(id).label).join(", "))}. Remove ${outsideSources.length === 1 ? "it" : "them"} or add ${outsideSources.length === 1 ? "its source" : "their sources"} below.</p>` : ""}
         ${notAllowed.length ? `<p class="license-warning">${notAllowed.length === 1 ? "One of your picked instruments isn't" : `${notAllowed.length} of your picked instruments aren't`} allowed by this license: ${escapeHtml(notAllowed.map((id) => instrumentById.get(id).label).join(", "))}. Remove ${notAllowed.length === 1 ? "it" : "them"} or pick another license.</p>` : ""}
       </section>
       <section class="card">
@@ -534,9 +554,10 @@ function renderNew(view) {
             <button type="button" data-quality="standard" aria-pressed="${form.quality === "standard"}">Standard</button>
             <button type="button" data-quality="realistic" aria-pressed="${form.quality === "realistic"}">Realistic</button>
           </div>
-          <span class="muted small">${form.quality === "realistic" ? `${realisticCount} realistic instrument${realisticCount === 1 ? "" : "s"} available for this license (built in or downloaded); parts without one use the standard sound. <a href="#/settings">Get more in Settings</a>.` : form.quality === "standard" ? "The built-in sounds: small, fast, every instrument." : "Standard: small, fast, every instrument. Realistic: real recorded instruments where Tidewell has them."}</span>
+          <span class="muted small">${form.quality === "realistic" ? `Real instruments only: real recordings and real synths, never the General MIDI set. ${realisticCount} real sound${realisticCount === 1 ? "" : "s"} available for this license and these sources. <a href="#/settings">Get more in Settings</a>.` : form.quality === "standard" ? "Every sound, including the small General MIDI set: fast and complete." : "Standard: every sound, including the small General MIDI set. Realistic: real instruments only."}</span>
         </div>
       </section>
+      <section class="card" id="sources-card">${soundSourcesHtml(sources, form.sources)}</section>
       <section class="card">
         <h2 style="margin-bottom:4px">Genres</h2>
         <p class="muted small" style="margin:0">Pick one, or several and the producer chooses among them.</p>
@@ -620,7 +641,7 @@ function renderNew(view) {
     const groups = families.map((familyName) => {
       const members = visible.filter((instrument) => instrument.family === familyName && (!search || `${instrument.label} ${instrument.name} ${familyName}`.toLowerCase().includes(search)));
       if (!members.length) return "";
-      return `<div class="family">${escapeHtml(familyName)}</div><div class="options">${members.map((instrument) => `<button type="button" class="chip" data-instrument="${escapeHtml(instrument.id)}" aria-pressed="${form.instruments.includes(instrument.id)}" title="${escapeHtml(instrument.name)}">${escapeHtml(instrument.label)}${instrument.kind === "sfz" ? ` <span class="label realistic">Realistic</span>` : ""}${tagBadge(instrument.tag)}</button>`).join("")}</div>`;
+      return `<div class="family">${escapeHtml(familyName)}</div><div class="options">${members.map((instrument) => `<button type="button" class="chip" data-instrument="${escapeHtml(instrument.id)}" aria-pressed="${form.instruments.includes(instrument.id)}" title="${escapeHtml(instrument.name)}">${escapeHtml(instrument.label)}${instrument.real ? ` <span class="label realistic">Real</span>` : ""}${tagBadge(instrument.tag)}</button>`).join("")}</div>`;
     }).join("");
     const browser = view.querySelector("#instrument-browser");
     browser.classList.remove("collapsed");
@@ -653,11 +674,13 @@ function renderNew(view) {
     if (form.genres.length) parts.push(form.genres.join(", "));
     if (form.instruments.length) parts.push(`${form.instruments.length} instrument${form.instruments.length === 1 ? "" : "s"}${form.onlyTheseInstruments ? " only" : ""}`);
     if (form.quality) parts.push(form.quality === "realistic" ? "realistic sound" : "standard sound");
+    parts.push(form.sources.length ? `${form.sources.length} sound source${form.sources.length === 1 ? "" : "s"}` : "all sound sources");
     parts.push(form.formats.map((format) => format.toUpperCase()).join(" + "));
     const summary = document.getElementById("summary");
     summary.innerHTML = notAllowed.length ? `<span class="missing">Remove the instruments your license doesn't allow.</span>`
+      : outsideSources.length ? `<span class="missing">Remove the instruments outside your sound sources, or add their sources.</span>`
       : missing.length ? `<span class="missing">Still needed: ${escapeHtml(missing.join(", "))}.</span>` : escapeHtml(parts.join(" · "));
-    document.getElementById("generate").disabled = Boolean(missing.length || notAllowed.length);
+    document.getElementById("generate").disabled = Boolean(missing.length || notAllowed.length || outsideSources.length);
     const exportLine = document.getElementById("export-summary");
     if (exportLine) exportLine.textContent = exportSummary(form);
   };
@@ -666,6 +689,13 @@ function renderNew(view) {
   updateSummary();
   view.querySelectorAll("[data-license]").forEach((button) => button.addEventListener("click", () => { form.license = button.dataset.license; state.suggestion = null; renderNew(view); }));
   view.querySelectorAll("[data-quality]").forEach((button) => button.addEventListener("click", () => { form.quality = button.dataset.quality; renderNew(view); }));
+  // All is on while nothing else is picked: picking a source turns All off, clearing every pick turns it back on.
+  view.querySelectorAll("[data-source]").forEach((chip) => chip.addEventListener("click", () => {
+    const id = chip.dataset.source;
+    form.sources = id === "all" ? [] : form.sources.includes(id) ? form.sources.filter((item) => item !== id) : [...form.sources, id];
+    state.suggestion = null;
+    renderNew(view);
+  }));
   view.querySelectorAll("[data-format]").forEach((button) => button.addEventListener("click", () => {
     const format = button.dataset.format;
     form.formats = form.formats.includes(format) ? form.formats.filter((item) => item !== format) : [...form.formats, format];
@@ -688,7 +718,7 @@ function renderNew(view) {
     state.suggestion = { loading: true, inspiration: text };
     renderNew(view);
     try {
-      const result = await send("suggest_from_inspiration", { inspiration: text, genres: GENRES, license: form.license });
+      const result = await send("suggest_from_inspiration", { inspiration: text, genres: GENRES, license: form.license, quality: form.quality || "standard", sources: form.sources });
       state.suggestion = { ...result, inspiration: text };
     } catch (error) { state.suggestion = null; toast(error.message, true); }
     if (currentRoute().name === "new") renderNew(view);
@@ -699,7 +729,7 @@ function renderNew(view) {
     form.instruments = suggestionNow.instruments.filter((id) => instrumentById.has(id));
     if (suggestionNow.minutes) [form.minimum, form.maximum] = suggestionNow.minutes;
     form.inspiration = suggestionNow.inspired_by || "";
-    if (form.instruments.some((id) => instrumentById.get(id)?.kind === "sfz")) form.quality = "realistic";
+    if (!form.quality && form.instruments.some((id) => instrumentById.get(id)?.kind === "sfz")) form.quality = "realistic";
     state.suggestion = null;
     renderNew(view);
   });
@@ -731,14 +761,141 @@ function renderNew(view) {
   view.querySelectorAll("[data-mode]").forEach((button) => button.addEventListener("click", () => { form.onlyTheseInstruments = button.dataset.mode === "only"; renderNew(view); }));
   view.querySelector("#generate").addEventListener("click", async () => {
     if (!(form.minimum > 0 && form.maximum >= form.minimum)) return toast("Enter both lengths in minutes.", true);
+    const unreal = form.quality === "realistic" ? form.instruments.map((id) => instrumentById.get(id)).filter((instrument) => instrument && !instrument.real) : [];
+    if (unreal.length && !(await confirmUnrealPicks(unreal))) return;
     try {
       await send("produce", {
         minimum_minutes: form.minimum, maximum_minutes: form.maximum, genres: form.genres, vibe: form.vibe,
         inspiration: form.inspiration.trim(), instruments: form.instruments, only_these_instruments: form.onlyTheseInstruments,
         license: form.license, quality: form.quality, export: { formats: form.formats, sample_rate: form.sampleRate, bit_depth: form.bitDepth },
+        sources: form.sources,
         reference: form.reference && !form.reference.loading ? form.reference : null,
       });
     } catch (error) { toast(error.message, true); }
+  });
+}
+
+// New track > Sound sources: every place a sound can come from (built in, each downloaded or own library, each plugin
+// sound), with the ones the license allows. All is the default; picking any source narrows Suggest and the producer to it.
+function soundSources(licenseChoice) {
+  const found = new Map();
+  for (const instrument of INSTRUMENTS) {
+    if (instrument.unusable || !licenseChoice.tags.includes(instrument.tag || "free")) continue;
+    if (found.has(instrument.source)) continue;
+    const group = instrument.source === "builtin" ? "general" : instrument.kind === "plugin" ? "plugins" : instrument.source.startsWith("own_") ? "own" : "libraries";
+    found.set(instrument.source, { id: instrument.source, label: instrument.source_label || instrument.source, group, tag: instrument.tag });
+  }
+  return [...found.values()];
+}
+
+function soundSourcesHtml(sources, picked) {
+  const chip = (source) => `<button type="button" class="chip" data-source="${escapeHtml(source.id)}" aria-pressed="${picked.includes(source.id)}">${escapeHtml(source.label)}${source.group === "plugins" ? ` ${licenseLabel(source.tag, false)}` : ""}</button>`;
+  const group = (title, members) => members.length ? `<div class="family">${title}</div><div class="chips">${members.map(chip).join("")}</div>` : "";
+  const of = (name) => sources.filter((source) => source.group === name);
+  return `<h2 style="margin-bottom:4px">Sound sources</h2>
+    <p class="muted small" style="margin:0">Where this track's sounds may come from. Suggest settings and the producer only use what you pick here.</p>
+    <div class="genre-groups">
+      <div class="family">General</div><div class="chips"><button type="button" class="chip" data-source="all" aria-pressed="${!picked.length}">All</button>${of("general").map(chip).join("")}</div>
+      ${group("Downloaded libraries", of("libraries"))}${group("Your libraries", of("own"))}${group("Your plugins", of("plugins"))}
+    </div>
+    <p class="muted small" style="margin:12px 0 0">${picked.length ? `${picked.length} source${picked.length === 1 ? "" : "s"} picked · Clear all picks to go back to All.` : `All sources: ${sources.length} to pick from. <a href="#/settings">Add libraries or plugins in Settings</a>.`}</p>`;
+}
+
+// A modal question (Material 3 dialog): the title, the body (HTML) and the buttons, the last one the main action.
+// Resolves with the chosen button's value, or null when dismissed (Esc).
+function askDialog({ title, body, actions, danger = false }) {
+  return new Promise((resolve) => {
+    let dialog = document.getElementById("ask-dialog");
+    if (!dialog) { dialog = document.createElement("dialog"); dialog.id = "ask-dialog"; dialog.setAttribute("aria-labelledby", "ask-dialog-title"); document.body.appendChild(dialog); }
+    dialog.innerHTML = `<h1 id="ask-dialog-title" style="font-size:20px;margin-bottom:8px">${escapeHtml(title)}</h1><div>${body}</div>
+      <div class="row" style="justify-content:flex-end;margin-top:22px;gap:8px">${actions.map((action, index) => `<button type="button" class="button ${index === actions.length - 1 ? (danger ? "danger" : "primary") : "text"}" data-answer="${index}">${escapeHtml(action.label)}</button>`).join("")}</div>`;
+    const finish = (answer) => { dialog.close(); resolve(answer); };
+    dialog.querySelectorAll("[data-answer]").forEach((button) => button.addEventListener("click", () => finish(actions[Number(button.dataset.answer)].value)));
+    dialog.addEventListener("cancel", () => resolve(null), { once: true });
+    dialog.showModal();
+  });
+}
+
+// Library > ⋮ > Delete…: asks first (with how much room it frees), then deletes the track and all its files.
+async function deleteTrack(track, redraw) {
+  let size = "";
+  try {
+    const storage = await send("track_storage");
+    const entry = storage.tracks.find((item) => item.id === track.id);
+    if (entry) size = entry.folders.length ? ` (${bytesText(entry.bytes)} in ${escapeHtml(entry.folders.join(", "))})` : " (its files are no longer on this computer)";
+  } catch (error) { /* ask anyway */ }
+  const answer = await askDialog({
+    title: `Delete "${track.title}"?`,
+    body: `<p style="margin:0">This deletes the track, every version and render of it, and all its files from your computer${size}. It can't be undone.</p>`,
+    actions: [{ label: "Cancel", value: false }, { label: "Delete", value: true }], danger: true,
+  });
+  if (!answer) return;
+  try {
+    const result = await send("delete_track", { track_id: track.id });
+    state.tracks = state.tracks.filter((item) => item.id !== track.id);
+    if (state.justFinished === track.id) state.justFinished = null;
+    redraw();
+    toast(`Deleted. ${bytesText(result.freed_bytes)} freed.`);
+  } catch (error) { toast(error.message, true); }
+}
+
+// Settings > Save tracks to: a new folder can take the tracks already made along (moved, nothing left behind).
+async function changeSaveFolder(view, folder) {
+  const input = view.querySelector("#save_folder");
+  const current = (state.settings || SETTINGS).save_folder || "";
+  if (folder === current) return;
+  let storage = { tracks: [], with_files: 0, bytes: 0, folder: current };
+  try { storage = await send("track_storage"); } catch (error) { /* ask with what we know */ }
+  let answer = "only";
+  if (folder && storage.with_files) {
+    answer = await askDialog({
+      title: "Move your tracks too?",
+      body: `<p style="margin:0">You have ${storage.with_files} track${storage.with_files === 1 ? "" : "s"} (${bytesText(storage.bytes)}) in <span class="selectable">${escapeHtml(storage.folder)}</span>.
+        Tidewell can move them all to <span class="selectable">${escapeHtml(folder)}</span> and remove them from the old folder, or leave them where they are and save only new tracks there.</p>`,
+      actions: [{ label: "Cancel", value: null }, { label: "New tracks only", value: "only" }, { label: `Move ${storage.with_files} track${storage.with_files === 1 ? "" : "s"}`, value: "move" }],
+    });
+  }
+  if (!answer) { input.value = current; return; }
+  if (answer === "only") {
+    try { state.settings = await send("save_settings", { values: { save_folder: folder } }); SETTINGS = state.settings; toast("Saved. New tracks go to the new folder."); showTrackUsage(); }
+    catch (error) { input.value = current; toast(error.message, true); }
+    return;
+  }
+  const dialog = document.createElement("dialog");
+  dialog.setAttribute("aria-labelledby", "move-title");
+  dialog.innerHTML = `<h1 id="move-title" style="font-size:20px;margin-bottom:12px">Moving your tracks</h1>
+    <div id="move-progress"><div class="bar"><span style="width:0%"></span></div><p class="muted small move-text" style="margin:8px 0 0">Starting…</p></div>
+    <p class="muted small" style="margin:12px 0 0">Keep Tidewell open until this finishes.</p>`;
+  dialog.addEventListener("cancel", (event) => event.preventDefault());  // a move can't be stopped halfway
+  document.body.appendChild(dialog);
+  dialog.showModal();
+  try {
+    const result = await send("move_tracks", { folder });
+    state.settings = await send("get_settings"); SETTINGS = state.settings;
+    input.value = state.settings.save_folder;
+    showTrackUsage();
+    toast(result.skipped.length ? `Moved ${result.moved} track${result.moved === 1 ? "" : "s"}. ${result.skipped.length} stayed where ${result.skipped.length === 1 ? "it was" : "they were"}: ${result.skipped.join("; ")}` : `Moved ${result.moved} track${result.moved === 1 ? "" : "s"} (${bytesText(result.bytes)}).`, Boolean(result.skipped.length));
+  } catch (error) { input.value = current; toast(error.message, true); }
+  finally { dialog.close(); dialog.remove(); }
+}
+
+// Generate on a Realistic track with picks that aren't real asks first (Go back / Generate anyway).
+function confirmUnrealPicks(unreal) {
+  return new Promise((resolve) => {
+    let dialog = document.getElementById("unreal-picks");
+    if (!dialog) { dialog = document.createElement("dialog"); dialog.id = "unreal-picks"; dialog.setAttribute("aria-labelledby", "unreal-picks-title"); document.body.appendChild(dialog); }
+    const why = (instrument) => instrument.kind === "plugin" ? "your plugin, not marked as real" : instrument.source === "builtin" ? "built in, General MIDI" : "not a real recording";
+    dialog.innerHTML = `
+      <h1 id="unreal-picks-title" style="font-size:20px;margin-bottom:8px">Some picks aren't real instruments</h1>
+      <p style="margin:0">This is a Realistic track, but ${unreal.length === 1 ? "this pick isn't a real recording" : "these picks aren't real recordings"}:</p>
+      <ul>${unreal.map((instrument) => `<li>${escapeHtml(instrument.label)} (${why(instrument)})</li>`).join("")}</ul>
+      <p style="margin:0">The producer will leave ${unreal.length === 1 ? "it" : "them"} out or use the closest real instrument instead.</p>
+      <div class="row" style="justify-content:flex-end;margin-top:22px"><button type="button" class="button text" id="unreal-back">Go back</button><button type="button" class="button primary" id="unreal-go">Generate anyway</button></div>`;
+    const finish = (answer) => { dialog.close(); resolve(answer); };
+    dialog.querySelector("#unreal-back").addEventListener("click", () => finish(false));
+    dialog.querySelector("#unreal-go").addEventListener("click", () => finish(true));
+    dialog.addEventListener("cancel", () => resolve(false), { once: true });
+    dialog.showModal();
   });
 }
 
@@ -760,6 +917,7 @@ async function useAsTemplate(trackId) {
       template: { id: track.id, title: track.title },
       license: request.license || "any",
       quality: request.quality || "standard",
+      sources: request.sources || [],
       reference: request.reference?.file ? request.reference : null,
       formats: request.export?.formats || emptyForm().formats,
       sampleRate: request.export?.sample_rate || emptyForm().sampleRate,
@@ -923,11 +1081,29 @@ setInterval(() => {
 function soundsHtml(production) {
   if (!production.sounds?.length) return "";
   const fallbacks = production.sounds.filter((sound) => sound.fallback);
-  const chips = production.sounds.map((sound) => `<div class="sound${sound.fallback ? " fallback" : ""}" title="${sound.fallback ? "No realistic library downloaded for this sound, so it uses the standard one" : ""}"><span class="part">${escapeHtml(sound.part)}</span><span class="name">${escapeHtml(sound.display)} ${sound.realistic ? `<span class="label realistic">Realistic</span>` : sound.fallback ? `<span class="label">Standard</span>` : ""} ${sound.tag !== "free" ? licenseLabel(sound.tag) : ""}</span></div>`).join("");
+  const chips = production.sounds.map((sound) => `<div class="sound${sound.fallback ? " fallback" : ""}" title="${sound.fallback ? "No realistic library downloaded for this sound, so it uses the standard one" : ""}"><span class="part">${escapeHtml(sound.part)}</span><span class="name">${escapeHtml(sound.display)} ${sound.realistic ? `<span class="label realistic">Real</span>` : sound.fallback ? `<span class="label">Standard</span>` : ""} ${sound.tag !== "free" ? licenseLabel(sound.tag) : ""}</span></div>`).join("");
   const note = production.quality === "realistic"
-    ? (fallbacks.length ? `${fallbacks.length} of ${production.sounds.length} parts use the standard sound: no realistic library for ${escapeHtml(fallbacks.map((sound) => sound.display).join(", "))} is downloaded. <a href="#/settings">Sound libraries</a>` : "Every part plays a realistic library sound.")
-    : "Standard sound.";
+    ? (fallbacks.length ? `${fallbacks.length} of ${production.sounds.length} parts use a General MIDI sound (a track made before 0.6.0): ${escapeHtml(fallbacks.map((sound) => sound.display).join(", "))}. Render again on a Realistic track to use real instruments where Tidewell has them.` : "Realistic: every part plays a real instrument.")
+    : "Standard sound: real instruments where picked, the General MIDI set for the rest.";
   return `<div style="margin-top:14px"><p class="muted small" style="margin:0">${note}</p><div class="sounds-table">${chips}</div></div>`;
+}
+
+// The track's tier and, per sound, the licence it rests on (the same records as the rights sheet next to the files).
+function rightsHtml(files) {
+  if (!files.license_tag) return "";
+  const records = Array.isArray(files.rights) ? files.rights : [];
+  // One entry per source and licence, listing the parts that use it (the rights sheet file keeps one line per part).
+  const groups = new Map();
+  for (const record of records) {
+    const key = [record.source, record.license, record.clause, record.tier].join("|");
+    if (!groups.has(key)) groups.set(key, { ...record, parts: [] });
+    groups.get(key).parts.push(`${record.part} (${record.display})`);
+  }
+  const rows = [...groups.values()].map((group) => `<li>${escapeHtml(group.source)} ${licenseLabel(group.tier, false)}
+    <br><span class="muted small">Used by ${escapeHtml(group.parts.join(", "))} · ${escapeHtml(group.license)}${group.clause ? ` · “${escapeHtml(group.clause)}”` : ""}</span></li>`).join("");
+  return `<h2 style="margin:16px 0 6px">Rights ${licenseLabel(files.license_tag, false)}</h2>
+    <p class="muted small" style="margin:0 0 8px">${escapeHtml(LICENSE_TAG_HINTS[files.license_tag] || "")} The tier is the strictest of the sounds below.</p>
+    ${rows ? `<ul class="rights-list">${rows}</ul>` : ""}`;
 }
 
 function openNeedsYou() {
@@ -1015,8 +1191,8 @@ async function renderTrack(view, route) {
       <section class="card column-main" aria-label="Notes for the producer" id="listener-card">${listenerHtml(track, timeline)}</section>
       <div class="column-side">
         <section class="card"><h2>Concept</h2><p style="margin:0;font-size:14px;line-height:1.6;color:var(--text-soft)">${escapeHtml(concept.theme || "")} ${escapeHtml(concept.arc || "")}</p>
-          ${files.sounds?.length ? `<h2 style="margin:16px 0 0">Sounds</h2>${soundsHtml({ sounds: files.sounds, quality: files.sounds.some((sound) => sound.realistic || sound.fallback) ? "realistic" : "standard" })}` : ""}
-          ${files.license_tag && files.license_tag !== "free" ? `<p class="muted small" style="margin:12px 0 0">${escapeHtml(LICENSE_TAG_HINTS[files.license_tag])}</p>` : ""}</section>
+          ${files.sounds?.length ? `<h2 style="margin:16px 0 0">Sounds</h2>${soundsHtml({ sounds: files.sounds, quality: track.request?.quality || (files.sounds.some((sound) => sound.fallback) ? "realistic" : "standard") })}` : ""}
+          ${rightsHtml(files)}</section>
       </div>
     </div>
   </div>`;
@@ -1049,7 +1225,7 @@ async function renderTrack(view, route) {
   });
   view.querySelectorAll("[data-reveal]").forEach((button) => button.addEventListener("click", () => reveal(button.dataset.reveal)));
   view.querySelector("#files-menu")?.addEventListener("click", (event) => {
-    const entries = [["WAV", files.wav], ["FLAC", files.flac], ["MP3 320", files.mp3], ["MIDI", files.midi], ["Stems", files.stems?.[0]], ["Credits", files.credits]].filter(([, path]) => path);
+    const entries = [["WAV", files.wav], ["FLAC", files.flac], ["MP3 320", files.mp3], ["MIDI", files.midi], ["Stems", files.stems?.[0]], ["Rights sheet", files.rights_file], ["Credits", files.credits]].filter(([, path]) => path);
     openMenu(event.currentTarget, entries.map(([label, path]) => ({ label: `Show ${label}`, detail: label === "Stems" ? `${files.stems.length} files` : "", run: () => reveal(path) })));
   });
   view.querySelector("#track-more").addEventListener("click", (event) => openMenu(event.currentTarget, [
@@ -1134,7 +1310,8 @@ function playerHtml(track, files) {
   </div>`;
 }
 
-// Section chips: hovering a chip lights its stretch of the waveform (and the other way round); clicking picks it in "What to change".
+// Section chips: hovering a chip lights its stretch of the waveform; clicking a chip picks its section. The waveform
+// itself never picks or highlights a section: clicking it only moves the playhead.
 function wireSectionChips(view) {
   const highlight = (index) => {
     view.querySelectorAll("[data-section-index]").forEach((element) => element.classList.toggle("hover", index !== null && element.dataset.sectionIndex === String(index)));
@@ -1145,18 +1322,14 @@ function wireSectionChips(view) {
     chip.addEventListener("mouseleave", () => highlight(null));
     chip.addEventListener("click", () => pickSection(view, chip.getAttribute("aria-pressed") === "true" ? null : chip.dataset.sectionIndex));
   });
-  view.querySelectorAll(".wave g[data-section-index]").forEach((group) => {
-    group.addEventListener("mouseenter", () => highlight(group.dataset.sectionIndex));
-    group.addEventListener("mouseleave", () => highlight(null));
-  });
 }
 
 // Picks a section (index) or clears the pick (null): the chip and its stretch of the waveform light up and the
-// section plays from its start. Clicking the picked section again clears it.
+// section plays from its start. Clicking the picked chip again clears it.
 function pickSection(view, index, playFromStart = true) {
   const chip = index === null ? null : view.querySelector(`.section-chip[data-section-index="${index}"]`);
   view.querySelectorAll(".section-chip").forEach((element) => element.setAttribute("aria-pressed", String(element === chip)));
-  view.querySelectorAll(".wave g[data-section-index]").forEach((group) => group.classList.toggle("picked", Boolean(chip) && group.dataset.sectionIndex === String(index)));
+  view.querySelectorAll(".wave g[data-section-index]").forEach((group) => group.classList.toggle("chosen", Boolean(chip) && group.dataset.sectionIndex === String(index)));
   view.querySelector(".player")?.classList.toggle("picking", Boolean(chip));
   if (!chip || !playFromStart) return;
   const audio = view.querySelector("#audio");
@@ -1189,14 +1362,8 @@ function wirePlayer(view, timeline = []) {
     audio.currentTime = share * (audio.duration || Number(wave.getAttribute("aria-valuemax")));
     paint();
   };
-  // A click on the waveform seeks there; clicking inside the picked section's stretch again clears the pick.
-  wave.addEventListener("click", (event) => {
-    const group = event.target.closest?.("g[data-section-index]");
-    const picked = view.querySelector(".section-chip[aria-pressed=true]");
-    if (group && picked && picked.dataset.sectionIndex === group.dataset.sectionIndex) { pickSection(view, null); return; }
-    if (group) pickSection(view, group.dataset.sectionIndex, false);
-    seek(event.clientX);
-  });
+  // A click anywhere on the waveform only moves the playhead there (sections are picked with their chips).
+  wave.addEventListener("click", (event) => seek(event.clientX));
   wave.addEventListener("keydown", (event) => {
     if (event.key === "ArrowRight") { audio.currentTime += 5; paint(); }
     if (event.key === "ArrowLeft") { audio.currentTime -= 5; paint(); }
@@ -1255,6 +1422,7 @@ async function renderLibrary(view) {
         ...(track.resumable && !producingThis ? [{ label: "Resume", icon: ICONS.resume, run: () => resumeTrack(track.id) }] : []),
         { label: "Rename", icon: ICONS.pencil, run: () => { state.library.renaming = track.id; draw(); } },
         { label: "Use as template", icon: ICONS.copy, run: () => useAsTemplate(track.id) },
+        ...(producingThis ? [] : ["divider", { label: "Delete…", icon: ICONS.trash, run: () => deleteTrack(track, draw) }]),
       ]);
     }));
     const input = view.querySelector("#rename-input");
@@ -1308,24 +1476,26 @@ async function renderSettings(view) {
     ${panel("producer", `<section class="card"><h2>Producer behaviour</h2><div class="stack" style="gap:18px">
       <label class="setting-line"><span>Critic → Fixer rounds per section<br><span class="muted small">After this many, the producer stops and asks you.</span></span><input type="number" id="critic_fixer_rounds" min="1" value="${settings.critic_fixer_rounds}" style="width:120px"></label>
       <label class="setting-line"><span>Mixer rounds per render<br><span class="muted small">After every render the Mixer listens to the measured mix and adjusts it, up to this many times. 0 turns it off.</span></span><input type="number" id="mixer_rounds" min="0" value="${settings.mixer_rounds ?? 3}" style="width:120px"></label>
+      <label class="setting-line"><span>Realism check rounds<br><span class="muted small">After the parts are played, Tidewell listens for notes that make no sound and pads that don't sit steady, and the Fixer corrects them, up to this many times. 0 turns it off.</span></span><input type="number" id="realism_rounds" min="0" value="${settings.realism_rounds ?? 1}" style="width:120px"></label>
       <div class="setting-line"><span>Past tracks the producer reads<br><span class="muted small">One line each, so new tracks come out different.</span></span><span style="width:220px">${select("past_tracks_read", settings.past_tracks_read, [["all", "All tracks"], ["same_genre", "Same genre only"], ["none", "None"]], "Past tracks the producer reads")}</span></div>
     </div></section>`)}
     ${panel("notifications", `<section class="card"><h2>Notifications</h2>
       <label class="setting-line"><span>Notify me when a track is ready<br><span class="muted small">A system notification, shown when Tidewell isn't the window in front.</span></span><input type="checkbox" role="switch" class="switch" id="notify_when_ready" ${settings.notify_when_ready === false ? "" : "checked"}></label>
     </section>`)}
     ${panel("sound", `<section class="card"><h2>Sound and export</h2><div class="grid-two">
-      <label class="field">Instrument sounds${select("instrument_sounds", settings.instrument_sounds, [["builtin", "Built-in sounds"], ["plugins", "Built-in + my plugins (VST3 / AU)"]])}</label>
-      <label class="field">Plugin folder<div class="folder-row"><input type="text" id="plugin_folder" value="${escapeHtml(settings.plugin_folder)}" placeholder="e.g. ${escapeHtml(EXAMPLE_PATHS.plugins)}"><button type="button" class="button" data-browse="plugin_folder">Browse…</button></div></label>
       <div class="field">Files for new tracks<div class="chips" id="export_formats">${["wav", "flac", "mp3"].map((format) => `<button type="button" class="chip" data-export-format="${format}" aria-pressed="${(settings.export_formats || []).includes(format)}">${format.toUpperCase()}${format === "mp3" ? " 320" : ""}</button>`).join("")}</div><span class="help">${EXPORT_HELP.formats}</span></div>
       <label class="field">Sample rate${select("sample_rate", settings.sample_rate, [["48000", "48 kHz (recommended)"], ["44100", "44.1 kHz"]])}<span class="help" id="sample_rate-help">${EXPORT_HELP.sampleRate[settings.sample_rate] || ""}</span></label>
       <label class="field">Bit depth (WAV and FLAC)${select("bit_depth", settings.bit_depth, [["24", "24-bit (recommended)"], ["16", "16-bit"]])}<span class="help" id="bit_depth-help">${EXPORT_HELP.bitDepth[settings.bit_depth] || ""}</span></label>
       <label class="field">Loudness${select("loudness_lufs", settings.loudness_lufs, [["-14", "YouTube (−14 LUFS)"], ["-18", "Quiet background (−18 LUFS)"]])}</label>
       <label class="field" style="grid-column:1 / -1">Save tracks to (leave empty for Tidewell/Tracks in your home folder)<div class="folder-row"><input type="text" id="save_folder" value="${escapeHtml(settings.save_folder)}" placeholder="e.g. ${escapeHtml(EXAMPLE_PATHS.tracks)}"><button type="button" class="button" data-browse="save_folder">Browse…</button></div></label>
+      <label class="setting-line" style="grid-column:1 / -1"><span>Save stems<br><span class="muted small">One lossless file per part next to each track, for mixing it again in another app. They take most of a track's space (about 400 MB for a 4-minute track with 6 parts). Applies to tracks made from now on; tracks already made keep their stems.</span></span><input type="checkbox" role="switch" class="switch" id="save_stems" ${settings.save_stems ? "checked" : ""}></label>
+      <p class="muted small" id="tracks-usage" style="grid-column:1 / -1;margin:-4px 0 0"></p>
     </div></section>
-    ${settings.instrument_sounds === "plugins" ? `<section class="card"><h2 style="margin-bottom:4px">Your plugins' licenses</h2><p class="muted small" style="margin:0 0 14px">Tag each plugin with what its license lets you do with the music. Untagged plugins count as “Needs license”, and New track's license choice uses these tags.</p><div class="stack" id="plugin-tags">${INSTRUMENTS.filter((instrument) => instrument.kind === "plugin").map((instrument) => instrument.unusable
-        ? `<div class="setting-line"><span>${escapeHtml(instrument.label)}<br><span class="muted small">${escapeHtml(instrument.unusable)}</span></span><span class="status bad">Can't load</span></div>`
-        : `<div class="setting-line"><span>${escapeHtml(instrument.label)}</span><span style="width:220px">${select(`plugin-tag-${instrument.id}`, (settings.plugin_tags || {})[instrument.id] || "license", Object.entries(TAG_LABELS), `License of ${instrument.label}`)}</span></div>`).join("") || `<p class="muted small">No plugins found in the plugin folder.</p>`}</div></section>` : ""}`)}
-    ${panel("libraries", `<section class="card" id="libraries-card"><h2 style="margin-bottom:4px">Sound libraries</h2><p class="muted small" style="margin:0">Loading…</p></section>`)}
+`)}
+    ${panel("libraries", `<section class="card" id="plugins-card"><h2 style="margin-bottom:4px">Your plugins</h2><p class="muted small" style="margin:0">Loading…</p></section>
+      <section class="card" id="libraries-card"><h2 style="margin-bottom:4px">Downloadable libraries</h2><p class="muted small" style="margin:0">Loading…</p></section>
+      <section class="card" id="own-libraries-card"></section>
+      <section class="card" id="builtin-card"></section>`)}
   </div>`;
   view.querySelectorAll("[data-tab]").forEach((button) => button.addEventListener("click", () => { state.settingsTab = button.dataset.tab; renderSettings(view); }));
   const collect = () => ({
@@ -1333,15 +1503,14 @@ async function renderSettings(view) {
     models: Object.fromEntries(AGENTS.map((agent) => [agent, view.querySelector(`#model-${agent}`).value])),
     critic_fixer_rounds: Math.round(Number(view.querySelector("#critic_fixer_rounds").value)),
     mixer_rounds: Math.round(Number(view.querySelector("#mixer_rounds").value)),
+    realism_rounds: Math.round(Number(view.querySelector("#realism_rounds").value)),
     past_tracks_read: view.querySelector("#past_tracks_read").value,
-    instrument_sounds: view.querySelector("#instrument_sounds").value,
-    plugin_folder: view.querySelector("#plugin_folder").value.trim(),
     export_formats: [...view.querySelectorAll("[data-export-format][aria-pressed=true]")].map((chip) => chip.dataset.exportFormat),
     sample_rate: Number(view.querySelector("#sample_rate").value),
     bit_depth: Number(view.querySelector("#bit_depth").value),
-    plugin_tags: Object.fromEntries([...view.querySelectorAll("select[id^=plugin-tag-]")].map((element) => [element.id.slice("plugin-tag-".length), element.value])),
     loudness_lufs: Number(view.querySelector("#loudness_lufs").value),
-    save_folder: view.querySelector("#save_folder").value.trim(),
+    save_stems: view.querySelector("#save_stems").checked,
+    save_folder: (state.settings || SETTINGS).save_folder || "",  // changed only through changeSaveFolder (it can move the tracks)
     notify_when_ready: view.querySelector("#notify_when_ready").checked,
   });
   // Every change saves at once (typed text when you leave the field or press Enter); the snackbar says so.
@@ -1351,14 +1520,13 @@ async function renderSettings(view) {
     if (JSON.stringify(values) === saved) return;
     if (!(values.critic_fixer_rounds >= 1)) return toast("Rounds must be 1 or more.", true);
     if (!(values.mixer_rounds >= 0)) return toast("Mixer rounds must be 0 or more.", true);
+    if (!(values.realism_rounds >= 0)) return toast("Realism check rounds must be 0 or more.", true);
     if (!values.export_formats.length) return toast("Pick at least one file type.", true);
     try {
       const before = JSON.parse(saved);
-      const pluginsChanged = before.instrument_sounds !== values.instrument_sounds || before.plugin_folder !== values.plugin_folder;
       state.settings = await send("save_settings", { values }); SETTINGS = state.settings; saved = JSON.stringify(values);
       toast("Saved.");
       if (before.claude_command !== values.claude_command) refreshStatus();
-      if (pluginsChanged) { try { INSTRUMENTS = await send("list_instruments", { license: "any" }); } catch (error) { /* keep the last list */ } renderSettings(view); }
     } catch (error) { toast(error.message, true); }
   };
   view.querySelector("#sample_rate").addEventListener("change", (event) => { view.querySelector("#sample_rate-help").textContent = EXPORT_HELP.sampleRate[event.target.value]; });
@@ -1368,8 +1536,9 @@ async function renderSettings(view) {
     if (!view.querySelector("#export_formats [aria-pressed=true]")) { chip.setAttribute("aria-pressed", "true"); return toast("Keep at least one file type.", true); }
     saveNow();
   }));
+  view.querySelector("#save_folder").addEventListener("change", (event) => changeSaveFolder(view, event.target.value.trim()));
   view.querySelectorAll("[role=tabpanel]:not(#panel-libraries) select, [role=tabpanel]:not(#panel-libraries) input").forEach((element) => {
-    if (element.id === "model-all") return;
+    if (element.id === "model-all" || element.id === "save_folder") return;
     element.addEventListener("change", saveNow);
     if (element.type === "text" || element.type === "number") element.addEventListener("keydown", (event) => { if (event.key === "Enter") element.blur(); });
   });
@@ -1390,9 +1559,22 @@ async function renderSettings(view) {
     const folder = await pickFolder(input.value.trim());
     if (!folder) return;
     input.value = folder;
+    if (button.dataset.browse === "save_folder") return changeSaveFolder(view, folder);
     saveNow();
   }));
   refreshLibraries();
+  refreshPlugins();
+  showTrackUsage();
+}
+
+// Settings > Sound and export: how many tracks are saved, how much room they take and where.
+async function showTrackUsage() {
+  const line = document.getElementById("tracks-usage");
+  if (!line) return;
+  try {
+    const storage = await send("track_storage");
+    line.innerHTML = storage.with_files ? `${storage.with_files === 1 ? "Your 1 track takes" : `Your ${storage.with_files} tracks take`} ${bytesText(storage.bytes)} in <span class="selectable">${escapeHtml(storage.folder)}</span>. Pick another folder to move them there.` : `Tracks are saved in <span class="selectable">${escapeHtml(storage.folder)}</span>.`;
+  } catch (error) { line.textContent = ""; }
 }
 
 // ---------------- Settings > Sound libraries ----------------
@@ -1424,7 +1606,27 @@ function drawLibraries() {
   const selected = state.selectedInstruments;
   const selecting = Boolean(state.librarySelecting);
   const missing = builtIn.flatMap((library) => library.instruments.filter((instrument) => !instrument.installed));
-  const selectedBytes = missing.filter((instrument) => selected.has(instrument.id)).reduce((sum, instrument) => sum + instrument.bytes, 0);
+  // Search, family, tier and download-status filters (kept while the card redraws).
+  const filter = state.libraryFilter = state.libraryFilter || { search: "", family: "", tier: "", status: "" };
+  const families = [...new Set(builtIn.flatMap((library) => library.instruments.map((instrument) => instrument.family)))].sort();
+  const words = filter.search.trim().toLowerCase();
+  const shownLibraries = builtIn.filter((library) => {
+    const installedCount = library.instruments.filter((instrument) => instrument.installed).length;
+    if (filter.tier && library.tag !== filter.tier) return false;
+    if (filter.status === "downloaded" && !installedCount) return false;
+    if (filter.status === "missing" && installedCount === library.instruments.length) return false;
+    if (filter.family && !library.instruments.some((instrument) => instrument.family === filter.family)) return false;
+    return !words || `${library.name} ${library.by} ${library.instruments.map((instrument) => `${instrument.name} ${instrument.family}`).join(" ")}`.toLowerCase().includes(words);
+  });
+  const tiersPresent = Object.keys(TAG_LABELS).filter((tag) => builtIn.some((library) => library.tag === tag));
+  const filterChip = (kind, value, label) => `<button type="button" class="chip" data-library-filter="${kind}" data-value="${value}" aria-pressed="${filter[kind] === value}">${label}</button>`;
+  const filters = `<div class="library-filters">
+      <div class="row" style="gap:10px"><input type="search" id="library-search" placeholder="Search ${builtIn.length} libraries, e.g. cello, drums, piano" value="${escapeHtml(filter.search)}" style="flex:1">
+        <select id="library-family" aria-label="Instrument family"><option value="">All instrument families</option>${families.map((name) => `<option value="${escapeHtml(name)}" ${filter.family === name ? "selected" : ""}>${escapeHtml(name)}</option>`).join("")}</select></div>
+      <div class="row" style="gap:16px;margin-top:10px;flex-wrap:wrap"><div class="chips">${filterChip("tier", "", "All tiers")}${tiersPresent.map((tag) => filterChip("tier", tag, TAG_LABELS[tag])).join("")}</div>
+        <div class="chips">${filterChip("status", "", "All")}${filterChip("status", "downloaded", "Downloaded")}${filterChip("status", "missing", "Not downloaded")}</div></div>
+    </div>`;
+  const selectedBytes = selectionBytes(missing.filter((instrument) => selected.has(instrument.id)));
   const queue = state.downloadQueue;
   // While downloading: progress and Cancel all. In Select mode: Select all / none and Download selected.
   const bar = queue ? (() => {
@@ -1450,8 +1652,9 @@ function drawLibraries() {
     const have = library.instruments.filter((instrument) => instrument.installed);
     const lacking = library.instruments.filter((instrument) => !instrument.installed);
     const busy = lacking.some((instrument) => state.downloads[instrument.id]);
-    const total = library.instruments.reduce((sum, instrument) => sum + instrument.bytes, 0);
-    const lackingBytes = lacking.reduce((sum, instrument) => sum + instrument.bytes, 0);
+    // Instruments of one library share recordings, so the engine counts the library's files once.
+    const total = library.bytes ?? library.instruments.reduce((sum, instrument) => sum + instrument.bytes, 0);
+    const lackingBytes = library.missing_bytes ?? lacking.reduce((sum, instrument) => sum + instrument.bytes, 0);
     const one = library.instruments.length === 1;
     const button = lacking.length
       ? `<button type="button" class="button ${have.length ? "" : "tonal "}small-button" data-download-library="${library.id}" ${ready && !queue && !busy ? "" : "disabled"}>${one ? "Download" : have.length ? `Download the other ${lacking.length}` : `Download all ${library.instruments.length}`} · ${bytesText(lackingBytes)}</button>`
@@ -1468,8 +1671,8 @@ function drawLibraries() {
     </div>`;
   };
   card.innerHTML = `
-    <h2 style="margin-bottom:4px">Sound libraries</h2>
-    <p class="muted small" style="margin:0 0 14px">Optional realistic instruments, played by the free sfizz player (fetched with your first one). Tidewell's built-in sounds always work without them. Download only what you need; each can be removed again.</p>
+    <h2 style="margin-bottom:4px">Downloadable libraries</h2>
+    <p class="muted small" style="margin:0 0 14px">Optional real instruments, played by the free sfizz player (fetched with your first one). Tidewell's built-in sounds always work without them. Download only what you need; each can be removed again.</p>
     <label class="field">Folder for libraries (pick one outside Tidewell's folder, ideally not on your system drive)
       <div class="folder-row"><input type="text" id="library-folder" value="${escapeHtml(overview.folder)}" placeholder="e.g. ${escapeHtml(EXAMPLE_PATHS.libraries)}"><button type="button" class="button" data-browse="library-folder">Browse…</button><button type="button" class="button text" id="use-folder">Use this folder</button></div></label>
     ${check && !check.ok ? `<p class="notice error">${escapeHtml(check.problem)}</p>` : ""}
@@ -1479,10 +1682,30 @@ function drawLibraries() {
       ${ready && !queue && !selecting && missing.length ? `<button type="button" class="button text small-button" id="select-mode">Select several</button>` : ""}
     </div>
     ${ready ? bar : ""}
-    <div class="stack${selecting ? " selecting" : ""}" style="margin-top:12px;gap:10px">${builtIn.map(libraryCard).join("")}</div>
-    <div class="row" style="justify-content:space-between;align-items:center;margin:24px 0 4px"><h2 style="margin:0">Your own libraries</h2><button type="button" class="button tonal small-button" id="add-own-open">Add library</button></div>
-    <p class="muted small" style="margin:0 0 12px">A folder of SFZ instruments you have. You decide its license tag; you are responsible for what its license allows.</p>
+    ${filters}
+    <div class="stack${selecting ? " selecting" : ""}" style="margin-top:12px;gap:10px">${shownLibraries.map(libraryCard).join("") || `<p class="muted small" style="margin:0">No library matches these filters.</p>`}</div>`;
+  const ownCard = document.getElementById("own-libraries-card");
+  if (ownCard) {
+    ownCard.innerHTML = `<div class="row" style="justify-content:space-between;align-items:center;margin:0 0 4px"><h2 style="margin:0">Your own libraries</h2><button type="button" class="button tonal small-button" id="add-own-open">Add library</button></div>
+    <p class="muted small" style="margin:0 0 12px">A folder of SFZ instruments you have. You choose its tier; you are responsible for what its license allows.</p>
     <div class="stack" style="gap:10px">${own.map((library) => `<div class="library-card"><div class="library-top"><span class="title">${escapeHtml(library.name)} ${licenseLabel(library.tag, false)}</span><button type="button" class="button text small-button" data-remove-own="${escapeHtml(library.id)}">Forget</button></div><div class="library-meta">${escapeHtml(library.source)} · ${library.instruments.length} instrument${library.instruments.length === 1 ? "" : "s"}</div></div>`).join("") || `<p class="muted small" style="margin:0">None added.</p>`}</div>`;
+    ownCard.querySelectorAll("[data-remove-own]").forEach((button) => button.addEventListener("click", async () => {
+      try { state.libraries = await send("remove_own_library", { library: button.dataset.removeOwn }); refreshLibraries(); }
+      catch (error) { toast(error.message, true); }
+    }));
+    ownCard.querySelector("#add-own-open").addEventListener("click", openAddLibrary);
+  }
+  drawBuiltIn();
+  card.querySelector("#library-search").addEventListener("input", (event) => {
+    filter.search = event.target.value;
+    const caret = event.target.selectionStart;
+    drawLibraries();
+    const search = document.getElementById("library-search");
+    search.focus();
+    search.setSelectionRange(caret, caret);
+  });
+  card.querySelector("#library-family").addEventListener("change", (event) => { filter.family = event.target.value; drawLibraries(); });
+  card.querySelectorAll("[data-library-filter]").forEach((chip) => chip.addEventListener("click", () => { filter[chip.dataset.libraryFilter] = chip.dataset.value; drawLibraries(); }));
   card.querySelectorAll("details[data-library-details]").forEach((details) => details.addEventListener("toggle", () => {
     if (details.open) state.openLibraries.add(details.dataset.libraryDetails); else state.openLibraries.delete(details.dataset.libraryDetails);
   }));
@@ -1546,11 +1769,123 @@ function drawLibraries() {
     try { state.libraries = await send("remove_library_instrument", { instrument: button.dataset.removeInstrument }); refreshLibraries(); }
     catch (error) { toast(error.message, true); }
   }));
-  card.querySelectorAll("[data-remove-own]").forEach((button) => button.addEventListener("click", async () => {
-    try { state.libraries = await send("remove_own_library", { library: button.dataset.removeOwn }); refreshLibraries(); }
+}
+
+// Settings > Sound libraries > Your plugins: instruments the listener owns (VST3, and AU on a Mac). Tidewell never ships or
+// installs them; it scans the standard plugin folders and any the listener adds. Per plugin: its tier, whether it's a
+// real instrument (only then can Realistic tracks use it), a description for the agents, and optional preset files
+// (.vstpreset), each one a separate sound.
+async function refreshPlugins(rescan = false) {
+  try { state.plugins = await send("plugin_overview", { rescan }); } catch (error) { state.plugins = { error: error.message }; }
+  drawPlugins();
+}
+
+async function pickPresetFile() {
+  if (!tauri) return "";
+  try {
+    const chosen = await tauri.core.invoke("plugin:dialog|open", { options: { directory: false, multiple: false, title: "Choose a preset file",
+      filters: [{ name: "VST3 preset", extensions: ["vstpreset"] }] } });
+    return typeof chosen === "string" ? chosen : (chosen?.path || "");
+  } catch (error) { toast(String(error), true); return ""; }
+}
+
+function drawPlugins() {
+  const card = document.getElementById("plugins-card");
+  if (!card || !state.plugins) return;
+  const overview = state.plugins;
+  if (overview.error) { card.innerHTML = `<h2>Your plugins</h2><p class="notice error">${escapeHtml(overview.error)}</p>`; return; }
+  const fileName = (path) => path.split(/[\\/]/).pop();
+  const folderChips = [
+    ...overview.standard_folders.map((folder) => `<span class="chip">${escapeHtml(folder)} <span class="muted small">(standard)</span></span>`),
+    ...overview.folders.map((folder) => `<span class="chip">${escapeHtml(folder)}<button type="button" class="remove" data-remove-plugin-folder="${escapeHtml(folder)}" aria-label="Stop scanning ${escapeHtml(folder)}">×</button></span>`),
+  ].join("");
+  const presetLine = (plugin, preset, index) => `<div class="preset-row">
+      <span><strong>${escapeHtml(preset.name)}</strong> <span class="muted small">${escapeHtml(fileName(preset.path))}</span>${preset.found ? "" : ` <span class="status bad">File not found</span>`}</span>
+      <input type="text" value="${escapeHtml(preset.description || "")}" placeholder="What it sounds like, e.g. strummed steel-string guitar" data-preset-description="${escapeHtml(plugin.id)}" data-index="${index}" aria-label="Description of ${escapeHtml(preset.name)}">
+      <button type="button" class="link-button" data-change-preset="${escapeHtml(plugin.id)}" data-index="${index}">Change</button>
+      <button type="button" class="link-button" data-remove-preset="${escapeHtml(plugin.id)}" data-index="${index}">Remove</button></div>`;
+  const pluginCard = (plugin) => `<div class="library-card" data-plugin="${escapeHtml(plugin.id)}">
+      <div class="library-top"><span class="title">${escapeHtml(plugin.name)} ${licenseLabel(plugin.tag, false)} ${plugin.unusable ? `<span class="status bad">Can't load</span>` : statusLabel("found")}</span>
+        ${plugin.unusable ? "" : `<span class="row" style="gap:12px;align-items:center"><label class="row" style="gap:8px;align-items:center">Real instrument<input type="checkbox" role="switch" class="switch" data-plugin-real="${escapeHtml(plugin.id)}" ${plugin.real ? "checked" : ""}></label>
+        <select data-plugin-tag="${escapeHtml(plugin.id)}" aria-label="Tier of ${escapeHtml(plugin.name)}">${Object.entries(TAG_LABELS).map(([key, label]) => `<option value="${key}" ${plugin.tag === key ? "selected" : ""}>${label}</option>`).join("")}</select></span>`}</div>
+      <div class="library-meta selectable">${escapeHtml(plugin.path)}</div>
+      ${plugin.unusable ? `<div class="library-meta">${escapeHtml(plugin.unusable)}</div>` : `
+      <input type="text" class="plugin-description" value="${escapeHtml(plugin.description)}" placeholder="What it is, for the agents, e.g. orchestral strings library" data-plugin-description="${escapeHtml(plugin.id)}" aria-label="Description of ${escapeHtml(plugin.name)}">
+      <div class="library-meta">${plugin.presets.length ? `Presets: each one is a separate sound.` : "No preset: plays the plugin's default sound."} <button type="button" class="link-button" data-add-preset="${escapeHtml(plugin.id)}">${plugin.presets.length ? "Add another preset" : "Add a preset"}</button></div>
+      ${plugin.presets.map((preset, index) => presetLine(plugin, preset, index)).join("")}`}
+    </div>`;
+  card.innerHTML = `<h2 style="margin-bottom:4px">Your plugins</h2>
+    <p class="muted small" style="margin:0 0 14px">Instruments you own (VST3, and AU on Mac). Tidewell never ships or shares them: you install each one yourself, and every track made with one is tagged with its tier.</p>
+    <div class="field">Plugin folders<div class="chips">${folderChips}</div></div>
+    <div class="row" style="gap:10px;margin:10px 0 14px"><button type="button" class="button small-button" id="add-plugin-folder">Add folder…</button><button type="button" class="button text small-button" id="rescan-plugins">Scan again</button></div>
+    <div class="stack" style="gap:10px">${overview.plugins.map(pluginCard).join("") || `<p class="muted small" style="margin:0">No plugins found in these folders.</p>`}</div>`;
+  const plugin = (id) => overview.plugins.find((item) => item.id === id);
+  const save = async (id, values, message = "Saved.") => {
+    try { state.plugins = await send("save_plugin", { plugin: id, values }); toast(message); }
     catch (error) { toast(error.message, true); }
+    try { INSTRUMENTS = await send("list_instruments", { license: "any" }); } catch (error) { /* keep the last list */ }
+    drawPlugins();
+  };
+  const presetsOf = (id) => plugin(id).presets.map(({ name, path, description, range }) => ({ name, path, description, range }));
+  card.querySelector("#rescan-plugins").addEventListener("click", () => refreshPlugins(true));
+  card.querySelector("#add-plugin-folder").addEventListener("click", async () => {
+    const folder = await pickFolder("");
+    if (!folder) return;
+    try { state.plugins = await send("set_plugin_folders", { folders: [...overview.folders, folder] }); toast("Folder added."); } catch (error) { toast(error.message, true); }
+    try { INSTRUMENTS = await send("list_instruments", { license: "any" }); } catch (error) { /* keep the last list */ }
+    drawPlugins();
+  });
+  card.querySelectorAll("[data-remove-plugin-folder]").forEach((button) => button.addEventListener("click", async () => {
+    try { state.plugins = await send("set_plugin_folders", { folders: overview.folders.filter((folder) => folder !== button.dataset.removePluginFolder) }); } catch (error) { toast(error.message, true); }
+    drawPlugins();
   }));
-  card.querySelector("#add-own-open").addEventListener("click", openAddLibrary);
+  card.querySelectorAll("[data-plugin-real]").forEach((box) => box.addEventListener("change", () => save(box.dataset.pluginReal, { real: box.checked })));
+  card.querySelectorAll("[data-plugin-tag]").forEach((element) => element.addEventListener("change", () => save(element.dataset.pluginTag, { tag: element.value })));
+  card.querySelectorAll("[data-plugin-description]").forEach((input) => {
+    input.addEventListener("change", () => save(input.dataset.pluginDescription, { description: input.value }));
+    input.addEventListener("keydown", (event) => { if (event.key === "Enter") input.blur(); });
+  });
+  card.querySelectorAll("[data-preset-description]").forEach((input) => {
+    input.addEventListener("change", () => {
+      const presets = presetsOf(input.dataset.presetDescription);
+      presets[Number(input.dataset.index)].description = input.value;
+      save(input.dataset.presetDescription, { presets });
+    });
+    input.addEventListener("keydown", (event) => { if (event.key === "Enter") input.blur(); });
+  });
+  card.querySelectorAll("[data-add-preset]").forEach((button) => button.addEventListener("click", async () => {
+    const path = await pickPresetFile();
+    if (path) save(button.dataset.addPreset, { presets: [...presetsOf(button.dataset.addPreset), { path }] }, "Preset added.");
+  }));
+  card.querySelectorAll("[data-change-preset]").forEach((button) => button.addEventListener("click", async () => {
+    const path = await pickPresetFile();
+    if (!path) return;
+    const presets = presetsOf(button.dataset.changePreset);
+    presets[Number(button.dataset.index)] = { ...presets[Number(button.dataset.index)], path, name: "" };
+    save(button.dataset.changePreset, { presets });
+  }));
+  card.querySelectorAll("[data-remove-preset]").forEach((button) => button.addEventListener("click", () => {
+    const presets = presetsOf(button.dataset.removePreset);
+    presets.splice(Number(button.dataset.index), 1);
+    save(button.dataset.removePreset, { presets }, "Preset removed.");
+  }));
+}
+
+// Settings > Sound libraries > Built in: what Tidewell ships, always there without downloading anything.
+function drawBuiltIn() {
+  const card = document.getElementById("builtin-card");
+  if (!card) return;
+  const builtIn = INSTRUMENTS.filter((instrument) => instrument.source === "builtin");
+  const count = (test) => builtIn.filter(test).length;
+  const rooms = state.libraries?.rooms || 0;
+  const row = (name, detail, tag, real) => `<div class="setting-line"><span>${escapeHtml(name)} ${licenseLabel(tag, false)}${real ? ` <span class="label realistic">Real</span>` : ""}<br><span class="muted small">${detail}</span></span></div>`;
+  card.innerHTML = `<h2 style="margin-bottom:4px">Built in</h2><p class="muted small" style="margin:0 0 12px">Ships with Tidewell: always there, nothing to download.</p><div class="stack" style="gap:12px">
+    ${row("Martin HD28 acoustic guitar", "A real recorded steel-string guitar. Used only when nothing better is installed.", "free", true)}
+    ${row(`Tidewell synths (${count((instrument) => instrument.kind === "synth")})`, "Pads, basses, leads, keys and plucks made in code. Real synths, so Realistic tracks may use them. 0 MB.", "free", true)}
+    ${row(`Textures (${count((instrument) => instrument.kind === "texture")})`, "Rain, ocean and other sounds made in code.", "free", true)}
+    ${row(`General MIDI set (${count((instrument) => instrument.kind === "soundfont" || instrument.kind === "drums")})`, "GeneralUser GS: every instrument, small and fast. Standard tracks only; Realistic never uses it.", "free", false)}
+    ${row("Real rooms (Voxengo IM Reverbs)", rooms ? `${rooms} recorded rooms and halls the producer can place a track in. 6.9 MB.` : "Not installed: tracks use Tidewell's own reverb instead.", "free", true)}
+  </div>`;
 }
 
 // Settings > Sound libraries > Add library: a dialog with the folder, name, license tag and credit line.
@@ -1586,11 +1921,22 @@ function openAddLibrary() {
   dialog.showModal();
 }
 
+// The download size of some instruments: a library taken whole counts its shared recordings once.
+function selectionBytes(instruments) {
+  const ids = new Set(instruments.map((instrument) => instrument.id));
+  return (state.libraries?.libraries || []).filter((library) => !library.own).reduce((sum, library) => {
+    const lacking = library.instruments.filter((instrument) => !instrument.installed);
+    const picked = lacking.filter((instrument) => ids.has(instrument.id));
+    if (!picked.length) return sum;
+    return sum + (picked.length === lacking.length && library.missing_bytes != null ? library.missing_bytes : picked.reduce((total, instrument) => total + instrument.bytes, 0));
+  }, 0);
+}
+
 // Downloads the picked instruments one after another (each one already fetches several files at once).
 // Cancel all stops the one downloading now and skips the rest; finished ones stay downloaded.
 async function downloadSelected(instruments) {
   if (!instruments.length || state.downloadQueue) return;
-  const queue = { ids: instruments.map((instrument) => instrument.id), index: 0, current: "", done: 0, bytes: instruments.reduce((sum, instrument) => sum + instrument.bytes, 0), cancelled: false };
+  const queue = { ids: instruments.map((instrument) => instrument.id), index: 0, current: "", done: 0, bytes: selectionBytes(instruments), cancelled: false };
   state.downloadQueue = queue;
   let failed = 0;
   for (const instrument of instruments) {
@@ -1603,8 +1949,8 @@ async function downloadSelected(instruments) {
       const result = await send("download_library_instrument", { instrument: instrument.id });
       if (result.finished) state.selectedInstruments.delete(instrument.id);
     } catch (error) { failed += 1; toast(`${instrument.name}: ${error.message}`, true); }
+    queue.done += state.downloads[instrument.id]?.done || 0; // what really came down (shared files come once)
     delete state.downloads[instrument.id];
-    queue.done += instrument.bytes;
   }
   state.downloadQueue = null;
   if (queue.cancelled) toast("Downloads cancelled. The ones that finished are kept.");
@@ -1660,8 +2006,8 @@ async function start() {
 
 // Keeps what the listener already typed when the settings arrive and the form's export defaults change.
 function pickFormKeys(form) {
-  const { minimum, maximum, genres, vibe, inspiration, instruments, onlyTheseInstruments, license, quality, reference } = form;
-  return { minimum, maximum, genres, vibe, inspiration, instruments, onlyTheseInstruments, license, quality, reference };
+  const { minimum, maximum, genres, vibe, inspiration, instruments, onlyTheseInstruments, license, quality, reference, sources } = form;
+  return { minimum, maximum, genres, vibe, inspiration, instruments, onlyTheseInstruments, license, quality, reference, sources: sources || [] };
 }
 
 start();

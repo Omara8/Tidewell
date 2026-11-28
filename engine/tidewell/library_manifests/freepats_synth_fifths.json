@@ -1,0 +1,77 @@
+{
+ "library": "freepats_synth_fifths",
+ "commit": "7ee6901252a818c257c387bdf89a0a52cc5cb3fc",
+ "instruments": {
+  "freepats_fifths_lead": {
+   "files": [
+    [
+     "SynthFifths 20200519.sfz",
+     1823
+    ],
+    [
+     "samples/E2.flac",
+     444755
+    ],
+    [
+     "samples/G#2.flac",
+     471059
+    ],
+    [
+     "samples/C3.flac",
+     483563
+    ],
+    [
+     "samples/E3.flac",
+     487841
+    ],
+    [
+     "samples/G#3.flac",
+     503230
+    ],
+    [
+     "samples/C4.flac",
+     514562
+    ],
+    [
+     "samples/E4.flac",
+     522731
+    ],
+    [
+     "samples/G#4.flac",
+     530262
+    ],
+    [
+     "samples/C5.flac",
+     552691
+    ],
+    [
+     "samples/E5.flac",
+     556945
+    ],
+    [
+     "samples/G#5.flac",
+     566440
+    ],
+    [
+     "samples/C6.flac",
+     583926
+    ],
+    [
+     "samples/E6.flac",
+     593938
+    ],
+    [
+     "samples/G#6.flac",
+     605791
+    ],
+    [
+     "samples/C7.flac",
+     634158
+    ]
+   ],
+   "bytes": 8053715,
+   "low_key": 33,
+   "high_key": 101
+  }
+ }
+}

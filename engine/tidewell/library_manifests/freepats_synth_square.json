@@ -1,0 +1,93 @@
+{
+ "library": "freepats_synth_square",
+ "commit": "6d204b085af42f023770a3add2eeea9f9dbc5f14",
+ "instruments": {
+  "freepats_square_lead": {
+   "files": [
+    [
+     "SynthSquare 20200512.sfz",
+     2247
+    ],
+    [
+     "samples/E1.flac",
+     463659
+    ],
+    [
+     "samples/G#1.flac",
+     395831
+    ],
+    [
+     "samples/C2.flac",
+     463434
+    ],
+    [
+     "samples/E2.flac",
+     403915
+    ],
+    [
+     "samples/G#2.flac",
+     370282
+    ],
+    [
+     "samples/C3.flac",
+     458086
+    ],
+    [
+     "samples/E3.flac",
+     399854
+    ],
+    [
+     "samples/G#3.flac",
+     390645
+    ],
+    [
+     "samples/C4.flac",
+     398990
+    ],
+    [
+     "samples/E4.flac",
+     429589
+    ],
+    [
+     "samples/G#4.flac",
+     384028
+    ],
+    [
+     "samples/C5.flac",
+     401752
+    ],
+    [
+     "samples/E5.flac",
+     425788
+    ],
+    [
+     "samples/G#5.flac",
+     397762
+    ],
+    [
+     "samples/C6.flac",
+     368740
+    ],
+    [
+     "samples/E6.flac",
+     412751
+    ],
+    [
+     "samples/G#6.flac",
+     342845
+    ],
+    [
+     "samples/C7.flac",
+     283314
+    ],
+    [
+     "samples/E7.flac",
+     235522
+    ]
+   ],
+   "bytes": 7429034,
+   "low_key": 24,
+   "high_key": 105
+  }
+ }
+}

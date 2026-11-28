@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: 16th swing 58, humanize 35.
 - Pocket: band drift 20; drums 15-20 ms behind, snare +10, hi-hats +5; bass 10 behind; keys 12 behind with chord spread 15.
-- Expression: Electric piano or felt piano with pedal on every chord, rolled chords, guitar licks with slides, ghost notes on the snare.
+- Line-up: Drum machine or sampled kit, electric bass, electric or felt piano, clean electric guitar, vinyl crackle.
+- Expression: Electric or felt piano with pedal on every chord, rolled chords, ghost notes on the snare, nothing at one velocity. Everything else plays clean and straight.
 - Feel: upbeat-relaxed, jazzy, sunny afternoon.
 - Drums: crisp but soft hip-hop groove, ghost notes on the snare, open hat accents.
 - Harmony: jazz extensions (9ths, 11ths, 13ths), smooth voice leading on electric piano or vibraphone.

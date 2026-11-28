@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 40; everything loose and unhurried (looseness 50).
-- Expression: Pads and bowls that swell in and out over many bars, no hard attacks.
+- Line-up: Synth pads, singing bowls, soft bells, a gentle drone, optional flute.
+- Expression: Pads and bowls at a steady level that only fade at the start and end, no hard attacks, no vibrato.
 - Feel: deeply calm, spacious, no rhythm to follow.
 - Drums: none.
 - Harmony: one or two chords for long stretches, pads, slow strings, soft drones.

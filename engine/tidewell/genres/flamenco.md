@@ -5,7 +5,8 @@
 - Meter: 12/8.
 - Timing: humanize 40.
 - Pocket: band drift 25; palmas and cajon on top with accents; guitar loose.
-- Expression: Guitar rasgueado as fast strums (down and up), slides, accents on the compas, palmas with accents and ghosts.
+- Line-up: Flamenco guitar (nylon), palmas (hand claps), cajon, double bass, optional violin.
+- Expression: Guitar rasgueado as fast strums (down and up), accents on the compas, palmas with accents and ghosts. No bends on the guitar. Everything else plays clean and straight.
 - Feel: fiery, Andalusian, rhythmic hand claps.
 - Drums: castanets and claps; no kit.
 - Harmony: Phrygian (E Phrygian / Andalusian cadence Am-G-F-E).

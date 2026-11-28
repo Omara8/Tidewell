@@ -1,0 +1,65 @@
+{
+ "library": "freepats_synth_pad_choir",
+ "commit": "b801f7fc3eee44f575cd480750aea4f6a16a07a9",
+ "instruments": {
+  "freepats_synth_pad_choir": {
+   "files": [
+    [
+     "SynthPadChoir 20200516.sfz",
+     1505
+    ],
+    [
+     "samples/C2.flac",
+     453838
+    ],
+    [
+     "samples/F#2.flac",
+     478808
+    ],
+    [
+     "samples/C3.flac",
+     496782
+    ],
+    [
+     "samples/F#3.flac",
+     508893
+    ],
+    [
+     "samples/C4.flac",
+     559781
+    ],
+    [
+     "samples/F#4.flac",
+     583580
+    ],
+    [
+     "samples/C5.flac",
+     633014
+    ],
+    [
+     "samples/F#5.flac",
+     637439
+    ],
+    [
+     "samples/C6.flac",
+     670002
+    ],
+    [
+     "samples/F#6.flac",
+     608640
+    ],
+    [
+     "samples/C7.flac",
+     607262
+    ],
+    [
+     "samples/F#7.flac",
+     671077
+    ]
+   ],
+   "bytes": 6910621,
+   "low_key": 33,
+   "high_key": 108
+  }
+ }
+}

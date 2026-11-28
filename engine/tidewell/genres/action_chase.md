@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 15.
 - Pocket: band drift 10; percussion on top (0); strings 0; brass 0.
-- Expression: Staccato strings, accents, snare rolls and flams into hits, brass swells.
+- Line-up: String section (staccato ostinato), French horns and trombones, timpani, orchestral percussion (snare, toms), piano low octaves, low synth pulse.
+- Expression: Staccato strings, accents, snare rolls and flams into hits, brass swells into the big hits. Everything else plays clean and straight.
 - Feel: urgent, propulsive, high stakes.
 - Drums: power_kit or orchestral_kit with taiko: driving 16ths.
 - Harmony: minor ostinatos, chromatic brass stabs.

@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 20; drums 5 behind, snare on 2 and 4; bass on top; guitars strum.
-- Expression: Pedal steel and guitar bends and slides, fiddle vibrato, strummed acoustic (down and up).
+- Line-up: Acoustic guitar, electric guitar (Telecaster twang), pedal steel, fiddle, electric bass, drum kit, piano.
+- Expression: Strummed acoustic (down and up), pedal steel slides between chord tones (that's what it does), the electric guitar bends a note in a fill now and then, fiddle vibrato only on long notes. Rhythm parts play straight.
 - Feel: warm, storytelling, twangy.
 - Drums: drum_kit: train beat or backbeat, brushes on ballads.
 - Harmony: I-IV-V major progressions.

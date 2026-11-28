@@ -1,0 +1,77 @@
+{
+ "library": "freepats_synth_bass_1",
+ "commit": "17095d4d23e960b0566489dc506cc858e3b50e0b",
+ "instruments": {
+  "freepats_synth_bass_1": {
+   "files": [
+    [
+     "SynthBass1 20190723.sfz",
+     1819
+    ],
+    [
+     "samples/E1.flac",
+     148750
+    ],
+    [
+     "samples/G#1.flac",
+     125444
+    ],
+    [
+     "samples/C2.flac",
+     95969
+    ],
+    [
+     "samples/E2.flac",
+     84350
+    ],
+    [
+     "samples/G#2.flac",
+     70362
+    ],
+    [
+     "samples/C3.flac",
+     54389
+    ],
+    [
+     "samples/E3.flac",
+     52662
+    ],
+    [
+     "samples/G#3.flac",
+     49079
+    ],
+    [
+     "samples/C4.flac",
+     44625
+    ],
+    [
+     "samples/E4.flac",
+     46112
+    ],
+    [
+     "samples/G#4.flac",
+     41628
+    ],
+    [
+     "samples/C5.flac",
+     44290
+    ],
+    [
+     "samples/E5.flac",
+     44642
+    ],
+    [
+     "samples/G#5.flac",
+     44507
+    ],
+    [
+     "samples/C6.flac",
+     49656
+    ]
+   ],
+   "bytes": 998284,
+   "low_key": 24,
+   "high_key": 88
+  }
+ }
+}

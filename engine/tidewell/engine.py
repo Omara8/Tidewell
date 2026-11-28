@@ -3,10 +3,11 @@
 from __future__ import annotations
 
 import json
+import shutil
 import threading
 from pathlib import Path
 
-from . import paths, settings as settings_module, timing
+from . import licenses, paths, settings as settings_module, timing
 from .agents.backend import ClaudeCodeBackend, ReplayBackend
 from .agents.runner import AgentRunner
 from .database import Database
@@ -98,6 +99,7 @@ class Engine:
         quality: str = "standard",
         export: dict | None = None,
         reference: dict | None = None,
+        sources: list[str] | None = None,
     ) -> None:
         from . import libraries
         from .producer import _checked_export
@@ -110,7 +112,7 @@ class Engine:
         _checked_export(export or {})
         self._start(
             "produce", minimum_minutes, maximum_minutes, genres, vibe, seed, inspiration, instruments or [], only_these_instruments,
-            license_filter, quality, export or {}, _checked_reference(reference),
+            license_filter, quality, export or {}, _checked_reference(reference), list(sources or []),
             background=background,
         )
 
@@ -159,6 +161,20 @@ class Engine:
         from . import libraries
         from .render import instruments
 
+        from . import sound_libraries
+
+        settings = self.settings()
+        names = {library.identifier: library.name for library in libraries.LIBRARIES}
+        names.update({sound_libraries.own_library_id(own): own.get("name", "") for own in settings.get("own_libraries") or []})
+
+        def source_label(instrument) -> str:
+            source = instruments.source_of(instrument)
+            if source == "builtin":
+                return "Built in"
+            if instrument.kind == "plugin":
+                return instruments.short_label(instrument).replace(" (your plugin)", "")
+            return names.get(source, source)
+
         return [
             {
                 "id": instrument.identifier,
@@ -169,8 +185,14 @@ class Engine:
                 "tag": instrument.tag,
                 "tag_label": libraries.TAGS.get(instrument.tag, instrument.tag),
                 "unusable": instrument.unusable,
+                "real": instruments.is_real(instrument, settings),
+                "source": instruments.source_of(instrument),
+                "source_label": source_label(instrument),
+                "plugin_id": instrument.plugin_id,
+                "plugin_path": instrument.plugin_path,
+                "preset_path": instrument.preset_path,
             }
-            for instrument in list(instruments.catalog(self.settings(), license_filter).values()) + self._unusable_plugins()
+            for instrument in list(instruments.catalog(settings, license_filter).values()) + self._unusable_plugins()
         ]
 
     def _unusable_plugins(self) -> list:
@@ -179,13 +201,213 @@ class Engine:
         from .render import instruments
 
         settings = self.settings()
-        if settings.get("instrument_sounds") != "plugins":
-            return []
-        return [plugin for plugin in instruments.find_plugin_instruments(settings.get("plugin_folder", ""), settings.get("plugin_tags")) if plugin.unusable]
+        return [plugin for plugin in instruments.find_plugin_instruments(instruments.plugin_folders(settings), settings.get("plugin_tags")) if plugin.unusable]
+
+    def plugin_overview(self, rescan: bool = False) -> dict:
+        """Settings > Sound libraries > Your plugins: the folders scanned and each plugin found, with the tier, Real
+        switch, description and preset files the listener set for it."""
+        from .render import instruments
+
+        settings = self.settings()
+        if rescan:
+            instruments._PLUGIN_SCANS.clear()
+        presets = settings.get("plugin_presets") or {}
+        return {
+            "standard_folders": [str(path) for path in instruments.standard_plugin_folders()],
+            "folders": [folder for folder in instruments.plugin_folders(settings) if folder not in {str(path) for path in instruments.standard_plugin_folders()}],
+            "plugins": [
+                {
+                    "id": plugin.identifier, "name": Path(plugin.plugin_path).stem, "path": plugin.plugin_path, "unusable": plugin.unusable,
+                    "tag": plugin.tag, "real": bool((settings.get("plugin_real") or {}).get(plugin.identifier)),
+                    "description": (settings.get("plugin_descriptions") or {}).get(plugin.identifier, ""),
+                    "presets": [dict(preset, found=Path(preset.get("path", "")).is_file()) for preset in presets.get(plugin.identifier) or []],
+                }
+                for plugin in instruments.find_plugin_instruments(instruments.plugin_folders(settings), settings.get("plugin_tags"))
+            ],
+        }
+
+    def save_plugin(self, plugin_id: str, values: dict) -> dict:
+        """Saves one plugin's tier, Real switch, description or preset files (only the keys given)."""
+        from . import libraries
+
+        settings = self.settings()
+        changes = {}
+        if "tag" in values:
+            if values["tag"] not in libraries.TAGS:
+                raise ValueError("Unknown tier")
+            changes["plugin_tags"] = {**(settings.get("plugin_tags") or {}), plugin_id: values["tag"]}
+        if "real" in values:
+            changes["plugin_real"] = {**(settings.get("plugin_real") or {}), plugin_id: bool(values["real"])}
+        if "description" in values:
+            changes["plugin_descriptions"] = {**(settings.get("plugin_descriptions") or {}), plugin_id: str(values["description"]).strip()}
+        if "presets" in values:
+            presets = []
+            for preset in values["presets"] or []:
+                path = str(preset.get("path", "")).strip()
+                if not path:
+                    continue
+                if not path.lower().endswith(".vstpreset"):
+                    raise ValueError("A preset must be a .vstpreset file")
+                presets.append({"name": str(preset.get("name") or Path(path).stem).strip(), "path": path,
+                                "description": str(preset.get("description", "")).strip(), "range": str(preset.get("range", "")).strip()})
+            names = [preset["name"].lower() for preset in presets]
+            if len(names) != len(set(names)):
+                raise ValueError("Two presets of one plugin need different names")
+            changes["plugin_presets"] = {**(settings.get("plugin_presets") or {}), plugin_id: presets}
+        if changes:
+            self.save_settings(changes)
+        return self.plugin_overview()
+
+    def set_plugin_folders(self, folders: list[str]) -> dict:
+        self.save_settings({"plugin_folders": [folder.strip() for folder in dict.fromkeys(folders) if folder.strip()], "plugin_folder": ""})
+        return self.plugin_overview(rescan=True)
+
+    # ---------- track files: delete and move ----------
+    def _track_folders(self, track_id: int) -> list[Path]:
+        """The track's own folders ("0007-<name>" in a save folder): the parents of every version and render folder.
+        Only folders named for this track count, so nothing else in a save folder is ever touched."""
+        found: list[Path] = []
+
+        def add(folder) -> None:
+            if not folder:
+                return
+            root = Path(str(folder)).parent
+            if root.name.startswith(f"{track_id:04d}-") and root not in found:
+                found.append(root)
+
+        for version in self.database.list_versions(track_id):
+            add(version.get("folder"))
+            for field in ("files", "renders"):
+                value = version.get(field)
+                value = json.loads(value) if isinstance(value, str) and value else value
+                for item in (value if isinstance(value, list) else [value]):
+                    if isinstance(item, dict):
+                        add(item.get("folder") or (item.get("files") or {}).get("folder"))
+        return found
+
+    @staticmethod
+    def _folder_bytes(folder: Path) -> int:
+        return sum(path.stat().st_size for path in folder.rglob("*") if path.is_file()) if folder.is_dir() else 0
+
+    def _producing(self, track_id: int | None = None) -> bool:
+        production = self._production
+        if not self.busy() or not production or not getattr(production, "state", None):
+            return False
+        return track_id is None or production.state.track_id == track_id
+
+    def track_storage(self) -> dict:
+        """Where tracks are saved and how much room they take, for Settings (and the delete confirmation)."""
+        tracks = []
+        for track in self.database.list_tracks():
+            folders = [folder for folder in self._track_folders(int(track["id"])) if folder.is_dir()]
+            tracks.append({"id": int(track["id"]), "title": track.get("title") or "", "folders": [str(folder) for folder in folders],
+                           "bytes": sum(self._folder_bytes(folder) for folder in folders)})
+        return {"folder": str(settings_module.save_folder(self.settings())), "tracks": tracks, "bytes": sum(item["bytes"] for item in tracks),
+                "with_files": sum(1 for item in tracks if item["folders"])}
+
+    def delete_track(self, track_id: int) -> dict:
+        """Deletes a track: its folders on this computer (every version and render) and everything stored about it."""
+        if self._producing(track_id):
+            raise RuntimeError("This track is being produced. Stop it first, then delete it.")
+        if not self.database.get_track(track_id):
+            raise ValueError("No such track")
+        freed, failed = 0, []
+        for folder in self._track_folders(track_id):
+            if not folder.is_dir():
+                continue
+            size = self._folder_bytes(folder)
+            try:
+                shutil.rmtree(folder)
+                freed += size
+            except OSError as error:
+                failed.append(f"{folder}: {error.strerror or error}")
+        if failed:
+            raise RuntimeError("Some files could not be deleted (is one of them open in another app?): " + "; ".join(failed))
+        self.database.delete_track(track_id)
+        self.events.emit("track_deleted", track_id=track_id)
+        return {"deleted": track_id, "freed_bytes": freed}
+
+    def move_tracks(self, folder: str) -> dict:
+        """Moves every track's folders to a new save folder, points the stored files at their new place, removes them
+        from the old place and saves new tracks there from now on. A track whose folder name already exists in the
+        new folder stays where it is and is reported."""
+        if self._producing():
+            raise RuntimeError("A track is being produced. Wait for it to finish (or stop it), then move your tracks.")
+        target = Path(folder).expanduser()
+        if not str(folder).strip():
+            raise ValueError("Pick a folder")
+        target.mkdir(parents=True, exist_ok=True)
+        probe = target / ".tidewell-write-test"
+        try:
+            probe.write_text("ok", encoding="utf-8")
+            probe.unlink()
+        except OSError as error:
+            raise ValueError(f"Tidewell can't write to {target}: {error.strerror or error}") from error
+        old_folder = settings_module.save_folder(self.settings())
+        storage = self.track_storage()
+        moving = [track for track in storage["tracks"] if track["folders"]]
+        total = sum(track["bytes"] for track in moving)
+        for track in moving:
+            for source in map(Path, track["folders"]):
+                if target.resolve().is_relative_to(source.resolve()):
+                    raise ValueError(f"The new folder can't be inside a track's folder ({source})")
+        done, moved, skipped = 0, 0, []
+        for index, track in enumerate(moving):
+            self.events.emit("tracks_moving", done_bytes=done, total_bytes=total, index=index + 1, count=len(moving), title=track["title"])
+            kept = False
+            for source in map(Path, track["folders"]):
+                destination = target / source.name
+                if source.resolve() == destination.resolve():
+                    continue
+                if destination.exists():
+                    skipped.append(f"{track['title']}: {destination} already exists")
+                    kept = True
+                    continue
+                shutil.move(str(source), str(destination))
+                self._rebase_track_files(track["id"], source, destination)
+            moved += 0 if kept else 1
+            done += track["bytes"]
+        self.save_settings({"save_folder": str(target)})
+        try:
+            if old_folder.resolve() != target.resolve() and old_folder.is_dir() and not any(old_folder.iterdir()):
+                old_folder.rmdir()  # the old save folder is empty now
+        except OSError:
+            pass
+        self.events.emit("tracks_moving", done_bytes=total, total_bytes=total, index=len(moving), count=len(moving), title="")
+        return {"folder": str(target), "moved": moved, "skipped": skipped, "bytes": total}
+
+    def _rebase_track_files(self, track_id: int, old: Path, new: Path) -> None:
+        """Every stored path of a track that pointed inside `old` now points at the same file inside `new`."""
+        def rebase(value):
+            if isinstance(value, str):
+                try:
+                    relative = Path(value).relative_to(old)
+                except ValueError:
+                    return value
+                return str(new / relative)
+            if isinstance(value, list):
+                return [rebase(item) for item in value]
+            if isinstance(value, dict):
+                return {key: rebase(item) for key, item in value.items()}
+            return value
+
+        for version in self.database.list_versions(track_id):
+            changes = {}
+            for field in ("folder", "files", "renders"):
+                if field not in version or version[field] in (None, ""):
+                    continue
+                stored = version[field]
+                decoded = json.loads(stored) if field != "folder" and isinstance(stored, str) else stored
+                rebased = rebase(decoded)
+                if rebased != decoded:
+                    changes[field] = rebased
+            if changes:
+                self.database.update_version(track_id, int(version["number"]), **changes)
 
     # ---------- sound libraries ----------
     def library_overview(self) -> dict:
         from . import sound_libraries
+        from .render import rooms
 
         settings = self.settings()
         root = settings.get("library_folder") or ""
@@ -195,6 +417,7 @@ class Engine:
             "folder_check": sound_libraries.check_folder(root) if root else None,
             "sfizz": str(sfizz) if sfizz else "",
             "libraries": sound_libraries.overview(settings),
+            "rooms": len(rooms.available()),
         }
 
     def check_library_folder(self, folder: str) -> dict:
@@ -305,6 +528,7 @@ class Engine:
                 files["peaks"] = json.loads(peaks_file.read_text(encoding="utf-8")) if peaks_file.exists() else []
                 files["sounds"] = json.loads(version["sounds"]) if version.get("sounds") else []
                 files["license_tag"] = version.get("license_tag") or "free"
+                files["rights"] = licenses.rights_summary(files["sounds"], self.settings())
             # Every render of this version (Render again keeps the earlier ones), newest first, without the waveform.
             renders = [{"render": int(item["render"]), "created_at": item.get("created_at") or "", "files": item.get("files") or {},
                         "license_tag": item.get("license_tag") or "free"} for item in reversed(render_history(version))]
@@ -398,7 +622,10 @@ class Engine:
         return files
 
     # ---------- inspiration ----------
-    def suggest_from_inspiration(self, inspiration: str, genres: list[str] | None = None, license_filter: str = "any") -> dict:
+    def suggest_from_inspiration(
+        self, inspiration: str, genres: list[str] | None = None, license_filter: str = "any",
+        quality: str = "standard", sources: list[str] | None = None,
+    ) -> dict:
         """Asks Claude which genres, instruments and length fit what the listener described in "What are you making?"
         (a mood, a use, a style or an artist), using only sounds their license choice allows. One short exchange in
         its own session; a reply naming a genre or instrument Tidewell doesn't have is steered in the same session,
@@ -411,13 +638,14 @@ class Engine:
 
         settings = self.settings()
         known_genres = list(genre_catalog())
-        catalog = instruments.catalog(settings, license_filter)
+        sources = [source for source in (sources or []) if source != "all"]
+        catalog = instruments.catalog(settings, license_filter, quality, sources)
         backend = self.backend(settings)
         session_id = backend.new_session_id()
         message = (
             f"## What the listener is making\n{inspiration}\n\n"
             f"## Genres Tidewell has (pick from these names exactly)\n" + "\n".join(f"- {genre}" for genre in known_genres)
-            + f"\n\n## Instrument catalog (pick ids from this list exactly)\n{instruments.catalog_text(settings, license_filter)}"
+            + f"\n\n## Instrument catalog (pick ids from this list exactly)\n{instruments.catalog_text(settings, license_filter, quality, sources)}"
         )
         started = False
         problems: list[str] = []

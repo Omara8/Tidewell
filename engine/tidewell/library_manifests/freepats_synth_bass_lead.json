@@ -1,0 +1,89 @@
+{
+ "library": "freepats_synth_bass_lead",
+ "commit": "426f32da700c42a4071b5061ee3bb2fc92de0680",
+ "instruments": {
+  "freepats_bass_and_lead": {
+   "files": [
+    [
+     "SynthBassLead 20200522.sfz",
+     2135
+    ],
+    [
+     "samples/F1.flac",
+     161419
+    ],
+    [
+     "samples/C2.flac",
+     316245
+    ],
+    [
+     "samples/E2.flac",
+     332828
+    ],
+    [
+     "samples/G#2.flac",
+     274288
+    ],
+    [
+     "samples/C3.flac",
+     231399
+    ],
+    [
+     "samples/E3.flac",
+     251539
+    ],
+    [
+     "samples/G#3.flac",
+     228738
+    ],
+    [
+     "samples/C4.flac",
+     235095
+    ],
+    [
+     "samples/E4.flac",
+     234324
+    ],
+    [
+     "samples/G#4.flac",
+     238535
+    ],
+    [
+     "samples/C5.flac",
+     228767
+    ],
+    [
+     "samples/E5.flac",
+     199349
+    ],
+    [
+     "samples/G#5.flac",
+     236427
+    ],
+    [
+     "samples/C6.flac",
+     198501
+    ],
+    [
+     "samples/E6.flac",
+     235855
+    ],
+    [
+     "samples/G#6.flac",
+     198558
+    ],
+    [
+     "samples/C7.flac",
+     228123
+    ],
+    [
+     "samples/G#7.flac",
+     117272
+    ]
+   ],
+   "bytes": 4149397,
+   "low_key": 21,
+   "high_key": 108
+  }
+ }
+}

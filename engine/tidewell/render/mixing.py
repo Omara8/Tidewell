@@ -173,13 +173,26 @@ def apply_sidechains(channels: dict[str, np.ndarray], parts: list[dict], sample_
 
 
 def room(sends: np.ndarray, settings: dict, sample_rate: int) -> np.ndarray:
-    """The one room every part is sent to: pre-delay, then the reverb, with its lows cut so the bass stays clean."""
+    """The one room every part is sent to: pre-delay, then the reverb (a real room recording when settings["space"]
+    names one, else an algorithmic room), with its lows cut so the bass stays clean."""
     from pedalboard import HighpassFilter, LowpassFilter, Reverb
 
     values = {key: _clamp(settings.get(key), limits, DEFAULT_ROOM[key]) for key, limits in ROOM_RANGES.items()}
     predelay = int(values["predelay_ms"] / 1000.0 * sample_rate)
     if predelay:
         sends = np.concatenate([np.zeros((predelay, 2), dtype=np.float32), sends[:-predelay]])
+    # A real room recording when the concept names one (see rooms.py); otherwise the algorithmic room below.
+    from . import rooms
+
+    recording = rooms.find(settings.get("space"))
+    if recording is not None:
+        from pedalboard import Convolution
+
+        return _board([
+            Convolution(str(recording), mix=1.0),
+            HighpassFilter(cutoff_frequency_hz=180.0),
+            LowpassFilter(cutoff_frequency_hz=12000.0 - 6000.0 * values["damping"]),
+        ], sends, sample_rate)
     # a longer decay needs a bigger virtual room; the size chooses how close the early reflections are
     room_size = float(np.clip(0.25 + 0.12 * values["decay_seconds"] + 0.2 * values["size"], 0.1, 0.98))
     return _board([

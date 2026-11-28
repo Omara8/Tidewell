@@ -1,0 +1,61 @@
+{
+ "library": "freepats_lately_bass",
+ "commit": "e27530dec05161ec3b661e86f4feb2065e0675aa",
+ "instruments": {
+  "freepats_lately_bass": {
+   "files": [
+    [
+     "LatelyBass 20240409.sfz",
+     887
+    ],
+    [
+     "samples/C1.wav",
+     506778
+    ],
+    [
+     "samples/F#1.wav",
+     510526
+    ],
+    [
+     "samples/C2.wav",
+     428438
+    ],
+    [
+     "samples/F#2.wav",
+     434344
+    ],
+    [
+     "samples/C3.wav",
+     371764
+    ],
+    [
+     "samples/F#3.wav",
+     372348
+    ],
+    [
+     "samples/C4.wav",
+     325900
+    ],
+    [
+     "samples/F#4.wav",
+     324220
+    ],
+    [
+     "samples/C5.wav",
+     256770
+    ],
+    [
+     "samples/F#5.wav",
+     252798
+    ],
+    [
+     "samples/C6.wav",
+     209048
+    ]
+   ],
+   "bytes": 3993821,
+   "low_key": 21,
+   "high_key": 103
+  }
+ }
+}

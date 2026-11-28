@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: humanize 40.
 - Pocket: band drift 35; everything loose and uneasy.
-- Expression: Slow bends and falling pitches, uneven swells, tremolo strings as rolls, sudden accents.
+- Line-up: String section (tremolo and clusters), low piano, synth drones, prepared percussion, music box.
+- Expression: Falling pitches and slow bends on the strings (the style's unease), tremolo strings as rolls, sudden accents. Drones hold steady.
 - Feel: unsettling, dissonant, creeping dread.
 - Drums: sparse orchestral_kit hits, heart_beat or concert_bass_drum pulses.
 - Harmony: atonal clusters, tritones, chromatic slides.

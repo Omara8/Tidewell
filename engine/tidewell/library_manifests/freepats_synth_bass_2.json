@@ -1,0 +1,53 @@
+{
+ "library": "freepats_synth_bass_2",
+ "commit": "66e5cee74977d2b7804ce9820c1667e7aaf3737f",
+ "instruments": {
+  "freepats_synth_bass_2": {
+   "files": [
+    [
+     "SynthBass2 20210405.sfz",
+     849
+    ],
+    [
+     "samples/C2.flac",
+     630905
+    ],
+    [
+     "samples/F#2.flac",
+     480570
+    ],
+    [
+     "samples/C3.flac",
+     399849
+    ],
+    [
+     "samples/F#3.flac",
+     302980
+    ],
+    [
+     "samples/C4.flac",
+     262400
+    ],
+    [
+     "samples/F#4.flac",
+     203637
+    ],
+    [
+     "samples/C5.flac",
+     179082
+    ],
+    [
+     "samples/F#5.flac",
+     152290
+    ],
+    [
+     "samples/C6.flac",
+     144951
+    ]
+   ],
+   "bytes": 2757513,
+   "low_key": 28,
+   "high_key": 88
+  }
+ }
+}

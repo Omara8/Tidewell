@@ -23,7 +23,14 @@ Answer with:
 Mix fields: volume_db (-36..6), pan (-1..1), reverb (send to the room, 0..1), delay (send, 0..1), lowpass_hz
 (200..20000), eq {low_cut_hz 20..500, low_db, mid_hz 200..5000, mid_db, presence_db, air_db: each -12..12},
 compress (0..1), saturation (0..1), width (0..1.5), sidechain {"from": "<part>", "depth_db": 0..24}.
-Room: size (0..1), decay_seconds (0.3..6), damping (0..1), predelay_ms (0..80).
+Guitar parts also take "guitar": {"amp": "classic" | "cabinet", "cabinet": 1-4, "takes": 1 | 2} in their part
+changes (classic is darker and smoother, cabinet brighter and more aggressive through a real recorded speaker; two
+takes put the part hard left and right). A guitar change plays that part again, so change it only when its sound is
+the problem (muffled, buried, too narrow), not to fix its level.
+
+Room: space (the name of a real room recording from the concept's list, or empty for the algorithmic room), damping
+(0..1), predelay_ms (0..80). size (0..1) and decay_seconds (0.3..6) exist only for the algorithmic room: a real room
+recording has its own size and length, so for a longer or shorter room name a different recording in space.
 Master: tilt_db (-3..3), glue (0..1), tape (0..1), mono_below_hz (0..200), width (0.5..1.5).
 
 How to read the measurements:

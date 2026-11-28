@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 20; drums 12 ms behind, snare +8; bass 8 behind; keys 10 behind with chord spread 15.
-- Expression: Pads that swell, keys with pedal, a lead with slow vibrato, bass slides.
+- Line-up: Drum machine or sampled kit, electric bass or sub, electric piano or keys, synth pads, a soft lead.
+- Expression: Pads at a steady level, keys with pedal, a lead with clean long notes. Everything else plays clean and straight.
 - Feel: moody, smoky, trip-hop calm.
 - Drums: 808/909 or room kit, slow heavy groove, soft snare, sparse hats.
 - Harmony: minor keys, Rhodes or pads, chromatic touches.

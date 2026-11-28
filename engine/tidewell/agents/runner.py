@@ -22,6 +22,7 @@ REQUIRED_KEYS = {
     "arranger": ["section", "parts", "summary"],
     "critic": ["section", "verdict", "issues", "summary"],
     "fixer": ["section", "parts", "summary"],
+    "performer": ["parts", "summary"],
     "reviser": ["sections", "instructions", "summary"],
     "mixer": ["verdict", "summary"],
 }

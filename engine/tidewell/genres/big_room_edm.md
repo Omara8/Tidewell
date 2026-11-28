@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 0.
 - Pocket: band drift 0; every part at 0 ms with humanize false (programmed on purpose).
-- Expression: Level swells into drops, long filter-style builds; no bends except a lead synth's pitch rise.
+- Line-up: Supersaw lead, sub bass, big kick, claps and snare rolls, risers and impacts, synth pads.
+- Expression: Level swells into drops, long filter-style builds; no bends except a lead synth's pitch rise in a build. Everything else is machine-exact.
 - Feel: festival energy, huge drops.
 - Drums: dance_kit: pounding kick, claps, snare build-ups doubling in speed.
 - Harmony: simple minor riffs.

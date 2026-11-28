@@ -1,0 +1,81 @@
+{
+ "library": "freepats_new_age",
+ "commit": "f277fa2463180f2aee6f481c3d08644533f3ce98",
+ "instruments": {
+  "freepats_new_age_pad": {
+   "files": [
+    [
+     "NewAge 20190730.sfz",
+     1944
+    ],
+    [
+     "samples/C2.flac",
+     400708
+    ],
+    [
+     "samples/E2.flac",
+     375546
+    ],
+    [
+     "samples/G#2.flac",
+     409084
+    ],
+    [
+     "samples/C3.flac",
+     385477
+    ],
+    [
+     "samples/E3.flac",
+     370296
+    ],
+    [
+     "samples/G#3.flac",
+     366122
+    ],
+    [
+     "samples/C4.flac",
+     331253
+    ],
+    [
+     "samples/E4.flac",
+     298214
+    ],
+    [
+     "samples/G#4.flac",
+     253719
+    ],
+    [
+     "samples/C5.flac",
+     231846
+    ],
+    [
+     "samples/E5.flac",
+     247772
+    ],
+    [
+     "samples/G#5.flac",
+     209816
+    ],
+    [
+     "samples/C6.flac",
+     190256
+    ],
+    [
+     "samples/E6.flac",
+     174563
+    ],
+    [
+     "samples/G#6.flac",
+     176990
+    ],
+    [
+     "samples/C7.flac",
+     185910
+    ]
+   ],
+   "bytes": 4609516,
+   "low_key": 34,
+   "high_key": 98
+  }
+ }
+}

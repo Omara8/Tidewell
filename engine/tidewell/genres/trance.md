@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 0.
 - Pocket: band drift 0; every part at 0 ms with humanize false (programmed on purpose).
-- Expression: Supersaw swells into breakdowns and drops, lead with a pitch rise at the build.
+- Line-up: Drum machine, supersaw lead, synth bass, pads, arpeggiator, risers.
+- Expression: Supersaw swells into breakdowns and drops, a pitch rise on the lead only in a build. Everything else is machine-exact.
 - Feel: euphoric, soaring, emotional.
 - Drums: dance_kit: four on the floor, off-beat open hats, snare rolls into drops.
 - Harmony: minor keys, i-VI-III-VII, big bright_saw_stack chords.

@@ -28,8 +28,11 @@ octave), not full triads. Texture parts use `swell` events (long, overlapping, v
 
 Play it like a person, never like a sequencer. Real players:
 - Pedal the piano (lift on every chord change), let electric pianos and harps ring.
-- Shape every phrase with velocity and `level` lines: rise into the peak note, settle at the end; pads and
-  strings swell in and out instead of sitting at one level.
+- Shape every phrase with velocity and `level` lines: rise into the peak note, settle at the end. Pads are the
+  exception: they hold a steady level under the music (a pad that swells and dips on every chord sounds like a
+  pump). Move a pad's level only gently, and fade it in or out only in the track's first or last section.
+- Acoustic and nylon guitars, ukulele and mandolin never bend a note and hold it: at most a tiny push (0.5 or less)
+  that comes straight back to 0.
 - Bends, slides and vibrato are rare. The default is none: a clean note played straight. Add one only when you
   can say why that exact note needs it (the peak note of a phrase, a style that is built on it like blues or a
   rock solo, one phrase end that should cry), never as decoration and never across a whole part. Listeners find
@@ -40,3 +43,6 @@ Play it like a person, never like a sequencer. Real players:
   all the same velocity, a flam or a roll into a new section.
 - Use the articulations the genre really uses (palm mutes in metal and punk, staccato in funk and baroque,
   legato in ballads and strings). Leave them out where the genre is mechanical on purpose (EDM, chiptune).
+
+A part named `small sounds` is a sparing layer of tiny hits (claps, snaps, body hits, clicks, a shaker): a few
+per section that answer the groove or mark a phrase end, quiet, never a pattern that runs through the section.

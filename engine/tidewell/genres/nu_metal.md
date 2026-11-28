@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 15.
 - Pocket: band drift 10; drums tight, on top; bass locked to kick; turntable scratches loose.
-- Expression: Palm-muted low riffs with accents, pitch bends down (dive) on sustained notes, scratches as quick bends.
+- Line-up: Drum kit, electric bass, two down-tuned distorted guitars, synth or turntable-style effects.
+- Expression: Palm-muted low riffs with accents, one dive (a bend down) on a sustained note at a section's end. Everything else plays straight.
 - Feel: dark, heavy, syncopated, with electronic layers.
 - Drums: power_kit: heavy syncopated kick locked to the guitar, crisp backbeat; scratch (turntable) fills.
 - Harmony: low drop-tuned power chords on distortion_guitar (D2-A2), minor keys, half-step tension; piano or string hooks over it.

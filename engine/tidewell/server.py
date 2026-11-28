@@ -54,7 +54,7 @@ class Server:
                 inspiration=request.get("inspiration", ""), instruments=request.get("instruments") or [],
                 only_these_instruments=bool(request.get("only_these_instruments")),
                 license_filter=request.get("license", "free"), quality=request.get("quality", "standard"), export=request.get("export") or {},
-                reference=request.get("reference") or None,
+                reference=request.get("reference") or None, sources=request.get("sources") or [],
             )
             return {"started": True}
         if command == "analyze_reference":
@@ -68,7 +68,9 @@ class Server:
         if command == "rename_track":
             return engine.rename_track(int(request["track_id"]), request.get("title", ""))
         if command == "suggest_from_inspiration":
-            return engine.suggest_from_inspiration(request.get("inspiration", ""), request.get("genres"), request.get("license", "any"))
+            return engine.suggest_from_inspiration(request.get("inspiration", ""), request.get("genres"), request.get("license", "any"),
+                request.get("quality", "standard"), request.get("sources") or [],
+            )
         if command == "listen_to_notes":
             return engine.listen_to_notes(int(request["track_id"]), request.get("notes") or [], bool(request.get("detail")))
         if command == "revise_with_plan":
@@ -91,6 +93,18 @@ class Server:
             return engine.list_genre_groups()
         if command == "list_instruments":
             return engine.list_instruments(request.get("license"))
+        if command == "track_storage":
+            return engine.track_storage()
+        if command == "delete_track":
+            return engine.delete_track(int(request["track_id"]))
+        if command == "move_tracks":
+            return engine.move_tracks(request.get("folder") or "")
+        if command == "plugin_overview":
+            return engine.plugin_overview(bool(request.get("rescan")))
+        if command == "save_plugin":
+            return engine.save_plugin(request["plugin"], request.get("values") or {})
+        if command == "set_plugin_folders":
+            return engine.set_plugin_folders(request.get("folders") or [])
         if command == "library_overview":
             return engine.library_overview()
         if command == "check_library_folder":

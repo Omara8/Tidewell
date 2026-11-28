@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 45 (rubato feel); piano looseness 45, chord spread 25-40.
-- Expression: Pedal on every chord (lifted on changes), rolled chords at phrase starts, phrases that rise and settle in velocity.
+- Line-up: Solo grand or upright piano, optional soft string pad.
+- Expression: Pedal on every chord (lifted on changes), rolled chords at phrase starts, phrases that rise and settle in velocity. Everything else plays clean and straight.
 - Feel: intimate, tender, reflective. Solo piano carries everything; an optional soft pad or strings underneath.
 - Drums: none.
 - Harmony: diatonic with gentle borrowed chords; broken-chord left hand, open voicings.

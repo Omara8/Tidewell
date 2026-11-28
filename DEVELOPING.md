@@ -13,8 +13,11 @@ tidewell/
 │   │   ├── genres/         genre cards; add a genre by adding a card (its first heading is its name, its "- Group:" line its group)
 │   │   ├── render/         instrument catalog, expansion with feel and articulations, expression (pedal, level, bend,
 │   │   │                   vibrato), FluidSynth, the sfizz library player, guitar amp, textures, the mix (one room,
-│   │   │                   channel strips, sidechain, mix bus), master, measurements, reference analysis, export
-│   │   ├── libraries.py    the optional realistic libraries: licenses, tags, instruments and what each replaces
+│   │   │                   channel strips, sidechain, mix bus), master, measurements, reference analysis, export,
+│   │   │                   synths made in code (synths.py), real rooms (rooms.py), player rules and Performer findings
+│   │   │                   (performance.py), the realism check (realism.py)
+│   │   ├── libraries.py    the optional libraries: licences, tiers, instruments and what each replaces
+│   │   ├── licenses.py     every source's licence record and the rights sheet
 │   │   ├── library_manifests/  exact files (and sizes) each library instrument needs, pinned to a commit
 │   │   ├── library_mappings/   SFZ files Tidewell writes itself for samples that come without one (VCSL percussion)
 │   │   ├── sound_libraries.py  downloads, folder rules, own libraries, the sfizz player
@@ -25,6 +28,7 @@ tidewell/
 │   │   └── producer.py     the harness: the Producer's steering loop
 │   ├── assets/soundfonts/  GeneralUser GS 2.0.3 (free to use and bundle, see its license file)
 │   ├── assets/sfz/         realistic sounds built into Tidewell (Martin HD28 steel-string guitar, CC0)
+│   ├── assets/rooms/       Voxengo IM Reverbs, the pack's own zip, unaltered (38 real rooms)
 │   ├── tools/              developer tools (below)
 │   └── tests/              pytest suite + recorded productions (tests/replays)
 ├── app/
@@ -82,6 +86,9 @@ The track is added to your Library like any other. From `engine` on Windows:
 
 The recorded replies were written in chat, because Claude Code was not signed in on the machine that built them.
 Every other step (harness, checks, rendering, mastering) is the real engine.
+The replays were recorded before 0.6.0: a replay with no Performer reply answers "played as written"
+(`ReplayBackend.LATER_AGENTS`), and `tests/conftest.py` turns the realism check off for tests, since the replays hold
+no Fixer replies for it (`tests/test_060_players.py` runs it with the Fixer faked).
 
 ## Environment variables (all optional)
 
@@ -95,10 +102,11 @@ Every other step (harness, checks, rendering, mastering) is the real engine.
 
 ## How a track is made
 
-1. The engine picks the exact length inside the listener's range and asks the Producer for its first action. The request keeps the license choice (`free`, `credit`, `any`), the sound quality (`standard`, `realistic`) and the export choices.
-2. Producer → Concept (title, key, meter, tempo 20-300, swing, humanize, band drift, rubato, ritardando, parts with their feel, pocket and mix (EQ, compression, saturation, width, sends, sidechain), the room, the master, motif; honouring the listener's picked instruments, inspiration and reference track, and only from the catalog the license allows) → Structure (sections that fill the exact budget in quarter-note beats, so sections may change meter or key; a repeat is either copied with its variation or marked `rewrite` so the Arranger plays it again as a variation; either way it keeps its source's bars and meter).
-3. For every unique section and every rewritten repeat: Arranger writes it (notes, articulations and expression lines; see `notes.py`) (one session for the whole track, so later sections develop earlier ones) → Critic reviews (one session for the whole track) → Fixer patches (one session per section) → Critic again, until accepted. After the round limit in Settings (default 10) the app asks the listener: accept, guide, or regenerate.
-4. The engine expands repeats in each section's meter on the track's tempo map, places every note with its part's feel (lean, pocket per drum piece, looseness, band drift, chord roll) and its articulations, picks each part's sound (on a Realistic track, a downloaded library instrument whose `replaces` lists the part's sound and whose tag the license allows; otherwise the standard sound, reported as a fallback in `render_sounds`), plays every part (FluidSynth + GeneralUser GS, sfizz for SFZ libraries with Tidewell's guitar amp where asked, the listener's VST3/AU plugins, or Tidewell's textures; quarter-tone notes on their own channel or pass with a fixed pitch bend), mixes (`render/mixing.py`: each part's channel strip, sidechains, one shared room and one tempo-synced delay, then the mix bus), masters to −14 LUFS with a −1 dBFS ceiling, then lets the Mixer agent listen: `render/measure.py` measures the mix (loudness, dynamics, tonal balance, width, low-end width, hiss, clipping, each part's loudness and position, crowding, section loudness) and the Mixer (`prompts/mixer.md`) changes mix settings only; the parts are mixed again from the audio already played, up to the Mixer rounds in Settings (default 3). Then it and writes the chosen WAV/FLAC/MP3 at 44.1 or 48 kHz, MIDI (with time signatures and bent companion tracks for quarter tones), one stem per part and the waveform (`waveform.json`), all named after the track. A track's license tag is the strictest of its sounds' tags; a "credit" library adds `<track> - credits.txt`.
+1. The engine picks the exact length inside the listener's range and asks the Producer for its first action. The request keeps the license choice (`free`, `credit`, `any`), the sound quality (`standard`, `realistic`), the New track sound sources (`sources`: ids from `instruments.source_of`; empty means all) and the export choices. Every catalog the agents see goes through `instruments.catalog(settings, license_filter, quality, sources)`: Realistic keeps only `instruments.is_real` sounds (SFZ libraries, Tidewell's code-made synths, textures, and plugins the listener switched to Real; never General MIDI).
+2. Producer → Concept (title, key, meter, tempo 20-300, swing, humanize, band drift, rubato, ritardando, parts with their feel, pocket and mix (EQ, compression, saturation, width, sends, sidechain), the room (`room.space` names one of the 38 real rooms in `render/rooms.py`, chosen by the measured decay time the brief lists; `size` and `decay_seconds` only shape the algorithmic room and are dropped when a real one is named, `producer._fit_room`), the master, motif; a drum part whenever the genre card's Drums line names drums unless the listener wrote "no drums" (`producer.genre_wants_drums`); an optional sparing `small sounds` part; honouring the listener's picked instruments, inspiration and reference track, and only from the catalog the license allows) → Structure (sections that fill the exact budget in quarter-note beats, so sections may change meter or key; a repeat is either copied with its variation or marked `rewrite` so the Arranger plays it again as a variation; either way it keeps its source's bars and meter).
+3. For every unique section and every rewritten repeat: Arranger writes it (notes, articulations and expression lines; see `notes.py`) (one session for the whole track, so later sections develop earlier ones) → Critic reviews (one session for the whole track) → Fixer patches (one session per section) → Critic again, until accepted. After the round limit in Settings (default 10) the app asks the listener: accept, guide, or regenerate. Every stored part passes `producer._playing_problems`, which adds the 0.6.0 rules in `render/performance.py`: no held bends (and no push past half a semitone) on acoustic plucked instruments, and a pad's level moves at most 30 inside a section except in the first and last.
+3b. The Performer (`prompts/performer.md`, `producer._perform`) plays every unique section once before the render, in one session: `performance.performer_findings` measures the written notes (a wind or brass line with no breath for 16 beats, chords on a one-note instrument, more than double stops on a solo string, notes outside the range hint, 8 notes in a row at one velocity, more than 4 drum hits at once) and the Performer returns only the parts it changed; they pass the same checks, and a part that fails keeps its accepted notes.
+4. The engine expands repeats in each section's meter on the track's tempo map, places every note with its part's feel (lean, pocket per drum piece, looseness, band drift, chord roll) and its articulations, picks each part's sound (on a Realistic track a part whose sound isn't real is swapped for a real one that `replaces` it; the Concept check already keeps unreal sounds out of new Realistic tracks, so only a track from before 0.6.0 can still report a fallback in `render_sounds`), plays every part (FluidSynth + GeneralUser GS, sfizz for SFZ libraries with Tidewell's guitar amp where asked (`synthesis.guitar_amp`: per part `"guitar": {"amp": "classic" | "cabinet", "cabinet": 1-4, "takes": 1 | 2}`; classic is drive and filters, cabinet a boost pedal, two tube-like stages, a tone stack and one of the four recorded "Direct Cabinet" impulse responses in the Voxengo pack, falling back to classic without it; two takes play the part again with `pipeline.second_take` (±12 ms, ±6 velocity) and put the takes hard left and right; a Mixer change to `guitar` plays that part again before mixing), the listener's VST3/AU plugins with their `.vstpreset` loaded, Tidewell's synths (`render/synths.py`: polyBLEP oscillators, a biquad low-pass updated every 512 samples, FM keys, Karplus-Strong pluck) or textures; quarter-tone notes on their own channel or pass with a fixed pitch bend), then the realism check (`render/realism.py`) listens to the played parts: notes that make no sound (quieter than −60 dB from the part's peak for half or more of a part's notes in a section) and pads whose held level swings more than 9 dB inside a section. `producer._listen_for_realism` sends each section's findings to its Fixer (source "Realism check") and the heard parts are played again, up to the realism rounds in Settings (default 1, 0 turns it off). It mixes (`render/mixing.py`: each part's channel strip, sidechains, one shared room (a real room recording through pedalboard's `Convolution`, or the algorithmic reverb) and one tempo-synced delay, then the mix bus), masters to −14 LUFS with a −1 dBFS ceiling, then lets the Mixer agent listen: `render/measure.py` measures the mix (loudness, dynamics, tonal balance, width, low-end width, hiss, clipping, each part's loudness and position, crowding, section loudness) and the Mixer (`prompts/mixer.md`) changes mix settings only; the parts are mixed again from the audio already played, up to the Mixer rounds in Settings (default 3). Then it and writes the chosen WAV/FLAC/MP3 at 44.1 or 48 kHz, MIDI (with time signatures and bent companion tracks for quarter tones; each part names the General MIDI program closest to the sound it really played (`instruments.midi_program`: its own for General MIDI, the sound a library instrument replaces, the closest one for Tidewell's synths, else its family's; plugins stay at 0) and library drum kits go on the drum channel (`instruments.midi_drums`)), one stem per part when `save_stems` is on (off by default) and the waveform (`waveform.json`), all named after the track. A track's tier is the strictest of its sounds' tiers (`free`, `credit`, `license` = Paid; `noncommercial` survives only as a label on tracks made before 0.6.0); a "credit" library adds `<track> - credits.txt`, and every track gets `<track> - rights.txt` (`licenses.rights_text`): each sound's tier, licence, the file read at the pinned commit, the exact clause and the date it was checked (`licenses.CHECKED`). `get_track` adds the same records as `files.rights` for the track page.
 A reference track (New track, `analyze_reference`, `render/reference.py`) is measured once (tempo by onset autocorrelation, key by harmonic pitch salience against the Krumhansl-Kessler profiles, busyness, and the same mix measurements); the Concept agent and the Mixer aim for it. Files soundfile can't read (M4A, AAC, MP4, screen recordings) are decoded with PyAV.
 
 5. Revisions keep the same sessions: the Reviser turns feedback into per-section instructions and only those sections are rewritten. The Listener (`prompts/listener.md`, `listen_to_notes`) turns the listener's pinned notes into a plan of standalone changes (section, bars, time, part, plain and detailed wording) and questions; `revise_with_plan` sends the kept changes and the answers to the Reviser.
@@ -128,6 +136,27 @@ compiled library the renderer uses. `tests/test_native_libraries.py` fails when 
 a function without listing it there.
 
 ### Sound libraries
+
+Licences: each library in `libraries.py` names its licence file (`license_file`) and, where the standard text isn't
+enough, the exact `clause`; `licenses.py` holds the standard clause per licence and the built-in sources (GeneralUser
+GS, the Martin guitar, Tidewell's own sounds, the Voxengo rooms). Read the licence file at the pinned commit before
+adding a library, and quote it.
+
+Plugins (`render/instruments.py`): the standard folders (`standard_plugin_folders`) and `settings.plugin_folders` are
+scanned at most every 20 s (`_PLUGIN_SCANS`); `is_instrument_bundle` skips effects. Settings keep per plugin id its
+tier (`plugin_tags`), Real switch (`plugin_real`), description (`plugin_descriptions`) and presets (`plugin_presets`:
+`{name, path, description, range}`), each preset one sound with id `<plugin id>__<preset slug>`. Engine commands:
+`plugin_overview`, `save_plugin`, `set_plugin_folders`.
+
+Track files: `engine.delete_track` removes a track's own folders (only folders named `<id:04d>-…`, the parents of its version and render folders) and every row about it (`Database.TRACK_TABLES`); `engine.move_tracks` moves those folders to a new save folder, rewrites every stored path inside them (`_rebase_track_files`: `versions.folder`, `files`, `renders`), saves the new `save_folder` and removes the old one when it is left empty. A folder name already in the new place is skipped and reported. Both refuse while a production is running (delete: only for the track being made). Events: `track_deleted`, `tracks_moving`.
+
+Rooms: `engine/assets/rooms/IMreverbs.zip` is Voxengo's own zip, unaltered (its licence allows sharing only complete
+and unaltered copies; `tests/test_060_sounds_and_rights.py` checks its SHA-256). It unpacks into `<Tidewell home>/rooms`
+on first use. Library sizes count each file once per library (`sound_libraries.overview`: `bytes`, `missing_bytes`),
+since a library's programs often share recordings.
+
+`tools/ab_test.py` plays the same three requests (chill acoustic, lo-fi with a beat, orchestral) on two Tidewell
+folders in fresh data folders, with your Claude, library and plugin settings, and collects the WAVs side by side.
 
 `libraries.py` lists each library (license, tag, credit line, the raw-file URL pinned to a commit) and its
 instruments (SFZ program, what standard sounds it `replaces`, an optional guitar `amp`). The files each instrument needs
@@ -210,3 +239,4 @@ Everything is in `art/` as SVG, with text outlined so it looks the same everywhe
 - Live events are per agent step (started, text, usage, error, ended), not token streaming.
 - No oud: neither the bundled soundfont nor any free library that allows selling music has one. Listeners can add their own SFZ oud as one of their libraries.
 - Tempo changes inside a track (meter and key may change per section; tempo is one per track).
+- Plugin support (presets, Real switch) has been tested with stand-in plugin folders only, not yet with specific paid libraries.

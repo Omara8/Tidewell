@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: humanize 30.
 - Pocket: band drift 20; everything bouncy, on top.
-- Expression: Pizzicato staccato, slides up and down (bend), accents on gags.
+- Line-up: Pizzicato strings, bassoon, clarinet, xylophone, tuba, woodblock and percussion.
+- Expression: Pizzicato staccato, accents on the gags, one comic slide (trombone or strings) on a punchline. Everything else plays straight.
 - Feel: quirky, mischievous, cartoon timing.
 - Drums: orchestral_kit accents, woodblock.
 - Harmony: chromatic sneaky lines, major with surprises.

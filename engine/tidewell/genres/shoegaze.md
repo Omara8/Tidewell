@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 40.
 - Pocket: band drift 30; drums 5 behind; guitars loose and washed.
-- Expression: Guitars as long swells and bends (whammy-like bends of ±1), tremolo picking as rolls.
+- Line-up: Drum kit, electric bass, two or three heavily effected guitars, synth pad.
+- Expression: Guitars as long swells with level lines, tremolo picking as rolls, a gentle whammy dip (bend -1 to 0) only at a chord change. Everything else plays clean and straight.
 - Feel: dreamy walls of distorted sound, soft at heart.
 - Drums: room_kit: simple steady beat, washy crashes.
 - Harmony: major with added 9ths, guitars as a blurred wall (distortion_guitar + bowed_pad).

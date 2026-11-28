@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 0.
 - Pocket: band drift 0; every part at 0 ms with humanize false (programmed on purpose).
-- Expression: Fast vibrato on long square-wave notes (depth 20-40), quick pitch slides up into notes; staccato everywhere else.
+- Line-up: Square-wave lead, pulse-wave harmony, triangle bass, noise drums.
+- Expression: Staccato and machine-tight. One quick pitch rise into a long lead note at the hook, and fast vibrato only on the longest square-wave notes (depth 20-30). Everything else is exact.
 - Feel: 8-bit video-game music, bright and playful.
 - Drums: drum_machine (humanize false) or noise hits: tight simple beats.
 - Harmony: major and minor, fast arpeggios to imply chords.

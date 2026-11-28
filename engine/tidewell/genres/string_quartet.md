@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 35; all four players breathe together (looseness 35).
-- Expression: Vibrato on long notes (15-30), legato phrasing, swells and fades with level lines, the occasional slide.
+- Line-up: Two violins, viola, cello.
+- Expression: Legato phrasing, vibrato (10-25) only on long notes, swells and fades with level lines over phrases. Everything else plays clean and straight.
 - Feel: intimate chamber music.
 - Drums: no drums.
 - Harmony: classical or modern harmony.

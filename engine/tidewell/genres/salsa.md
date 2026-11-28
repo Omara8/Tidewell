@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 15; clave and congas on top; bass anticipates (-5); piano montuno on top.
-- Expression: Piano montunos with accents, brass stabs, conga slaps as accents, timbales rolls and fills.
+- Line-up: Piano (montuno), electric or baby bass, congas, timbales, bongos, trumpets and trombones.
+- Expression: Piano montunos with accents, brass stabs, conga slaps as accents, timbales rolls and fills. Everything else plays clean and straight.
 - Feel: hot, syncopated, dance (clave-based).
 - Drums: orchestral or drum kit hand percussion: clave 3-2, conga tumbao, timbale bell, cowbell.
 - Harmony: minor and major montuno patterns.

@@ -25,6 +25,8 @@ EVENT_TYPES = {
     "log",
     "library_progress",  # a sound library download: bytes done of total
     "library_done",
+    "track_deleted",  # a track and its files were deleted
+    "tracks_moving",  # moving every track to a new save folder: bytes done of total, track n of count
 }
 
 

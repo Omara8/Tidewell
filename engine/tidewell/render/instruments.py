@@ -7,6 +7,7 @@ the user's plugin folder when Settings > Instrument sounds is set to plugins.
 
 from __future__ import annotations
 
+import time
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -15,7 +16,7 @@ from pathlib import Path
 class Instrument:
     identifier: str
     display: str
-    kind: str  # soundfont | drums | texture | plugin
+    kind: str  # soundfont | drums | texture | synth | sfz | plugin
     program: int = 0
     range_hint: str = ""
     plugin_path: str = ""
@@ -23,11 +24,13 @@ class Instrument:
     sfz_path: str = ""  # for kind "sfz": the program sfizz plays
     drums: bool = False  # for kind "sfz": a kit on the GM drum map (or a percussion map) rather than pitched notes
     amp: str = ""  # for kind "sfz": "" | clean | crunch | high_gain (Tidewell's guitar amp for clean DI guitars)
-    tag: str = "free"  # license tag: free | credit | license | noncommercial
+    tag: str = "free"  # licence tier: free | credit | license (Paid)
     group: str = ""  # picker group for library instruments
     library: str = ""  # library id for kind "sfz"
     transpose: int = 0  # for kind "sfz": semitones added to every note, for a program mapped in another octave
     unusable: str = ""  # for kind "plugin": why it can't load on this computer (e.g. Intel-only on Apple Silicon)
+    preset_path: str = ""  # for kind "plugin": a preset file (.vstpreset, .aupreset) loaded before playing
+    plugin_id: str = ""  # for kind "plugin": the plugin a preset sound belongs to (its own id for the plain plugin)
 
 
 # Every General MIDI instrument (bank 0), then GeneralUser GS's variation sounds (other banks), then its drum kits.
@@ -333,6 +336,21 @@ TEXTURE_INSTRUMENTS = [
 ]
 
 
+# Synths Tidewell makes itself in code (render/synths.py): free, nothing to download, and they move like a real
+# analog synth instead of the General MIDI set's static waveforms. The program is the closest General MIDI
+# program, used only for the MIDI file.
+SYNTH_PROGRAMS = {"tidewell_warm_pad": 89, "tidewell_glass_pad": 92, "tidewell_string_machine": 50, "tidewell_dark_drone": 95,
+                  "tidewell_analog_bass": 38, "tidewell_sub_bass": 38, "tidewell_soft_lead": 81, "tidewell_square_lead": 80,
+                  "tidewell_soft_keys": 5, "tidewell_pluck": 84}
+
+
+def synth_instruments() -> list[Instrument]:
+    from .synths import DISPLAY
+
+    return [Instrument(identifier, display, "synth", SYNTH_PROGRAMS.get(identifier, 0), range_hint=range_hint, group=group)
+            for identifier, (display, range_hint, group) in DISPLAY.items()]
+
+
 # Small realistic SFZ sounds Tidewell ships itself: always in the catalog, no download needed (sfizz plays them; it is
 # fetched on first use if it isn't there yet). Each also stands in for standard sounds on a Realistic track.
 def builtin_sfz_instruments() -> list[Instrument]:
@@ -392,21 +410,130 @@ def plugin_problem(path: Path) -> str:
     return ""
 
 
-def find_plugin_instruments(folder: str, tags: dict | None = None) -> list[Instrument]:
-    """VST3 instruments in the user's plugin folder (AU components too on macOS). Their license tag is whatever the
-    listener set in Settings; untagged plugins count as needing a license. A plugin that can't load on this computer
+def standard_plugin_folders() -> list[Path]:
+    """Where plugin installers put instruments on this system (scanned automatically, plus the folders the listener
+    adds in Settings)."""
+    import sys
+
+    home = Path.home()
+    if sys.platform == "win32":
+        return [Path(r"C:\Program Files\Common Files\VST3")]
+    if sys.platform == "darwin":
+        return [Path("/Library/Audio/Plug-Ins/VST3"), home / "Library/Audio/Plug-Ins/VST3",
+                Path("/Library/Audio/Plug-Ins/Components"), home / "Library/Audio/Plug-Ins/Components"]
+    return [home / ".vst3", Path("/usr/lib/vst3"), Path("/usr/local/lib/vst3")]
+
+
+def plugin_identifier(path: Path) -> str:
+    return "plugin_" + "".join(character.lower() if character.isalnum() else "_" for character in path.stem)
+
+
+def is_instrument_bundle(path: Path) -> bool:
+    """False only when the bundle says it holds no instrument: a VST3's moduleinfo.json lists its classes with
+    sub-categories ("Instrument" or "Fx"), and an Audio Unit's Info.plist gives its type ("aumu" is an instrument).
+    A bundle that says nothing is kept, so no instrument is ever hidden by mistake."""
+    import json
+    import plistlib
+
+    info = path / "Contents" / "Resources" / "moduleinfo.json"
+    if info.is_file():
+        try:
+            classes = json.loads(info.read_text(encoding="utf-8", errors="replace")).get("Classes", [])
+            categories = " ".join(" ".join(item.get("Sub Categories", []) if isinstance(item.get("Sub Categories"), list) else [str(item.get("Sub Categories", ""))]) for item in classes)
+            if classes and "Instrument" not in categories and "Synth" not in categories:
+                return False
+        except (OSError, ValueError):
+            pass
+    plist = path / "Contents" / "Info.plist"
+    if path.suffix == ".component" and plist.is_file():
+        try:
+            components = plistlib.loads(plist.read_bytes()).get("AudioComponents", [])
+            if components and not any(item.get("type") in ("aumu", "aumf") for item in components):
+                return False
+        except Exception:  # noqa: BLE001 - an unreadable plist says nothing
+            pass
+    return True
+
+
+def find_plugin_instruments(folders: list[str] | str, tags: dict | None = None) -> list[Instrument]:
+    """VST3 instruments in the given folders (AU components too on macOS), each listed once. Their tier is whatever
+    the listener set in Settings; untagged plugins count as Paid. A plugin that can't load on this computer
     (Intel-only on an Apple Silicon Mac) is listed with the reason in `unusable`, and kept out of the catalog."""
-    if not folder:
-        return []
-    root = Path(folder).expanduser()
-    if not root.exists():
-        return []
-    found = []
-    for path in sorted(list(root.rglob("*.vst3")) + list(root.rglob("*.component"))):
-        identifier = "plugin_" + "".join(character.lower() if character.isalnum() else "_" for character in path.stem)
-        found.append(Instrument(identifier, f"{path.stem} (your plugin)", "plugin", plugin_path=str(path), tag=(tags or {}).get(identifier, "license"),
-                                unusable=plugin_problem(path)))
-    return found
+    if isinstance(folders, str):
+        folders = [folders] if folders else []
+    key = (tuple(folders), tuple(sorted((tags or {}).items())))
+    cached = _PLUGIN_SCANS.get(key)
+    if cached and time.monotonic() - cached[0] < PLUGIN_SCAN_SECONDS:
+        return list(cached[1])
+    found: dict[str, Instrument] = {}
+    for path in _plugin_bundles(folders):
+        if True:
+            identifier = plugin_identifier(path)
+            if identifier in found or not is_instrument_bundle(path):
+                continue
+            found[identifier] = Instrument(identifier, f"{path.stem} (your plugin)", "plugin", plugin_path=str(path), tag=(tags or {}).get(identifier, "license"),
+                                           unusable=plugin_problem(path), plugin_id=identifier)
+    _PLUGIN_SCANS[key] = (time.monotonic(), list(found.values()))
+    return list(found.values())
+
+
+PLUGIN_SCAN_SECONDS = 20.0  # the catalog is built often while producing; plugin folders are scanned at most this often
+_PLUGIN_SCANS: dict = {}
+
+
+def _plugin_bundles(folders: list[str]) -> list[Path]:
+    """Every .vst3 / .component bundle (or single-file .vst3) in the folders, without walking inside bundles."""
+    import os
+
+    bundles = []
+    for folder in folders:
+        root = Path(folder).expanduser() if folder else None
+        if not root or not root.exists():
+            continue
+        for directory, subdirectories, files in os.walk(root):
+            keep = []
+            for name in sorted(subdirectories):
+                if name.endswith((".vst3", ".component")):
+                    bundles.append(Path(directory) / name)
+                else:
+                    keep.append(name)
+            subdirectories[:] = keep
+            bundles += [Path(directory) / name for name in sorted(files) if name.endswith(".vst3")]
+    return bundles
+
+
+def plugin_folders(settings: dict) -> list[str]:
+    """The standard plugin folders, then the listener's own (Settings), then the single folder 0.5.0 used."""
+    folders = [str(path) for path in standard_plugin_folders()] + list(settings.get("plugin_folders") or [])
+    if settings.get("plugin_folder"):
+        folders.append(settings["plugin_folder"])
+    return list(dict.fromkeys(folders))
+
+
+def _slug(text: str) -> str:
+    return "".join(character.lower() if character.isalnum() else "_" for character in text).strip("_")
+
+
+def plugin_instruments(settings: dict) -> list[Instrument]:
+    """Every sound the listener's plugins offer: a plugin with saved presets offers one sound per preset (named and
+    described by the listener), a plugin without presets offers its default sound. Each carries the plugin's tier."""
+    sounds = []
+    descriptions = settings.get("plugin_descriptions") or {}
+    for plugin in find_plugin_instruments(plugin_folders(settings), settings.get("plugin_tags")):
+        presets = (settings.get("plugin_presets") or {}).get(plugin.identifier) or []
+        description = descriptions.get(plugin.identifier, "")
+        if not presets:
+            label = f"{plugin.display}" + (f" — {description}" if description else "")
+            sounds.append(Instrument(plugin.identifier, label, "plugin", plugin_path=plugin.plugin_path, tag=plugin.tag, unusable=plugin.unusable,
+                                     plugin_id=plugin.identifier, range_hint=(settings.get("plugin_ranges") or {}).get(plugin.identifier, "")))
+            continue
+        for preset in presets:
+            name = preset.get("name") or Path(preset.get("path", "")).stem
+            label = f"{name} ({Path(plugin.plugin_path).stem}, your plugin)" + (f" — {preset.get('description')}" if preset.get("description") else "")
+            sounds.append(Instrument(f"{plugin.identifier}__{_slug(name)}", label, "plugin", plugin_path=plugin.plugin_path, tag=plugin.tag,
+                                     unusable=plugin.unusable, preset_path=preset.get("path", ""), plugin_id=plugin.identifier,
+                                     range_hint=preset.get("range", "")))
+    return sounds
 
 
 def library_instruments(settings: dict) -> list[Instrument]:
@@ -431,16 +558,41 @@ def library_instruments(settings: dict) -> list[Instrument]:
     return found
 
 
-def catalog(settings: dict, license_filter: str | None = None) -> dict[str, Instrument]:
-    """Every instrument the agents may use. license_filter (free | credit | any) hides sounds the track's license
-    doesn't allow."""
+def is_real(instrument: Instrument, settings: dict) -> bool:
+    """Whether a Realistic track may use it: real recordings (the sound libraries and the built-in Martin), real
+    synths (Tidewell's code-made synths) and the textures, never the General MIDI set. A plugin counts as real only
+    once the listener marks it so in Settings."""
+    if instrument.kind == "plugin":
+        return bool((settings.get("plugin_real") or {}).get(instrument.plugin_id or instrument.identifier))
+    return instrument.kind in ("sfz", "synth", "texture")
+
+
+def source_of(instrument: Instrument) -> str:
+    """The New track source chip an instrument belongs to: "builtin" (everything Tidewell ships), a downloaded
+    library's id, one of the listener's own libraries, or a plugin sound."""
+    if instrument.kind == "plugin":
+        return instrument.identifier  # each plugin sound (or preset) is its own source chip
+    if instrument.kind == "sfz" and instrument.library and instrument.library != "builtin":
+        return instrument.library
+    return "builtin"
+
+
+def catalog(settings: dict, license_filter: str | None = None, quality: str | None = None, sources: list[str] | None = None) -> dict[str, Instrument]:
+    """Every instrument the agents may use. license_filter (free | credit | any) hides sounds the track's licence
+    choice doesn't allow; quality "realistic" keeps only real sounds (is_real); sources (empty means all) keeps only
+    the New track sources the listener picked."""
     from .. import libraries
 
-    instruments = SOUNDFONT_INSTRUMENTS + TEXTURE_INSTRUMENTS + builtin_sfz_instruments() + library_instruments(settings)
-    if settings.get("instrument_sounds") == "plugins":
-        instruments = instruments + [plugin for plugin in find_plugin_instruments(settings.get("plugin_folder", ""), settings.get("plugin_tags")) if not plugin.unusable]
+    instruments = SOUNDFONT_INSTRUMENTS + TEXTURE_INSTRUMENTS + synth_instruments() + builtin_sfz_instruments() + library_instruments(settings)
+    instruments = instruments + [plugin for plugin in plugin_instruments(settings) if not plugin.unusable]
     allowed = libraries.FILTERS.get(license_filter or "any", libraries.FILTERS["any"])
-    return {instrument.identifier: instrument for instrument in instruments if instrument.tag in allowed}
+    picked = set(sources or [])
+    return {
+        instrument.identifier: instrument for instrument in instruments
+        if instrument.tag in allowed
+        and (quality != "realistic" or is_real(instrument, settings))
+        and (not picked or "all" in picked or source_of(instrument) in picked)
+    }
 
 
 # General MIDI program ranges, 8 programs each, named the way the picker groups them.
@@ -471,9 +623,52 @@ def family(instrument: Instrument) -> str:
         return "Textures"
     if instrument.kind == "plugin":
         return "Your plugins"
-    if instrument.kind == "sfz":
+    if instrument.kind in ("sfz", "synth"):
         return instrument.group or "Realistic libraries"
     return PROGRAM_FAMILIES[max(0, min(127, instrument.program)) // 8]
+
+
+# The General MIDI program (0-127) that stands for each picker family in an exported MIDI file, for sounds that are not
+# General MIDI themselves and replace none (a DAW opening the file then starts from a sound of the same kind).
+FAMILY_MIDI_PROGRAMS = {
+    "Keys": 0, "Bells and mallets": 11, "Organ and accordion": 16, "Guitars": 25, "Basses": 33, "Solo strings": 40,
+    "Ensembles and choir": 48, "Brass": 61, "Reeds": 65, "Flutes and pipes": 73, "Synth leads": 81, "Synth pads": 89,
+    "Synth effects": 99, "World": 104, "Percussion": 47, "Nature and effects": 122,
+}
+# Tidewell's synths made in code -> the General MIDI program closest to each.
+SYNTH_MIDI_PROGRAMS = {
+    "tidewell_warm_pad": 89, "tidewell_glass_pad": 92, "tidewell_string_machine": 50, "tidewell_dark_drone": 95,
+    "tidewell_analog_bass": 38, "tidewell_sub_bass": 38, "tidewell_soft_lead": 81, "tidewell_square_lead": 80,
+    "tidewell_soft_keys": 5, "tidewell_pluck": 84,
+}
+
+
+def midi_drums(instrument: Instrument) -> bool:
+    """Whether an exported MIDI file puts this sound on the drum channel: General MIDI kits and library drum kits."""
+    return instrument.kind == "drums" or (instrument.kind == "sfz" and instrument.drums)
+
+
+def midi_program(instrument: Instrument) -> int:
+    """The General MIDI program an exported MIDI file names for this sound. General MIDI sounds use their own; a
+    library sound uses the General MIDI sound it replaces, Tidewell's synths the closest one, and anything else the
+    usual program of its family. A plugin is unknown to Tidewell, so it stays at 0 (piano)."""
+    from .. import libraries
+
+    if instrument.kind in ("soundfont", "drums"):
+        return instrument.program
+    if instrument.kind == "synth":
+        return SYNTH_MIDI_PROGRAMS.get(instrument.identifier, FAMILY_MIDI_PROGRAMS["Synth pads"])
+    general = {item.identifier: item.program for item in SOUNDFONT_INSTRUMENTS}
+    stand_in = BUILTIN_FALLBACKS.get(instrument.identifier)
+    if stand_in in general:
+        return general[stand_in]
+    for library in libraries.LIBRARIES:
+        for item in library.instruments:
+            if item.identifier == instrument.identifier:
+                replaced = next((general[identifier] for identifier in item.replaces if identifier in general), None)
+                if replaced is not None:
+                    return replaced
+    return FAMILY_MIDI_PROGRAMS.get(family(instrument), 0)
 
 
 def short_label(instrument: Instrument) -> str:
@@ -484,9 +679,9 @@ def short_label(instrument: Instrument) -> str:
     return display.split(" (")[0]
 
 
-def catalog_text(settings: dict, license_filter: str | None = None) -> str:
+def catalog_text(settings: dict, license_filter: str | None = None, quality: str | None = None, sources: list[str] | None = None) -> str:
     lines = []
-    for instrument in catalog(settings, license_filter).values():
+    for instrument in catalog(settings, license_filter, quality, sources).values():
         hint = f" — range {instrument.range_hint}" if instrument.range_hint else ""
         kind = "drums" if instrument.kind == "sfz" and instrument.drums else instrument.kind
         lines.append(f"- {instrument.identifier}: {instrument.display} [{kind}]{hint}")

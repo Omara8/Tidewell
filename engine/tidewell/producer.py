@@ -7,6 +7,7 @@ needs, checks only mechanical contracts (bars add up, notes are readable, parts 
 from __future__ import annotations
 
 import json
+import re
 import random
 import threading
 import traceback
@@ -19,7 +20,7 @@ from .agents.runner import AgentFormatError, AgentRunner, StopRequested
 from .database import Database
 from .events import EventBus, utc_timestamp
 from .paths import GENRES_ROOT
-from .render import instruments
+from .render import rooms, instruments
 from .render.synthesis import FluidSynthMissing
 from .settings import save_folder
 
@@ -51,6 +52,20 @@ def genre_groups() -> dict[str, str]:
 def genre_card(genre: str) -> str:
     path = genre_catalog().get(genre)
     return path.read_text(encoding="utf-8") if path else f"# {genre}\n(no genre card)"
+
+
+NO_DRUMS_WORDS = re.compile(r"\b(no|without|zero)\s+(drums?|beats?|percussion|kit)\b|\bdrumless\b|\bbeatless\b", re.IGNORECASE)
+
+
+def genre_wants_drums(card: str) -> bool:
+    """Whether a genre is played with drums: its card's "- Drums:" line names drums and doesn't say none, no drums or
+    no kit (those genres may still add soft percussion, but don't have to)."""
+    line = next((line for line in card.splitlines() if line.startswith("- Drums:")), "")
+    return bool(line) and not re.search(r"\bnone\b|\bno drums\b|\bno kit\b", line, re.IGNORECASE)
+
+
+def listener_wants_no_drums(*texts: str) -> bool:
+    return any(NO_DRUMS_WORDS.search(text or "") for text in texts)
 
 
 EXPORT_FORMATS = ("wav", "flac", "mp3")
@@ -117,7 +132,8 @@ class ProductionState:
     instruments: list[str] = field(default_factory=list)  # instrument ids the listener picked
     only_these_instruments: bool = False  # True: the track uses only those; False: it uses them all and may add others
     license_filter: str = "free"  # free | credit | any: which sounds the track may use
-    quality: str = "standard"  # standard | realistic: realistic swaps in downloaded library instruments where it can
+    quality: str = "standard"  # standard | realistic: realistic offers only real sounds (instruments.is_real)
+    sources: list[str] = field(default_factory=list)  # New track sound sources the listener picked; empty = all
     export: dict = field(default_factory=dict)  # per-track export overrides: formats, sample_rate, bit_depth
     reference: dict = field(default_factory=dict)  # the measured reference track (render/reference.py), if the listener gave one
     render_number: int = 1  # 1 for a version's first render; Render again makes 2, 3, … in their own folders
@@ -154,6 +170,7 @@ class Production:
         quality: str = "standard",
         export: dict | None = None,
         reference: dict | None = None,
+        sources: list[str] | None = None,
     ) -> int:
         from . import libraries
 
@@ -168,7 +185,11 @@ class Production:
         if unknown:
             raise ValueError(f"Unknown genres: {', '.join(unknown)}")
         picked_instruments = list(dict.fromkeys(picked_instruments or []))
-        catalog = instruments.catalog(self.settings, license_filter)
+        sources = [source for source in dict.fromkeys(sources or []) if source != "all"]
+        # Picked instruments are checked against the licence and sources only: on a Realistic track the listener may
+        # still pick a sound that isn't real (New track asked them to confirm), and the producer leaves it out or
+        # replaces it with the closest real one.
+        catalog = instruments.catalog(self.settings, license_filter, None, sources)
         unknown_instruments = [identifier for identifier in picked_instruments if identifier not in catalog]
         if unknown_instruments:
             raise ValueError(f"Unknown instruments, or not allowed by the license you picked: {', '.join(unknown_instruments)}")
@@ -183,14 +204,14 @@ class Production:
             request={
                 "minimum_minutes": low, "maximum_minutes": high, "genres": genres, "vibe": vibe, "inspiration": inspiration,
                 "instruments": picked_instruments, "only_these_instruments": only_these_instruments,
-                "license": license_filter, "quality": quality, "export": export, "reference": reference or {},
+                "license": license_filter, "quality": quality, "export": export, "reference": reference or {}, "sources": sources,
             },
         )
         self.database.create_version(track_id, 1, "First produce")
         self.state = ProductionState(
             track_id, 1, length_seconds, genres, vibe,
             inspiration=inspiration, instruments=picked_instruments, only_these_instruments=only_these_instruments,
-            license_filter=license_filter, quality=quality, export=export, reference=reference or {},
+            license_filter=license_filter, quality=quality, export=export, reference=reference or {}, sources=sources,
         )
         self.events.emit(
             "track_started", track_id=track_id, length_seconds=length_seconds, genres=genres, vibe=vibe, version=1
@@ -215,14 +236,35 @@ class Production:
             "any": "every installed sound",
         }[self.state.license_filter]
 
+    @staticmethod
+    def _is_drum_part(instrument) -> bool:
+        if instrument is None:
+            return False
+        return instrument.kind == "drums" or (instrument.kind == "sfz" and instrument.drums) or instruments.family(instrument) in ("Drum kits", "Percussion")
+
+    def _unreal_picks(self) -> list[str]:
+        """Picked instruments a Realistic track can't use (not real); New track warned the listener, who chose to go on."""
+        from .render import instruments
+
+        if self.state.quality != "realistic" or not self.state.instruments:
+            return []
+        usable = instruments.catalog(self.settings, self.state.license_filter, "realistic", self.state.sources)
+        return [identifier for identifier in self.state.instruments if identifier not in usable]
+
     def _instrument_request_text(self) -> str:
         state = self.state
         if not state.instruments:
             return "(none picked: choose every instrument)"
-        names = ", ".join(state.instruments)
+        unreal = self._unreal_picks()
+        usable = [identifier for identifier in state.instruments if identifier not in unreal]
+        swap = (f" The listener also picked {', '.join(unreal)}, which this Realistic track can't use (not a real instrument): "
+                "use the closest real instrument from the catalog for each instead, or leave it out if nothing fits.") if unreal else ""
+        if not usable:
+            return f"(none usable).{swap}"
+        names = ", ".join(usable)
         if state.only_these_instruments:
-            return f"{names}. Use ONLY these instruments, every one of them, and no others."
-        return f"{names}. Use every one of these; add other instruments only where the track needs them."
+            return f"{names}. Use ONLY these instruments, every one of them, and no others.{swap}"
+        return f"{names}. Use every one of these; add other instruments only where the track needs them.{swap}"
 
     def revise(self, track_id: int, scope: str, feedback: str) -> int:
         track = self.database.get_track(track_id)
@@ -245,7 +287,7 @@ class Production:
             inspiration=request.get("inspiration", ""), instruments=request.get("instruments", []),
             only_these_instruments=bool(request.get("only_these_instruments")),
             license_filter=request.get("license", "any"), quality=request.get("quality", "standard"), export=request.get("export") or {},
-            reference=request.get("reference") or {},
+            reference=request.get("reference") or {}, sources=request.get("sources") or [],
         )
         state.concept = concept
         state.beat_budget = sum(timing.section_beats(section, concept) for section in sections)
@@ -278,7 +320,7 @@ class Production:
             inspiration=request.get("inspiration", ""), instruments=request.get("instruments", []),
             only_these_instruments=bool(request.get("only_these_instruments")),
             license_filter=request.get("license", "any"), quality=request.get("quality", "standard"), export=request.get("export") or {},
-            reference=request.get("reference") or {},
+            reference=request.get("reference") or {}, sources=request.get("sources") or [],
         )
         if track["concept"]:
             state.concept = json.loads(track["concept"])
@@ -405,7 +447,8 @@ class Production:
                 if outcome == "finished":
                     break
                 last_result = outcome
-            self._render()
+            self._perform()
+            self._render(listen=True)
             return state.track_id
         except StopRequested:
             self.database.update_track(state.track_id, status="stopped")
@@ -472,13 +515,15 @@ class Production:
             + "\n"
             f"- Listener's instruments: {self._instrument_request_text()}\n\n"
             + (self._reference_text() + "\n\n" if state.reference else "")
-            + f"## Instrument catalog (only these sounds are allowed for this track)\n{instruments.catalog_text(self.settings, state.license_filter)}\n\n"
-            "## Past tracks (one line each; make this one different)\n"
+            + f"## Instrument catalog (only these sounds are allowed for this track)\n{instruments.catalog_text(self.settings, state.license_filter, state.quality, state.sources)}\n\n"
+            + (f"## Real room recordings for room.space\n{rooms.catalog_text()}\n\n" if rooms.catalog_text() else "")
+            + "## Past tracks (one line each; make this one different)\n"
             + ("\n".join(f"- {line}" for line in digests) if digests else "- (none yet)")
         )
         reply = self.runner.ask(state.track_id, "concept", "track", message, label="Concept")
         concept = reply.data
         problems = self._check_concept(concept)
+        _fit_room(concept)
         if problems:
             return "Concept has problems to fix: " + "; ".join(problems)
         state.concept = concept
@@ -506,7 +551,7 @@ class Production:
         problems = []
         if not isinstance(concept, dict):
             return ["no concept"]
-        catalog = instruments.catalog(self.settings, self.state.license_filter)
+        catalog = instruments.catalog(self.settings, self.state.license_filter, self.state.quality, self.state.sources)
         if concept.get("genre") not in self.state.genres_offered:
             problems.append(f"genre '{concept.get('genre')}' was not offered ({', '.join(self.state.genres_offered)})")
         try:
@@ -536,13 +581,18 @@ class Production:
             if part.get("instrument") not in catalog:
                 problems.append(f"part '{part.get('name')}' uses '{part.get('instrument')}', which is not in the catalog (or not allowed by the track's license)")
             used.append(part.get("instrument"))
+        genre = concept.get("genre")
+        if genre in genre_catalog() and genre_wants_drums(genre_card(genre)) and not listener_wants_no_drums(self.state.vibe, self.state.inspiration):
+            if not any(self._is_drum_part(catalog.get(part.get("instrument"))) for part in concept.get("parts", [])) and not self.state.only_these_instruments:
+                problems.append(f"{genre} is played with drums (see the genre card's Drums line) but no part is a drum kit or percussion: add one, unless the listener asked for no drums")
         if self.state.instruments:
-            missing = [identifier for identifier in self.state.instruments if identifier not in used]
+            unreal = self._unreal_picks()
+            missing = [identifier for identifier in self.state.instruments if identifier not in used and identifier not in unreal]
             if missing:
                 problems.append(f"the listener picked {', '.join(missing)} but no part uses {'it' if len(missing) == 1 else 'them'}")
             if self.state.only_these_instruments:
                 extra = sorted({identifier for identifier in used if identifier not in self.state.instruments})
-                if extra:
+                if len(extra) > len(unreal):  # each unreal pick may be swapped for one real instrument
                     problems.append(f"the listener asked for only their instruments, but parts use {', '.join(extra)}")
         try:
             notation.parse(concept.get("motif", ""))
@@ -570,6 +620,9 @@ class Production:
             return found
 
         problems = check("room", concept.get("room"), mixing.ROOM_RANGES) + check("master", concept.get("master"), mixing.MASTER_RANGES)
+        space = (concept.get("room") or {}).get("space") if isinstance(concept.get("room"), dict) else None
+        if space and rooms.find(space) is None:
+            problems.append(f"room space \"{space}\" is not one of the real room recordings listed in your brief (leave it empty for the algorithmic room)")
         names = {part.get("name") for part in concept.get("parts", [])}
         for part in concept.get("parts", []):
             mix = part.get("mix")
@@ -583,6 +636,7 @@ class Production:
                         problems.append(f"{where} sidechain must name another part in 'from'")
                     else:
                         problems += check(f"{where} sidechain", sidechain, {"depth_db": mixing.SIDECHAIN_DEPTH_RANGE})
+            problems += _guitar_problems(part)
         return problems
 
     @staticmethod
@@ -929,7 +983,7 @@ class Production:
             if outside:
                 problems.append(f"{part}: " + "; ".join(outside))
                 continue
-            playing = self._playing_problems(part, events, controls)
+            playing = self._playing_problems(part, events, controls, section)
             if playing:
                 problems.append(f"{part}: " + "; ".join(playing))
                 continue
@@ -938,9 +992,12 @@ class Production:
         state.notes[section["name"]] = current
         return problems
 
-    def _playing_problems(self, part: str, events: list, controls: list) -> list[str]:
-        """What the part's instrument can't play the way it was written: vibrato deeper than its players use, or any
-        bend, slide or vibrato on an instrument that can't bend (a piano, mallets, drums)."""
+    def _playing_problems(self, part: str, events: list, controls: list, section: dict | None = None) -> list[str]:
+        """What the part's instrument can't play the way it was written: vibrato deeper than its players use, any
+        bend, slide or vibrato on an instrument that can't bend (a piano, mallets, drums), and the 0.6.0 rules
+        (render/performance.py): no held bends on acoustic guitars, steady pad levels."""
+        from .render import performance
+
         settings = next((item for item in self.state.concept.get("parts", []) if item.get("name") == part), {})
         instrument = instruments.catalog(self.settings).get(settings.get("instrument"))
         if not instrument:
@@ -952,6 +1009,9 @@ class Production:
             if any(control.kind in ("bend", "vibrato") for control in controls) or any("slide" in event.articulations for event in events):
                 problems.append(f"a {name} can't bend, slide or play vibrato: take those lines and slides out")
             return problems
+        names = [item["name"] for item in getattr(self.state, "sections", None) or [] if not item.get("repeat_of")]
+        fade_allowed = section is None or not names or section.get("name") in (names[0], names[-1])
+        problems += performance.rule_problems(instrument, events, controls, fade_allowed)
         for control in controls:
             if control.kind == "vibrato" and control.values[0] > limit:
                 problems.append(f"vibrato {control.values[0]:g} cents at beat {control.start:g} is deeper than a {name} player goes (at most {limit} cents; most phrases far less)")
@@ -1091,8 +1151,8 @@ class Production:
         state = self.state
         rounds = int(self.settings.get("mixer_rounds", 3))
         settings_now = {
-            "parts": {part["name"]: part.get("mix") or {} for part in state.concept.get("parts", [])},
-            "room": state.concept.get("room") or {},
+            "parts": {part["name"]: {**(part.get("mix") or {}), **({"guitar": part["guitar"]} if part.get("guitar") else {})} for part in state.concept.get("parts", [])},
+            "room": _fit_room(state.concept).get("room") or {},
             "master": state.concept.get("master") or {},
         }
         message = (
@@ -1100,6 +1160,8 @@ class Production:
             + measure.describe(measurements, "The mix as it sounds now")
             + f"\n\n## Round\n{mix_round} of {rounds}" + (" (the last one)" if mix_round == rounds else "")
         )
+        if rooms.catalog_text():
+            message += f"\n\n## Real room recordings for room.space\n{rooms.catalog_text()}"
         if state.reference.get("measurements"):
             message += "\n\n" + measure.describe(state.reference["measurements"], f"Reference track the listener gave: {state.reference.get('file', '')} (aim for its balance, width and dynamics)")
         if getattr(self, "_mix_problems_last_round", None):
@@ -1117,7 +1179,62 @@ class Production:
         self.database.update_track(state.track_id, concept=state.concept)
         return updated
 
-    def _render(self) -> None:
+    def _perform(self) -> None:
+        """The Performer step: every unique section is played once by the session players before recording. Tidewell
+        measures the written notes first (render/performance.py) and the Performer fixes what a player would; its
+        changes pass the same checks as everyone else's, and a part it gets wrong keeps its accepted notes."""
+        from .render import performance
+
+        state = self.state
+        for section in state.sections:
+            if section.get("repeat_of") or not state.notes.get(section["name"]):
+                continue
+            per_bar = timing.beats_per_bar(timing.section_meter(section, state.concept))
+            findings = []
+            for part, text in state.notes[section["name"]].items():
+                instrument = instruments.catalog(self.settings).get(
+                    next((item.get("instrument") for item in state.concept.get("parts", []) if item.get("name") == part), None))
+                if not instrument:
+                    continue
+                try:
+                    events, controls = notation.parse_all(str(text))
+                except notation.NotationError:
+                    continue
+                findings += [f"- {part}: {finding}" for finding in performance.performer_findings(instrument, events, controls, per_bar)]
+            message = (
+                f"## Concept card\n{self._concept_card()}\n\n## Section\n{self._section_row(section)}\n\n"
+                f"## Findings (measured in the written notes)\n{chr(10).join(findings) or '- none: read it as the players'}\n\n"
+                f"## Current notes\n{self._notes_block(state.notes[section['name']])}"
+            )
+            reply = self.runner.ask(state.track_id, "performer", "track", message, label=f"Performer · {section['name']}")
+            changed = (reply.data or {}).get("parts") or {}
+            if changed:
+                problems = self._store_parts(section, changed, "performer", require_all=False)
+                if problems:
+                    self.events.emit("log", track_id=state.track_id, text=f"Performer · {section['name']}: kept the accepted notes for parts it got wrong ({'; '.join(problems)})")
+            self.events.emit("log", track_id=state.track_id, text=f"Performer · {section['name']}: {(reply.data or {}).get('summary', '')}")
+
+    def _listen_for_realism(self, findings: list[dict], round_number: int) -> dict | None:
+        """The realism check heard problems in the played parts (render/realism.py): each section with findings goes
+        to its Fixer, and the new notes are played again. Returns the updated notes, or None to keep them."""
+        state = self.state
+        if round_number > int(self.settings.get("realism_rounds", 1)) or not findings:
+            return None
+        changed = False
+        for name in dict.fromkeys(finding["section"] for finding in findings):
+            section = state.section(name)
+            if not section or section.get("repeat_of"):
+                continue
+            issues = [{"id": index + 1, "part": finding["part"], "bars": finding["bars"], "problem": finding["problem"], "suggestion": finding["suggestion"]}
+                      for index, finding in enumerate(item for item in findings if item["section"] == name)]
+            before = json.dumps(state.notes.get(name, {}), sort_keys=True)
+            self._fix(section, "The realism check heard these problems in the played parts. Fix only these; keep the rest as accepted.", issues, source="Realism check")
+            state.status[name] = "accepted"
+            self._publish_section(name)
+            changed = changed or json.dumps(state.notes.get(name, {}), sort_keys=True) != before
+        return state.notes if changed else None
+
+    def _render(self, listen: bool = False) -> None:
         from .render.pipeline import choose_sounds, render_track
 
         state = self.state
@@ -1147,6 +1264,7 @@ class Production:
             export=state.export,
             review_mix=self._review_mix,
             mix_rounds=int(self.settings.get("mixer_rounds", 3)),
+            review_parts=self._listen_for_realism if listen else None,
         )
         files = {key: value for key, value in result.items() if key not in ("sounds", "license_tag")}
         version_row = next((row for row in self.database.list_versions(state.track_id) if int(row["number"]) == state.version), {})
@@ -1170,6 +1288,36 @@ def render_history(version_row: dict) -> list[dict]:
              "license_tag": version_row.get("license_tag") or "free", "created_at": version_row.get("created_at") or ""}]
 
 
+def _guitar_problems(part: dict) -> list[str]:
+    """A part's "guitar" settings: the amp model (classic or cabinet), the recorded cabinet (1-4) and the takes (1 or
+    2). Only guitar parts take them; the amp settings only change a guitar played through Tidewell's amp."""
+    from .render import synthesis
+
+    guitar = part.get("guitar")
+    if guitar is None:
+        return []
+    where = f"part '{part.get('name')}' guitar"
+    from . import libraries
+
+    identifier = part.get("instrument")
+    built_in = instruments.catalog({}).get(identifier)
+    families = {item.identifier: item.family for library in libraries.LIBRARIES for item in library.instruments}
+    known = (instruments.family(built_in) if built_in else families.get(identifier)) == "Guitars"
+    if not isinstance(guitar, dict):
+        return [f"{where} must be an object"]
+    problems = [] if known else [f"{where}: only guitar parts take guitar settings"]
+    if guitar.get("amp", "classic") not in synthesis.AMP_MODELS:
+        problems.append(f"{where} amp must be one of {', '.join(synthesis.AMP_MODELS)}")
+    if guitar.get("cabinet", 1) not in synthesis.CABINETS:
+        problems.append(f"{where} cabinet must be 1, 2, 3 or 4")
+    if guitar.get("takes", 1) not in (1, 2):
+        problems.append(f"{where} takes must be 1 or 2")
+    unknown = sorted(set(guitar) - {"amp", "cabinet", "takes"})
+    if unknown:
+        problems.append(f"{where} has unknown settings: {', '.join(unknown)}")
+    return problems
+
+
 MIX_FIELDS = ("volume_db", "pan", "reverb", "delay", "lowpass_hz", "eq", "compress", "saturation", "width", "sidechain")
 
 
@@ -1182,6 +1330,9 @@ def _merged_mix(concept: dict, changes: dict) -> dict:
             continue
         mix = by_name[name].setdefault("mix", {})
         for key, value in fields.items():
+            if key == "guitar" and isinstance(value, dict):
+                by_name[name]["guitar"] = {**(by_name[name].get("guitar") or {}), **value}  # the part is played again
+                continue
             if key not in MIX_FIELDS:
                 continue
             if key == "eq" and isinstance(value, dict):
@@ -1194,7 +1345,17 @@ def _merged_mix(concept: dict, changes: dict) -> dict:
         values = (changes or {}).get(block)
         if isinstance(values, dict):
             updated.setdefault(block, {}).update(values)
-    return updated
+    return _fit_room(updated)
+
+
+def _fit_room(concept: dict) -> dict:
+    """A real room recording has its own size and length, so its concept keeps no size or decay_seconds (they only
+    shape the algorithmic room). Removes them in place when room.space names a recording that's there."""
+    room = concept.get("room") if isinstance(concept, dict) else None
+    if isinstance(room, dict) and rooms.find(room.get("space")) is not None:
+        room.pop("size", None)
+        room.pop("decay_seconds", None)
+    return concept
 
 
 def _slug(text: str) -> str:

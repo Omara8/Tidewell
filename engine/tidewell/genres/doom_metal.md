@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 20; drums 10 behind (heavy and dragging); bass with the kick; guitars 5 behind.
-- Expression: Palm mutes, slow bends and wide vibrato (20-25), long ringing chords with level swells.
+- Line-up: Drum kit, electric bass, two distorted guitars (low tuning), optional organ.
+- Expression: Palm mutes and long ringing chords. A slow lead may bend its peak notes with wide vibrato (20-25) at phrase ends; riffs play straight.
 - Feel: slow, crushing, mournful.
 - Drums: power_kit: half-time, huge crashes, slow tom rolls.
 - Harmony: minor and Locrian, long held power chords, tritones.

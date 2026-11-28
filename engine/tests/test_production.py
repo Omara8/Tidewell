@@ -23,6 +23,7 @@ def engine(tmp_path, monkeypatch):
 def test_calm_ocean_track_renders_at_the_exact_length(engine):
     events = []
     engine.events.subscribe(events.append)
+    engine.save_settings({"save_stems": True})
     engine.produce(3, 5, ["Ambient"], "calm ocean", seed=9, background=False)
     finished = [event for event in events if event["event"] == "track_finished"]
     assert finished, [event for event in events if event["event"] in {"track_failed", "log"}]

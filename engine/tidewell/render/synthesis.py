@@ -180,6 +180,8 @@ def render_plugin(timeline: PartTimeline, instrument: Instrument, sample_rate: i
     from . import expression
 
     plugin = load_plugin(instrument.plugin_path)
+    if instrument.preset_path:
+        plugin.load_preset(instrument.preset_path)
     output = np.zeros((total_samples, 2), dtype=np.float32)
     # Quarter-tone notes are played in their own pass with a fixed pitch bend, since a bend moves every sounding note.
     for cents in sorted({event.cents for event in timeline.events if event.pitch is not None}):
@@ -203,7 +205,8 @@ def render_plugin(timeline: PartTimeline, instrument: Instrument, sample_rate: i
     return output
 
 
-def render_sfz(timeline: PartTimeline, instrument: Instrument, sample_rate: int, total_samples: int, sfizz: Path) -> np.ndarray:
+def render_sfz(timeline: PartTimeline, instrument: Instrument, sample_rate: int, total_samples: int, sfizz: Path,
+               guitar: dict | None = None) -> np.ndarray:
     """Plays a part through an SFZ program with the sfizz library, in 32-bit float. Every bend, slide, vibrato and
     quarter tone is scaled to the program's own bend range (one guitar bends two semitones, another a full octave).
     Quarter-tone notes get their own pass with a fixed bend (a bend moves every sounding note); on a program that only
@@ -236,7 +239,8 @@ def render_sfz(timeline: PartTimeline, instrument: Instrument, sample_rate: int,
         except sfizz_player.SfizzError as error:
             raise RuntimeError(f"sfizz could not play {instrument.display}: {error}") from error
     if instrument.amp:
-        output = guitar_amp(output, sample_rate, instrument.amp)
+        guitar = guitar or {}
+        output = guitar_amp(output, sample_rate, instrument.amp, guitar.get("amp", "classic"), int(guitar.get("cabinet", 1)))
     return output
 
 
@@ -249,10 +253,24 @@ AMP_SETTINGS = {
 }
 
 
-def guitar_amp(audio: np.ndarray, sample_rate: int, amp: str) -> np.ndarray:
-    """A simple amp and cabinet for clean DI guitar samples: pre-gain clipping, then the speaker's band limits."""
+AMP_MODELS = ("classic", "cabinet")
+CABINETS = (1, 2, 3, 4)  # Voxengo IM Reverbs' "Direct Cabinet N1" to "N4": four recorded guitar speaker cabinets
+# The cabinet amp's gain stages for each drive: a boost pedal into two tube-like stages (dB before each stage).
+CABINET_STAGES = {"clean": (2.0, 0.0), "crunch": (12.0, 6.0), "high_gain": (22.0, 14.0)}
+
+
+def guitar_amp(audio: np.ndarray, sample_rate: int, amp: str, model: str = "classic", cabinet: int = 1) -> np.ndarray:
+    """Tidewell's amp for clean DI guitar samples, in two models the producer picks per part:
+    - classic: pre-gain clipping, then the speaker's band limits as filters; darker and smoother.
+    - cabinet: a boost pedal (low cut and a mid hump), two tube-like gain stages (the first slightly asymmetric),
+      the amp's tone stack, then a real recorded guitar speaker cabinet (one of the four in render/rooms.py);
+      brighter and more aggressive. Without the room pack it falls back to classic."""
     from pedalboard import Compressor, Distortion, HighpassFilter, LowpassFilter, PeakFilter, Pedalboard
 
+    if model == "cabinet":
+        played = _cabinet_amp(audio, sample_rate, amp, cabinet)
+        if played is not None:
+            return played
     settings = AMP_SETTINGS[amp]
     board = Pedalboard([
         HighpassFilter(cutoff_frequency_hz=80.0),  # tighten the lows before the clipping, like a tube screamer
@@ -264,6 +282,37 @@ def guitar_amp(audio: np.ndarray, sample_rate: int, amp: str) -> np.ndarray:
         Compressor(threshold_db=-18.0, ratio=3.0, attack_ms=5.0, release_ms=120.0),
     ])
     return board(audio.T.copy(), sample_rate).T.astype(np.float32)
+
+
+def _cabinet_amp(audio: np.ndarray, sample_rate: int, amp: str, cabinet: int) -> np.ndarray | None:
+    from pedalboard import (Compressor, Convolution, Gain, HighpassFilter, HighShelfFilter, LowpassFilter, LowShelfFilter,
+                            PeakFilter, Pedalboard)
+
+    from . import rooms
+
+    recording = rooms.find(f"direct cabinet n{cabinet if cabinet in CABINETS else 1}")
+    if recording is None:
+        return None
+    first_db, second_db = CABINET_STAGES[amp]
+    signal = Pedalboard([
+        HighpassFilter(cutoff_frequency_hz=110.0),                  # the boost pedal tightens the lows
+        PeakFilter(cutoff_frequency_hz=720.0, gain_db=6.0, q=0.7),  # and pushes the mids into the amp
+        Gain(gain_db=first_db),
+    ])(audio.T.copy(), sample_rate)
+    signal = (np.tanh(signal) + 0.15 * np.tanh(signal) ** 2).astype(np.float32)  # first stage, slightly asymmetric
+    if second_db > 0:
+        signal = Pedalboard([HighpassFilter(cutoff_frequency_hz=60.0), Gain(gain_db=second_db)])(signal, sample_rate)
+        signal = np.tanh(signal).astype(np.float32)  # second stage
+    signal = Pedalboard([
+        LowShelfFilter(cutoff_frequency_hz=120.0, gain_db=3.0),         # the amp's tone stack: bass,
+        PeakFilter(cutoff_frequency_hz=500.0, gain_db=-4.0, q=0.8),     # mids scooped a little,
+        HighShelfFilter(cutoff_frequency_hz=2500.0, gain_db=2.0),       # treble
+        Convolution(str(recording), mix=1.0),                           # a real speaker cabinet, recorded
+        HighpassFilter(cutoff_frequency_hz=70.0),
+        LowpassFilter(cutoff_frequency_hz=11000.0),
+        Compressor(threshold_db=-16.0, ratio=2.5, attack_ms=8.0, release_ms=120.0),
+    ])(signal, sample_rate)
+    return signal.T.astype(np.float32)
 
 
 # ---------------- textures ----------------

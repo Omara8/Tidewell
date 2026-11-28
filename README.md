@@ -16,12 +16,12 @@ No vocals, no stock loops, no subscription to Tidewell itself. It runs on your o
 - **Any genre, any energy.** 86 genres from ambient and lo-fi to nu metal, techno, trap, big band, flamenco, Arabic classical and film trailers, in any time signature (3/4, 6/8, 7/8…), with swing, key changes and maqam quarter tones.
 - **Full tracks at the length you ask for**, from a minute to as long as you need, mastered to YouTube loudness.
 - **A producer, not a random generator.** A team of Claude agents shapes the idea, writes each section, reviews it and fixes it before anything plays.
-- **Played, not programmed.** The agents write how every note is played: sustain pedal, swells and fades, bends, slides, vibrato, strums, ghost notes, flams and rolls. Every player has a feel (laid back, on top, loose), the band breathes together, and tempo can push, pull and slow into the ending.
-- **Mixed like a record.** One shared room, EQ, compression, tape warmth, width and sidechain per instrument, and a Mixer agent that listens to the measured mix after every render and fixes what's off.
+- **Played, not programmed.** The agents write how every note is played: sustain pedal, phrasing, strums, ghost notes, flams and rolls, with bends, slides and vibrato only where the style is built on them. A Performer plays every section as the session players would, and a realism check listens to every part before the mix. Every player has a feel (laid back, on top, loose), the band breathes together, and tempo can push, pull and slow into the ending.
+- **Mixed like a record.** One shared room (38 real recorded rooms and halls built in), EQ, compression, tape warmth, width and sidechain per instrument, and a Mixer agent that listens to the measured mix after every render and fixes what's off.
 - **Aim for a sound you love.** Give a reference track (any song or screen recording) and Tidewell measures its tempo, key, busyness, tone, width and dynamics for the agents to aim for.
 - **Say it your way.** Describe what you're making ("a head banger like Linkin Park", "rain for studying") and Claude suggests genres, instruments and length.
-- **Standard or realistic sound.** The built-in sounds always work; download free realistic libraries (orchestra, pianos, guitars, drums, Arabic percussion…) only for the instruments you want.
-- **You choose the license.** Limit a track to sounds you can sell with no credit, and every track is tagged with what you may do with it.
+- **Standard or realistic sound.** The built-in sounds always work; Realistic uses real instruments only. Download free libraries (orchestra, pianos, guitars, drums, synths, body percussion…) only for the instruments you want, or use plugins you own.
+- **You choose the license.** Free, Free with credit or Paid: limit a track to sounds you can sell with no credit, and every track gets a rights sheet that says what you may do with it and quotes every sound's licence.
 - **Watch it being made**, and send notes to the agents while they work ("keep the bass lower").
 - **Change what you don't like, in your own words.** Pin notes to the whole track, a section or a time ("it gets boring here") or be exact ("bar 34, bass, drop the ghost note"); the Listener shows you exactly what it will change before anything is rewritten.
 - **Everything you need to publish:** WAV, FLAC or MP3 at 44.1 or 48 kHz, MIDI, and a separate audio file for each instrument, all named after your track.
@@ -112,21 +112,34 @@ into a folder you choose (see below).
 **New track.** It starts blank: only **Free only** is picked. **Generate** stays off until you've filled in what a track
 needs (a length, Standard or Realistic sound, at least one genre); the bar at the bottom says what's still missing.
 
-1. **License** (at the top): **Free only** (sell the track anywhere, no credit needed), **Free + credit** (also sounds that ask to be credited; Tidewell writes the credit lines for you) or **Anything installed** (your own plugins and libraries too; check their terms). Everything below only offers sounds this choice allows.
+1. **License** (at the top): **Free only** (sell the track anywhere, no credit needed), **Free + credit** (also sounds that ask to be credited; Tidewell writes the credit lines for you) or **Free + credit + Paid** (your own paid plugins and libraries too, under your licence for them). Everything below only offers sounds this choice allows.
 2. **What are you making?** A mood, a use, a style or an artist, in your own words, then **Suggest settings**: Claude proposes genres, instruments and a length, which you can use or ignore. The track itself is always original. Optionally add a **Reference track** (WAV, FLAC, MP3, M4A or a screen recording): Tidewell measures it and the agents aim for its tempo, key and sound, never its melodies.
-3. **Length and sound:** the length range, and **Standard** or **Realistic** sound.
-4. **Genres:** pick one or several (search them, or **Show all 86 genres**).
-5. **Instruments** (optional): search, or **Browse all**; instruments with a real recorded sound say **Realistic**. Once you pick some, choose **Use these, add others if needed** or **Only these**.
-6. **Export:** one line from Settings (e.g. WAV + MP3 320 · 48 kHz · 24-bit); **Change** sets the files, sample rate and bit depth for this track only.
+3. **Length and sound:** the length range, and **Standard** (every sound, including the small General MIDI set) or **Realistic** (real instruments only: real recordings and real synths, never General MIDI).
+4. **Sound sources:** where the track's sounds may come from: **All** (the default), **Built in**, each downloaded library, your own libraries and each of your plugin sounds. Pick any to narrow it; clear every pick to go back to All. Suggest settings and the producer only use what you pick.
+5. **Genres:** pick one or several (search them, or **Show all 86 genres**).
+6. **Instruments** (optional): search, or **Browse all**; real instruments say **Real**. Once you pick some, choose **Use these, add others if needed** or **Only these**. On a Realistic track, picks that aren't real make **Generate** ask first (**Go back** or **Generate anyway**); the producer then uses the closest real instrument or leaves them out.
+7. **Export:** one line from Settings (e.g. WAV + MP3 320 · 48 kHz · 24-bit); **Change** sets the files, sample rate and bit depth for this track only.
 
 Press **Generate**. **Reset all** (top right) clears every choice; **Undo** in the message at the bottom brings them back.
 
 **Producing.** The well fills up as the track comes together, and the steps (Concept, Structure, Sections, Audio,
-Ready) tick off one by one; **Activity** (closed until you open it) lists everything the agents did, newest first. After the audio is built, the **Mixer** listens to the measured mix and adjusts it (up to 3 rounds, set in Settings). At the top you see which agent is working, for how long
-and what it's doing, from the first idea through every section to building the audio. Type a note there to steer the
-agents. While the audio is built, you see which sound each part plays; on a Realistic track, parts with no realistic
-library downloaded say they use the standard sound. If something goes wrong, a red panel tells you where it stopped and
-what to do.
+Ready) tick off one by one; **Activity** (closed until you open it) lists everything the agents did, newest first.
+When every section is accepted, the **Performer** plays each one as the session players would (breaths in wind lines,
+notes inside each instrument's range, velocities that follow the phrase). While the audio is built, the **realism
+check** listens to every part for notes that make no sound and pads that don't sit steady, and the Fixer corrects what
+it heard (1 round, set in Settings). Then the **Mixer** listens to the measured mix and adjusts it (up to 3 rounds). At
+the top you see which agent is working, for how long and what it's doing. Type a note there to steer the agents.
+While the audio is built, you see which sound each part plays. If something goes wrong, a red panel tells you where it
+stopped and what to do.
+
+**How the agents play.** Drums are in every track whose genre is played with drums, unless you write "no drums".
+Bends, slides and vibrato are rare and only where the style is built on them (a blues solo, a pedal steel, an 808
+slide); acoustic and nylon guitars never hold a bend, and pads keep a steady level. Some tracks get a quiet **small
+sounds** layer: a few claps, snaps or body hits that answer the groove. Each genre card lists the genre's real line-up.
+Guitars that go through Tidewell's amp get one of two amps, picked by the producer for each part: **classic** (darker
+and smoother) or **real cabinet** (one of four recorded guitar speaker cabinets; brighter and more aggressive). Rhythm
+guitars can be recorded twice and put hard left and right, as in rock and metal records. The Mixer can switch them
+after listening; that part is then played again.
 
 **Stop and Resume.** Press **Stop** any time. A stopped track, or one that failed or was cut off when Tidewell closed,
 can be picked up later with **Resume** (on the track's page or in the Library). Finished sections stay, and every agent
@@ -136,63 +149,90 @@ remembers what it already did.
 window, a notification tells you it's ready. Claude suggests a name; keep it or rename it right away, or any time later
 (the files are renamed too). On the track's page:
 
-- the waveform is colored by section, with a chip per section; the chip playing shows a small play icon. Click a section (chip or waveform) to play it from its start; click it again to clear it;
+- the waveform is colored by section, with a chip per section; the chip playing shows a small play icon. Click a section's chip to pick it and play it from its start; click the chip again to clear it. Clicking the waveform only moves the playhead;
 - under the name: genre, length, key, time signature and tempo, the **Version** menu, the license tag and the status. Click the name (or the pencil) to rename;
-- **Open files** opens the track's folder; **Files** lists the WAV, FLAC, MP3, MIDI, stems and the **Credits** file (when a sound asks to be credited);
+- **Rights:** every sound the track used, with its tier, licence, the exact licence sentence and where it was checked. The same list is in "*Your track* - rights.txt" next to the files;
+- **Open files** opens the track's folder; **Files** lists the WAV, FLAC, MP3, MIDI, stems, the **Rights sheet** and the **Credits** file (when a sound asks to be credited);
 - **Notes for the producer:** write what you hear and pin it to the **Whole track**, a section (its chip) or **a time** (type it, e.g. 1:03, or **Use the playing position**), then **Send to the Listener** (it replies in **Plain words** or **Musical detail**). It shows **Here's what I'll change**: your notes once at the top, then each change with its section, bars, time and instrument. Answer its question if it has one, drop anything you don't want, then **Proceed**, **Edit notes** or **Cancel**;
 - **Render again** plays and mixes the track again from its notes with Tidewell's latest sounds and fixes. Nothing is replaced: each render gets its own folder (v1, v1-render2, v1-render3, …), and the **Version** menu lists every version and render with **Show files** and **Restore**;
 - **⋮** has **Use as template** (start a new track with the same settings) and **Rename**.
 
 **Library.** All your tracks in one place. Search, filter by the genres your tracks use, and click a row to open it.
-Each row's **⋮** has **Resume** (for an unfinished track), **Rename** and **Use as template**: press **Generate** without
-changes for a similar track, or tweak a few settings first.
+Each row's **⋮** has **Resume** (for an unfinished track), **Rename**, **Use as template** (press **Generate** without
+changes for a similar track, or tweak a few settings first) and **Delete…**, which deletes the track with every version,
+render and file of it from your computer (it asks first and says how much room that frees).
 
 **Settings.** Six tabs, and every change saves as you make it: **Claude**, **Agents** (one model for all agents, or
-**Choose per agent**), **Producer** (review rounds before Tidewell asks you, Mixer rounds, past tracks the producer reads),
-**Notifications**, **Sound and export** (your own VST3/AU plugins and their license tags, default files, sample rate,
-loudness, where tracks are saved) and **Sound libraries**.
+**Choose per agent**), **Producer** (review rounds before Tidewell asks you, realism check rounds, Mixer rounds, past
+tracks the producer reads), **Notifications**, **Sound and export** (default files, sample rate, loudness, **Save stems** (one file per part, off by
+default: they take most of a track's space; it applies to tracks made from then on, and tracks already made keep
+their stems), where tracks are saved: it shows how much room your tracks take, and picking another folder offers to move every track there and
+remove them from the old one, or to save only new tracks there) and **Sound libraries** (your plugins, downloadable libraries, your own libraries and what's built in).
 
 ### Sound libraries (optional)
 
-Realistic instruments recorded by real players, played by the free [sfizz](https://sfz.tools/sfizz/) player.
+**Your plugins** (top of Settings › Sound libraries). Instruments you own: VST3, and AU on a Mac. Tidewell never ships,
+installs or shares them. It scans the standard plugin folders (`C:\Program Files\Common Files\VST3` on Windows;
+`/Library/Audio/Plug-Ins/VST3` and `Components`, and the same under your home folder, on a Mac) plus any folder you add
+with **Add folder…**. For each plugin found:
 
-1. In **Settings › Sound libraries**, press **Browse…** and pick a folder for them (or type its path and press **Use this folder**). Pick one outside the Tidewell folder, and preferably not on your system drive (C: on Windows): libraries can take a few GB. Tidewell never picks one for you.
-2. Each library has one button: **Download** (or **Download all N**), or **Remove** once it's downloaded. **Show the instruments** lists them, each with its own **Download** or **Remove** (2 MB to about 750 MB each). To pick from several libraries at once, press **Select several**, tick the instruments (or **Select all**) and press **Download N selected**. They download one after another; you can cancel and resume.
-3. The first download also fetches sfizz (Windows and Intel Macs), or builds it on Linux (needs `cmake` and a C++ compiler, about two minutes; you can also install your distribution's `sfizz` package). On an Apple Silicon Mac, `run.py` already built it during setup. Realistic instruments play in full 32-bit float, like the rest of the mix.
+- its **tier** (Free, Free with credit or Paid; untagged plugins count as Paid),
+- **Real instrument**: switch it on for a sampled instrument of real players; only then can Realistic tracks use it,
+- a description for the agents (what it is, e.g. "orchestral strings library"),
+- optional **presets** (`.vstpreset` files you saved from the plugin): each preset is its own sound, with its own description. Without a preset the plugin plays its default sound.
 
-Then choose **Realistic** on New track: every part with a downloaded instrument that covers its sound plays the realistic
-one, and the rest keep the standard sound.
+Plugin support works the same way for every VST3 or AU instrument, but it has not been tested with specific paid
+libraries yet.
 
-| Library | What's in it | License tag |
-| --- | --- | --- |
-| VS Chamber Orchestra 2 CE (Versilian Studios) | 25 orchestral instruments: string sections, solo violin, contrabass, harp, brass, woodwinds, upright piano, organ, timpani, mallets, bells | Free (CC0) |
-| Arabic percussion (from the Versilian Community Sample Library) | Darbuka, frame drum, finger cymbals | Free (CC0) |
-| Virtuosity Drums · Big Rusty Drums | Acoustic kit (jazz, pop, funk) · big rock kit | Free (CC0) |
-| Splendid Grand Piano · Osiris Piano | Steinway grand · Osiris piano | Free (public domain · CC0) |
-| Black And Green Guitars | Gretsch and Hofner electric guitars, clean or through Tidewell's crunch and high-gain amp | Free (CC0) |
-| Shinyguitar | Archtop guitar recorded acoustically with a microphone (fingerpicking, chords; chill and jazz), 230 MB | Free (CC0) |
-| Black And Blue Basses · Meatbass · Karoryfer x bigcat cello · Bear Sax · jSteelDrum | Electric bass, double bass, cello, baritone sax, steel drum | Free (CC0 · Unlicense) |
-| jRhodes3d · Emilyguitar · Weresax | Rhodes Mark I electric piano · flatwound electric guitar through Tidewell's clean amp (jazz, soul) · alto sax | Free (music made with them is CC0) |
-| Erhu · Hungarian zither | Chinese two-string fiddle · zither strummed over G drones | Free (CC0) |
-| Salamander Grand Piano v3 · Naked Drums · MTG Solo Saxophones | Yamaha grand, multi-mic drum kit, soprano to baritone saxes | Needs credit (CC BY) |
-| Greg Sullivan's E-Pianos · G-Town Church mandolin | Wurlitzer EP200, Yamaha CP80, Hohner Pianet T · mandolin | Needs credit (CC BY 3.0 · CC Sampling Plus) |
+**Downloadable libraries.** Real instruments recorded by real players, played by the free [sfizz](https://sfz.tools/sfizz/) player.
 
-**Built in, no download:** Martin HD28 steel-string acoustic guitar (Discord SFZ GM bank, by Jeff Learman), Free (CC0).
-On a Realistic track it plays every steel-string guitar part.
+1. Press **Browse…** and pick a folder for them (or type its path and press **Use this folder**). Pick one outside the Tidewell folder, and preferably not on your system drive (C: on Windows): libraries can take a few GB. Tidewell never picks one for you.
+2. Search, or filter by instrument family, tier and **Downloaded** / **Not downloaded**. Each library has one button: **Download** (or **Download all N**), or **Remove** once it's downloaded. **Show the instruments** lists them, each with its own **Download** or **Remove**. To pick from several libraries at once, press **Select several**, tick the instruments (or **Select all**) and press **Download N selected**. They download one after another; you can cancel and resume.
+3. The first download also fetches sfizz (Windows and Intel Macs), or builds it on Linux (needs `cmake` and a C++ compiler, about two minutes; you can also install your distribution's `sfizz` package). On an Apple Silicon Mac, `run.py` already built it during setup.
 
-**Your own libraries:** press **Add library** and pick any folder of SFZ instruments you have, give it a name, a license
-tag and (if its license asks) a credit line. You are responsible for what its license allows.
+Every library's licence was read in its own repository at the exact version Tidewell downloads; the rights sheet
+quotes it.
+
+| Library | What's in it | Size | Tier |
+| --- | --- | --- | --- |
+| VS Chamber Orchestra 2 CE (Versilian Studios) | 25 orchestral instruments: string sections, solo violin, contrabass, harp, brass, woodwinds, upright piano, organ, timpani, mallets, bells | 1.1 GB | Free (CC0) |
+| Arabic percussion (from the Versilian Community Sample Library) | Darbuka, frame drum, finger cymbals | 11 MB | Free (CC0) |
+| Virtuosity Drums · Big Rusty Drums | Acoustic kit (jazz, pop, funk) · big rock kit | 443 MB · 193 MB | Free (CC0) |
+| Splendid Grand Piano · Osiris Piano | Steinway grand · Osiris piano | 77 MB · 483 MB | Free (public domain · CC0) |
+| Black And Green Guitars | Gretsch and Hofner electric guitars, clean or through Tidewell's crunch and high-gain amp, including palm-muted chugs | 508 MB | Free (CC0) |
+| Shinyguitar | Archtop guitar recorded acoustically with a microphone (fingerpicking, chords; chill and jazz) | 230 MB | Free (CC0) |
+| Black And Blue Basses · Meatbass · Karoryfer x bigcat cello · Bear Sax · jSteelDrum | Electric bass, double bass, cello, baritone sax, steel drum | 471 MB · 128 MB · 124 MB · 133 MB · 39 MB | Free (CC0 · Unlicense) |
+| jRhodes3d · Emilyguitar · Weresax | Rhodes Mark I electric piano · flatwound electric guitar through Tidewell's clean amp (jazz, soul) · alto sax | 38 MB · 125 MB · 202 MB | Free (music made with them is CC0) |
+| Erhu · Hungarian zither | Chinese two-string fiddle · zither strummed over G drones | 28 MB · 178 MB | Free (CC0) |
+| FreePats synths (13 libraries) | Synth pads (choir, sweep, new-age, bowed), synth strings, leads (square, fifths, calliope, bass and lead), basses (80s FM, DX7) | 68 MB together | Free (CC0) |
+| Caveman Cosmonaut (Karoryfer) | Analog synth: 13 programs (pads, basses, leads, keys) | 107 MB | Free (CC0) |
+| Cowsynth (Karoryfer) | Sampled synth: 16 programs (pads, plucks, organs) | 15 MB | Free (CC0) |
+| Body percussion | Claps, snaps, chest and thigh hits, mouth clicks, for the small-sounds layer | 62 MB | Free (CC0) |
+| Salamander Grand Piano v3 · Naked Drums · MTG Solo Saxophones | Yamaha grand, multi-mic drum kit, soprano to baritone saxes | 748 MB · 359 MB · 111 MB | Free with credit (CC BY) |
+| Greg Sullivan's E-Pianos · G-Town Church mandolin | Wurlitzer EP200, Yamaha CP80, Hohner Pianet T · mandolin | 21 MB · 10 MB | Free with credit (CC BY 3.0 · CC Sampling Plus) |
+
+**Your own libraries:** press **Add library** and pick any folder of SFZ instruments you have, give it a name, a tier
+and (if its license asks) a credit line. You are responsible for what its license allows.
+
+**Built in, no download:**
+
+- Martin HD28 steel-string acoustic guitar (Discord SFZ GM bank, by Jeff Learman), Free (CC0): a real recording, used only when nothing better is installed;
+- 10 Tidewell synths made in code (warm, glass and string-machine pads, a dark drone, analog and sub basses, soft and square leads, FM keys, a pluck): real synths, so Realistic tracks may use them;
+- 38 real rooms and halls (Voxengo IM Reverbs by Aleksey Vaneev, 6.9 MB, royalty-free for any purpose): the producer places the track in one, chosen by its measured decay time. Tidewell ships the pack's own zip unaltered, as its licence asks;
+- the General MIDI set (GeneralUser GS): every instrument, small and fast, for Standard tracks.
 
 ## What's included
 
-- **86 genres in 11 groups:** calm and ambient, chill and lo-fi, rock and metal, electronic, hip-hop, pop, funk and soul, jazz, blues and country, Latin and world (including Arabic pop and Arabic classical), classical, film and games, and functional music (workout, corporate, kids, comedy).
-- **277 built-in sounds:** all 128 General MIDI instruments (organs, overdriven and distorted guitars, slap bass, brass section, fiddle, shamisen, bagpipe…), 133 variation sounds (ukulele, mandolin, 12-string, funk and wah guitar, acid and techno bass, supersaw, full orchestra, tin whistles, castanets…), 13 drum kits (including Power, Electronic, Dance and 808/909), and textures: ocean waves, rain and vinyl crackle.
-- **22 optional realistic libraries** (above), downloaded instrument by instrument.
-- **Your own plugins:** turn them on in Settings and Tidewell can use your VST3 or AU instruments too.
+- **86 genres in 11 groups:** calm and ambient, chill and lo-fi, rock and metal, electronic, hip-hop, pop, funk and soul, jazz, blues and country, Latin and world (including Arabic pop and Arabic classical), classical, film and games, and functional music (workout, corporate, kids, comedy). Each genre card lists its real line-up.
+- **288 built-in sounds:** all 128 General MIDI instruments, 133 variation sounds, 13 drum kits, 10 synths made in code, the Martin acoustic guitar, and textures (ocean waves, rain, vinyl crackle), plus 38 real rooms.
+- **39 optional libraries** (above), downloaded instrument by instrument.
+- **Your own plugins:** any VST3 or AU instrument you own, with its tier, Real switch and presets.
 
 ### Free plugins that work well with Tidewell
 
-Tidewell plays 64-bit **VST3** (and AU on macOS) instruments. These are free, and their makers allow you to sell music made with them. Tag them **Free** in Settings once installed.
+Tidewell plays 64-bit **VST3** (and AU on macOS) instruments. These are free, and their makers allow you to sell music
+made with them. Set their tier to **Free** in Settings once installed; switch **Real instrument** on only for sampled
+instruments of real players (not for synths).
 
 | Plugin | What it is | License | Get it |
 | --- | --- | --- | --- |
@@ -208,17 +248,24 @@ Always check a plugin's own license page before you sell music made with it; lic
 
 Tidewell is free and open source, and it always will be. Nothing you make with it belongs to this project.
 
-| What | Who owns it, and what you may do |
-| --- | --- |
-| Tracks you make (WAV, FLAC, MP3, MIDI, stems) | You. With sounds tagged **Free**, use them, publish them, monetize them (YouTube, streams, stores, games, client work) with no credit, fee or permission needed |
-| The built-in instrument sounds (GeneralUser GS 2.0.3) | Their license allows *"full use in music production, including the ability to make profit from musical recordings"* (see `engine/assets/soundfonts/GeneralUser-GS-LICENSE.txt`). Tagged **Free** |
-| Realistic libraries tagged **Free** | CC0, public domain or Unlicense: no credit needed, sell freely |
-| Realistic libraries tagged **Needs credit** | CC BY: sell freely, but credit them. Tidewell writes "*Your track* - credits.txt" next to the track with the exact lines to paste where you publish it |
-| Your own plugins and libraries | Their licenses apply. You choose their tag; untagged plugins count as **Needs license** |
+Every track gets one of three tiers, the strictest among the sounds it used:
 
-Every track gets the strictest tag among the sounds it used (Free, Needs credit, Needs license or Non-commercial), shown
-on its page and in the Library, so you always know what you may do with it. Pick **Free only** on New track to keep a
-track sellable with no strings attached.
+| Tier | What you may do with the track |
+| --- | --- |
+| **Free** | Use it, publish it, monetize it (YouTube, streams, stores, games, client work) with no credit, fee or permission needed |
+| **Free with credit** | The same, but credit the sounds that ask for it. The rights sheet and "*Your track* - credits.txt" have the exact lines to paste where you publish it |
+| **Paid** | It uses a sound you hold your own licence for (a paid plugin or library): you may use it as that licence allows |
+
+| What | Its licence |
+| --- | --- |
+| The built-in instrument sounds (GeneralUser GS 2.0.3) | *"full use in music production, including the ability to make profit from musical recordings"* (see `engine/assets/soundfonts/GeneralUser-GS-LICENSE.txt`). Free |
+| Tidewell's own synths and textures | Made in code; no conditions. Free |
+| The real rooms (Voxengo IM Reverbs) | *"royalty-free for any purpose, including commercial usage"* (the pack's `license.txt`). Free |
+| Downloadable libraries | Each one's own licence, quoted on the rights sheet: CC0, public domain or Unlicense (Free), CC BY (Free with credit) |
+| Your own plugins and libraries | Their licences apply. You choose their tier; untagged plugins count as Paid |
+
+Tracks made before 0.6.0 may show **Non-commercial**: that tier is no longer offered. Pick **Free only** on New track to
+keep a track sellable with no strings attached.
 
 ## Troubleshooting
 

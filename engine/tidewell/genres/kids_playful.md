@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: 8th swing 58, humanize 30.
 - Pocket: band drift 15; everything on top and bouncy.
-- Expression: Staccato, playful slides, glockenspiel with accents, ukulele strums.
+- Line-up: Glockenspiel, ukulele, pizzicato strings, clarinet, light percussion (handclaps, woodblock), piano.
+- Expression: Staccato, glockenspiel with accents, ukulele strums, handclap accents. Everything else plays clean and straight.
 - Feel: bouncy, cheerful, silly.
 - Drums: drum_kit light, woodblock and tambourine.
 - Harmony: major, simple I-IV-V.

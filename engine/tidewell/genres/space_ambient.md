@@ -5,7 +5,8 @@
 - Meter: 4/4.
 - Timing: straight, humanize 30.
 - Pocket: band drift 35; pads loose; any pulse 0.
-- Expression: Long swells, slow vibrato on leads, bends that fall at phrase ends.
+- Line-up: Synth pads, drones, soft synth lead, bells, sound design textures.
+- Expression: Long pads at a steady level, a lead with long clean notes and one falling bend at the end of a long phrase. Everything else plays clean and straight.
 - Feel: vast, drifting, weightless.
 - Drums: none.
 - Harmony: wide sweep and halo pads, slow chord shifts, unusual colours (Lydian, suspended chords).

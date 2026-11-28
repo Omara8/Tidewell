@@ -105,15 +105,23 @@ def overview(settings: dict) -> list[dict]:
                 "id": instrument.identifier, "name": instrument.display, "kind": instrument.kind, "family": instrument.family,
                 "bytes": entry.get("bytes", 0), "installed": instrument.identifier in have, "replaces": list(instrument.replaces),
             })
+        # Instruments of one library often share recordings: the library's size counts each file once.
+        files_of = {identifier: {str(item[0]): int(item[1]) for item in entry.get("files", []) if isinstance(item, (list, tuple)) and len(item) >= 2}
+                    for identifier, entry in manifest["instruments"].items()}
+        everything = {path: size for files in files_of.values() for path, size in files.items()}
+        kept = {path for item in library.instruments if item.identifier in have for path in files_of.get(item.identifier, {})}
         result.append({
             "id": library.identifier, "name": library.name, "by": library.by, "license": library.license_name,
             "tag": library.tag, "tag_label": libraries.TAGS[library.tag], "source": library.source, "credit": library.credit,
             "instruments": instruments,
+            "bytes": sum(everything.values()) or sum(item["bytes"] for item in instruments),
+            "missing_bytes": sum(size for path, size in everything.items() if path not in kept) if everything
+            else sum(item["bytes"] for item in instruments if not item["installed"]),
         })
     for own in settings.get("own_libraries") or []:
         result.append({
             "id": own_library_id(own), "name": own["name"], "by": "You", "license": "Your own", "tag": own.get("tag", "license"),
-            "tag_label": libraries.TAGS.get(own.get("tag", "license"), "Needs license"), "source": own["folder"], "credit": own.get("credit", ""),
+            "tag_label": libraries.TAGS.get(libraries.tier(own.get("tag", "license"))), "source": own["folder"], "credit": own.get("credit", ""),
             "own": True, "instruments": [{"id": item["id"], "name": item["name"], "kind": item["kind"], "family": "Your libraries", "bytes": 0, "installed": True, "replaces": []} for item in own_instruments(own)],
         })
     return result
