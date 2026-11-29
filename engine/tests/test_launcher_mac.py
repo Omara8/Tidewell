@@ -15,6 +15,7 @@ def load_launcher(monkeypatch, machine="arm64", arm_mac=True):
     launcher = importlib.util.module_from_spec(specification)
     specification.loader.exec_module(launcher)
     monkeypatch.setattr(launcher, "IS_MAC", True)
+    monkeypatch.setattr(launcher, "IS_WINDOWS", False)  # pretend to be a Mac completely, also when the tests run on Windows
     monkeypatch.setattr(launcher.platform, "machine", lambda: machine)
     real_run = subprocess.run
 
@@ -151,9 +152,11 @@ def test_mac_plugin_architectures_are_read_from_the_program_header(tmp_path):
 def test_intel_only_plugins_are_kept_out_on_apple_silicon_and_listed_with_why(tmp_path, monkeypatch):
     import platform
 
-    from tidewell import engine as engine_module
+    # Modules the catalog loads on first use are loaded now, before the platform is faked below: on Linux and Windows
+    # some of their imports (scipy, urllib's Mac proxy lookup) fail while sys.platform says "darwin".
+    from tidewell import engine as engine_module, sound_libraries  # noqa: F401
     from tidewell.database import Database
-    from tidewell.render import instruments
+    from tidewell.render import instruments, synths  # noqa: F401
 
     make_bundle(tmp_path, "OldSynth", [0x01000007], False)
     make_bundle(tmp_path, "NewSynth", [0x01000007, 0x0100000C], True)

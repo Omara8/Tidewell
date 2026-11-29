@@ -1,0 +1,20 @@
+Real recordings built into Tidewell (since 0.6.4)
+
+Both are released under Creative Commons 0 (CC0 1.0 Universal), as shown on each sound's own Freesound page
+(checked 2026-11-29): "You can copy, modify, distribute and perform the sound, even for commercial purposes, all
+without the need of asking permission to the author."
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+rain.flac
+  "Rain.wav" by idomusics: peaceful rain recorded from a balcony.
+  https://freesound.org/people/idomusics/sounds/518863/
+  Original: 54 s, WAV, 44.1 kHz, 24-bit, stereo (SHA-256 5f4c278ddca1212aeaee950db7626b3b3202b284b1713135f8ad354e41127e57).
+  Tidewell ships it unchanged except for the file format: FLAC, 44.1 kHz, 24-bit (lossless).
+
+ocean_waves.flac
+  "Waves from the sea on the beach in Punta Allen, in the Sian Ka'an Biosphere Reserve" by Félix Blume.
+  https://freesound.org/people/felix.blume/sounds/328313/
+  Original: 3:00.48, WAV, 96 kHz, 24-bit, stereo (SHA-256 111982cead7da53ee4f4be80ea5685264aee69afc73a33fe213cd2f85535a63a).
+  Tidewell ships it as FLAC, 48 kHz, 24-bit (resampled from 96 kHz to halve the download; nothing else changed).
+
+Credit is not required, but thank you to both recordists.

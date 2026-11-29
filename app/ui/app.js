@@ -1882,7 +1882,8 @@ function drawBuiltIn() {
   card.innerHTML = `<h2 style="margin-bottom:4px">Built in</h2><p class="muted small" style="margin:0 0 12px">Ships with Tidewell: always there, nothing to download.</p><div class="stack" style="gap:12px">
     ${row("Martin HD28 acoustic guitar", "A real recorded steel-string guitar. Used only when nothing better is installed.", "free", true)}
     ${row(`Tidewell synths (${count((instrument) => instrument.kind === "synth")})`, "Pads, basses, leads, keys and plucks made in code. Real synths, so Realistic tracks may use them. 0 MB.", "free", true)}
-    ${row(`Textures (${count((instrument) => instrument.kind === "texture")})`, "Rain, ocean and other sounds made in code.", "free", true)}
+    ${row("Rain and ocean waves", "Real recordings (CC0, from Freesound): rain from a balcony, and waves on a beach in Punta Allen, Mexico.", "free", true)}
+    ${row("Vinyl crackle", "Made in code to imitate a record, so Standard tracks only.", "free", false)}
     ${row(`General MIDI set (${count((instrument) => instrument.kind === "soundfont" || instrument.kind === "drums")})`, "GeneralUser GS: every instrument, small and fast. Standard tracks only; Realistic never uses it.", "free", false)}
     ${row("Real rooms (Voxengo IM Reverbs)", rooms ? `${rooms} recorded rooms and halls the producer can place a track in. 6.9 MB.` : "Not installed: tracks use Tidewell's own reverb instead.", "free", true)}
   </div>`;

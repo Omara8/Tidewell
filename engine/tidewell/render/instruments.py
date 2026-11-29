@@ -31,6 +31,7 @@ class Instrument:
     unusable: str = ""  # for kind "plugin": why it can't load on this computer (e.g. Intel-only on Apple Silicon)
     preset_path: str = ""  # for kind "plugin": a preset file (.vstpreset, .aupreset) loaded before playing
     plugin_id: str = ""  # for kind "plugin": the plugin a preset sound belongs to (its own id for the plain plugin)
+    recording: str = ""  # for kind "texture": a real recording in assets/recordings (empty = made by Tidewell in code)
 
 
 # Every General MIDI instrument (bank 0), then GeneralUser GS's variation sounds (other banks), then its drum kits.
@@ -330,9 +331,9 @@ SOUNDFONT_INSTRUMENTS = [
 ]
 
 TEXTURE_INSTRUMENTS = [
-    Instrument("ocean_waves", "Ocean waves (each swell = one wave: rise, break, wash back)", "texture"),
-    Instrument("rain", "Rain (each swell = a rise and fall in rain intensity)", "texture"),
-    Instrument("vinyl", "Vinyl crackle (each swell = a stretch of crackle)", "texture"),
+    Instrument("ocean_waves", "Ocean waves, a real recording (each swell = a stretch of sea, faded in and out)", "texture", recording="ocean_waves.flac"),
+    Instrument("rain", "Rain, a real recording (each swell = a stretch of rain, faded in and out)", "texture", recording="rain.flac"),
+    Instrument("vinyl", "Vinyl crackle, made by Tidewell (each swell = a stretch of crackle)", "texture"),
 ]
 
 
@@ -559,12 +560,15 @@ def library_instruments(settings: dict) -> list[Instrument]:
 
 
 def is_real(instrument: Instrument, settings: dict) -> bool:
-    """Whether a Realistic track may use it: real recordings (the sound libraries and the built-in Martin), real
-    synths (Tidewell's code-made synths) and the textures, never the General MIDI set. A plugin counts as real only
-    once the listener marks it so in Settings."""
+    """Whether a Realistic track may use it. Real means a recording of a real instrument or sound: the sound
+    libraries, the built-in Martin, the recorded textures (rain, ocean waves) and plugins the listener marks Real in
+    Settings; plus Tidewell's synths (synths are electronic in real life too). Sounds Tidewell makes in code to imitate
+    something real (vinyl crackle) and the General MIDI set are never real."""
     if instrument.kind == "plugin":
         return bool((settings.get("plugin_real") or {}).get(instrument.plugin_id or instrument.identifier))
-    return instrument.kind in ("sfz", "synth", "texture")
+    if instrument.kind == "texture":
+        return bool(instrument.recording)
+    return instrument.kind in ("sfz", "synth")
 
 
 def source_of(instrument: Instrument) -> str:

@@ -27,6 +27,8 @@ STANDARD = {
     "Samples CC BY 4.0; music made with it CC0": ("https://creativecommons.org/publicdomain/zero/1.0/", ""),
 }
 
+RECORDINGS_CHECKED = "2026-11-29"  # the built-in rain and ocean recordings' Freesound pages
+
 TIER_MEANING = {
     "free": "You may sell and publish music made with it; no credit needed.",
     "credit": "You may sell and publish music made with it, as long as you credit it with the line below.",
@@ -52,6 +54,18 @@ BUILT_IN = {
         "source": "Made by Tidewell itself in code (no recordings)", "tier": "free",
         "license": "Part of Tidewell", "url": "", "where": "Tidewell's own code",
         "clause": "Tidewell's own sounds carry no conditions on the music you make.",
+    },
+    "rain": {
+        "source": "\"Rain.wav\" by idomusics (Freesound), a real recording built into Tidewell", "tier": "free",
+        "license": "CC0 1.0", "url": "https://freesound.org/people/idomusics/sounds/518863/",
+        "where": "assets/recordings/LICENSE.txt",
+        "clause": "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author.",
+    },
+    "ocean_waves": {
+        "source": "\"Waves from the sea on the beach in Punta Allen\" by Félix Blume (Freesound), a real recording built into Tidewell", "tier": "free",
+        "license": "CC0 1.0", "url": "https://freesound.org/people/felix.blume/sounds/328313/",
+        "where": "assets/recordings/LICENSE.txt",
+        "clause": "You can copy, modify, distribute and perform the sound, even for commercial purposes, all without the need of asking permission to the author.",
     },
     "rooms": {
         "source": "IM Reverbs room recordings by Aleksey Vaneev (Voxengo)", "tier": "free",
@@ -96,6 +110,8 @@ def record_for_sound(entry: dict, settings: dict) -> dict:
     library = libraries.library(library_id) if library_id else None
     if library:
         return library_record(library)
+    if kind == "texture" and entry.get("instrument") in ("rain", "ocean_waves"):
+        return {**BUILT_IN[entry["instrument"]], "checked": RECORDINGS_CHECKED, "credit": ""}
     if kind in ("texture", "synth"):
         return {**BUILT_IN["tidewell"], "checked": CHECKED, "credit": ""}
     return {**BUILT_IN["soundfont"], "checked": CHECKED, "credit": ""}

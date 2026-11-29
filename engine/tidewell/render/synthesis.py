@@ -500,10 +500,76 @@ def _render_vinyl(timeline: PartTimeline, sample_rate: int, total_samples: int, 
     return output
 
 
+RECORDINGS_FOLDER = paths.ASSETS_ROOT / "recordings"
+RECORDING_CROSSFADE_SECONDS = 3.0  # joins between stretches of a recording blend over this long (equal power)
+RECORDING_FADE_SECONDS = 1.5  # a swell fades the recording in and out over this long
+_RECORDINGS: dict[tuple[str, int], np.ndarray] = {}
+
+
+def _recording(name: str, sample_rate: int) -> np.ndarray:
+    """A recording from assets/recordings as stereo float32 at the track's sample rate (kept for the session)."""
+    from math import gcd
+
+    import soundfile
+    from scipy.signal import resample_poly
+
+    key = (name, sample_rate)
+    if key not in _RECORDINGS:
+        audio, rate = soundfile.read(RECORDINGS_FOLDER / name, dtype="float32", always_2d=True)
+        if audio.shape[1] == 1:
+            audio = np.repeat(audio, 2, axis=1)
+        if rate != sample_rate:
+            common = gcd(int(rate), int(sample_rate))
+            audio = resample_poly(audio, sample_rate // common, int(rate) // common, axis=0).astype(np.float32)
+        _RECORDINGS[key] = audio[:, :2]
+    return _RECORDINGS[key]
+
+
+def _recording_bed(recording: np.ndarray, total_samples: int, sample_rate: int, generator: np.random.Generator) -> np.ndarray:
+    """The recording laid end to end for the whole track: each stretch starts at a different point of the recording
+    and blends into the next with an equal-power crossfade, so a long track never hears an obvious loop."""
+    fade = min(int(RECORDING_CROSSFADE_SECONDS * sample_rate), len(recording) // 4)
+    output = np.zeros((total_samples, 2), dtype=np.float32)
+    position = 0
+    while position < total_samples:
+        length = int(min(len(recording), max(fade * 3, generator.uniform(0.5, 1.0) * len(recording))))
+        start = int(generator.integers(0, max(1, len(recording) - length + 1)))
+        piece = recording[start:start + length].copy()
+        if position > 0 and fade:
+            curve = np.linspace(0.0, np.pi / 2, fade, dtype=np.float32)
+            piece[:fade] *= np.sin(curve)[:, None]
+            output[position:position + fade] *= np.cos(curve)[:min(fade, total_samples - position), None]
+        end = min(total_samples, position + len(piece))
+        output[position:end] += piece[:end - position]
+        position = end - fade if end < total_samples else end
+    return output
+
+
+def _render_recorded_texture(timeline: PartTimeline, instrument: Instrument, sample_rate: int, total_samples: int,
+                             generator: np.random.Generator) -> np.ndarray:
+    """A real recording (rain, the sea) under the music: it sounds while the part's notes do, at each note's
+    velocity, fading in and out at the edges."""
+    from scipy.signal import fftconvolve
+
+    bed = _recording_bed(_recording(instrument.recording, sample_rate), total_samples, sample_rate, generator)
+    envelope = np.zeros(total_samples, dtype=np.float32)
+    for event in timeline.events:
+        start = int(event.start_seconds * sample_rate)
+        end = min(total_samples, int(event.end_seconds * sample_rate))
+        if end > start:
+            envelope[start:end] = np.maximum(envelope[start:end], event.velocity / 127.0)
+    smoothing = max(1, int(RECORDING_FADE_SECONDS * sample_rate))
+    kernel = np.hanning(smoothing * 2 + 1).astype(np.float32)
+    envelope = np.clip(fftconvolve(envelope, kernel / kernel.sum(), mode="same"), 0.0, None).astype(np.float32)  # FFT: fast at any length
+    return bed * envelope[:, None]
+
+
 def render_texture(timeline: PartTimeline, instrument: Instrument, sample_rate: int, total_samples: int, seed: int) -> np.ndarray:
     generator = np.random.default_rng(seed)
     output = np.zeros((total_samples, 2), dtype=np.float32)
-    if instrument.identifier == "ocean_waves":
+    if instrument.recording:
+        output = _render_recorded_texture(timeline, instrument, sample_rate, total_samples, generator)
+    elif instrument.identifier == "ocean_waves":
         output = _render_ocean_waves(timeline, sample_rate, total_samples, generator)
     elif instrument.identifier == "rain":
         for channel in range(2):

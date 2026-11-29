@@ -219,12 +219,14 @@ and (if its license asks) a credit line. You are responsible for what its licens
 - Martin HD28 steel-string acoustic guitar (Discord SFZ GM bank, by Jeff Learman), Free (CC0): a real recording, used only when nothing better is installed;
 - 10 Tidewell synths made in code (warm, glass and string-machine pads, a dark drone, analog and sub basses, soft and square leads, FM keys, a pluck): real synths, so Realistic tracks may use them;
 - 38 real rooms and halls (Voxengo IM Reverbs by Aleksey Vaneev, 6.9 MB, royalty-free for any purpose): the producer places the track in one, chosen by its measured decay time. Tidewell ships the pack's own zip unaltered, as its licence asks;
+- real recordings of rain ("Rain.wav" by idomusics) and ocean waves (Félix Blume, Punta Allen, Mexico), both CC0 from Freesound: Realistic tracks may use them. A track longer than a recording gets it joined from different stretches with smooth crossfades;
+- vinyl crackle made in code, for Standard tracks only (it imitates a record, so it isn't real);
 - the General MIDI set (GeneralUser GS): every instrument, small and fast, for Standard tracks.
 
 ## What's included
 
 - **86 genres in 11 groups:** calm and ambient, chill and lo-fi, rock and metal, electronic, hip-hop, pop, funk and soul, jazz, blues and country, Latin and world (including Arabic pop and Arabic classical), classical, film and games, and functional music (workout, corporate, kids, comedy). Each genre card lists its real line-up.
-- **288 built-in sounds:** all 128 General MIDI instruments, 133 variation sounds, 13 drum kits, 10 synths made in code, the Martin acoustic guitar, and textures (ocean waves, rain, vinyl crackle), plus 38 real rooms.
+- **288 built-in sounds:** all 128 General MIDI instruments, 133 variation sounds, 13 drum kits, 10 synths made in code, the Martin acoustic guitar, real recordings of rain and ocean waves, and vinyl crackle made in code, plus 38 real rooms.
 - **39 optional libraries** (above), downloaded instrument by instrument.
 - **Your own plugins:** any VST3 or AU instrument you own, with its tier, Real switch and presets.
 
@@ -259,7 +261,8 @@ Every track gets one of three tiers, the strictest among the sounds it used:
 | What | Its licence |
 | --- | --- |
 | The built-in instrument sounds (GeneralUser GS 2.0.3) | *"full use in music production, including the ability to make profit from musical recordings"* (see `engine/assets/soundfonts/GeneralUser-GS-LICENSE.txt`). Free |
-| Tidewell's own synths and textures | Made in code; no conditions. Free |
+| Tidewell's own synths and vinyl crackle | Made in code; no conditions. Free |
+| The rain and ocean recordings | "Rain.wav" by idomusics and "Waves from the sea on the beach in Punta Allen" by Félix Blume, both CC0 on Freesound: *"You can copy, modify, distribute and perform the sound, even for commercial purposes"* (see `engine/assets/recordings/LICENSE.txt`). Free |
 | The real rooms (Voxengo IM Reverbs) | *"royalty-free for any purpose, including commercial usage"* (the pack's `license.txt`). Free |
 | Downloadable libraries | Each one's own licence, quoted on the rights sheet: CC0, public domain or Unlicense (Free), CC BY (Free with credit) |
 | Your own plugins and libraries | Their licences apply. You choose their tier; untagged plugins count as Paid |
